@@ -4,5 +4,9 @@ pyarrow>=15
 matplotlib>=3.8
 statsmodels>=0.14
 stumpy>=1.12
+scikit-learn>=1.4
+holidays>=0.50
 kagglehub>=0.3
+torch>=2.2
+chronos-forecasting>=1.4
 jupyterlab

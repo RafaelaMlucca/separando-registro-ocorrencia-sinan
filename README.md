@@ -1,8 +1,10 @@
-# Mudanças de regime na violência doméstica contra mulheres em São Paulo
+# Violência doméstica contra mulheres em São Paulo: anomalias de calendário e o efeito da pandemia
 
 Trabalho prático da disciplina SCC5977 — Aprendizado de Máquina para Séries Temporais (ICMC-USP).
 
-**Pergunta:** mudanças estruturais na violência doméstica contra mulheres (pandemia, alterações legais) aparecem nos registros de saúde e do Judiciário? Quando, e com que defasagem entre as fontes?
+**Perguntas**
+1. Detectores não supervisionados (Matrix Profile, STL, MLP) recuperam as datas de calendário em que a violência doméstica se altera, sem conhecê-las previamente? O calendário serve de gabarito para medir precisão e recall.
+2. Quanto as notificações em 2020 se afastaram do esperado sem a pandemia? Contrafactual com modelos clássicos, rede neural e modelo de fundação (Chronos), com intervalos conformes.
 
 ## Dados
 
@@ -13,23 +15,19 @@ Microdados consolidados pelo projeto [Flor de Aço](https://github.com/rafa-trin
 | Saúde | SINAN/DATASUS (ficha VIOL) | mulheres ≥ 18 anos, residentes em SP, agressor parceiro íntimo ou familiar | ocorrência |
 | Judiciário | DataJud/CNJ (`contexto_domestico`) | TJSP, um registro por processo | ajuizamento |
 
-Periodicidade semanal (semanas terminando no domingo). Faixa etária (18–29, 30–59, 60+) e vínculo mantidos como estratos.
-
-`data/eventos.csv`: eventos de referência para validação qualitativa (conferir datas nas fontes oficiais antes de usar no artigo).
+`data/eventos.csv` (leis e quarentena) e `data/calendario.csv` (feriados e datas comemorativas, gerado no notebook 05). Conferir as datas de `eventos.csv` nas fontes oficiais antes de usar no artigo.
 
 ## Estrutura
 
 ```
 notebooks/
-  01_construcao_series.ipynb   download, recorte e agregação semanal
-  02_exploratoria.ipynb        cobertura, STL, ACF, ADF/KPSS, composição
-  03_matrix_profile.ipynb      discords e FLUSS (z-normalizado e não normalizado), mstump
-  04_sensibilidade_m.ipynb     robustez dos achados para m = 4, 8, 13, 26
-data/
-  raw/          parquets do Kaggle (opcional; senão baixa via kagglehub)
-  processed/    series_semanais.parquet
-  eventos.csv
-figures/
+  01_construcao_series.ipynb        recorte e séries semanais (SINAN e DataJud)
+  02_exploratoria.ipynb             cobertura, STL, ACF, ADF/KPSS, composição
+  03_matrix_profile.ipynb           discords e FLUSS semanais (qualidade de dados)
+  04_sensibilidade_m.ipynb          robustez dos achados para m = 4, 8, 13, 26
+  05_serie_diaria.ipynb             série diária, calendário, efeito de dia da semana e feriados
+  06_anomalias_calendario.ipynb     detectores avaliados contra o calendário
+  07_contrafactual_pandemia.ipynb   backtest, intervalos conformes e efeito em 2020
 ```
 
 ## Como rodar
@@ -40,10 +38,4 @@ pip install -r requirements.txt
 jupyter lab
 ```
 
-Executar os notebooks na ordem. O download pelo `kagglehub` dispensa credenciais para datasets públicos; se falhar, baixe os arquivos `datasus_sinan/sinan_violencia_mulher.parquet` e `datajud/datajud_contexto_domestico.parquet` e coloque em `data/raw/`.
-
-## Próximos passos
-
-- Detectores neurais de anomalia/mudança para comparação
-- Baselines de change point
-
+Executar na ordem. O notebook 05 lê o parquet do SINAN em `data/raw/`. O 07 baixa o Chronos-Bolt do Hugging Face na primeira execução.
