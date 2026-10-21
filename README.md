@@ -24,6 +24,7 @@ notebooks/
   01_construcao_series.ipynb   download, recorte e agregação semanal
   02_exploratoria.ipynb        cobertura, STL, ACF, ADF/KPSS, composição
   03_matrix_profile.ipynb      discords e FLUSS (z-normalizado e não normalizado), mstump
+  04_sensibilidade_m.ipynb     robustez dos achados para m = 4, 8, 13, 26
 data/
   raw/          parquets do Kaggle (opcional; senão baixa via kagglehub)
   processed/    series_semanais.parquet
@@ -45,4 +46,4 @@ Executar os notebooks na ordem. O download pelo `kagglehub` dispensa credenciais
 
 - Detectores neurais de anomalia/mudança para comparação
 - Baselines de change point
-- Sensibilidade ao tamanho de janela `m`
+
