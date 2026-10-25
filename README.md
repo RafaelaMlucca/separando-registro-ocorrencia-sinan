@@ -28,6 +28,7 @@ notebooks/
   05_serie_diaria.ipynb             série diária, calendário, efeito de dia da semana e feriados
   06_anomalias_calendario.ipynb     detectores avaliados contra o calendário
   07_contrafactual_pandemia.ipynb   backtest, intervalos conformes e efeito em 2020
+  08_futebol.ipynb                  jogos (Brasileirão e Copa) e casos diários
 ```
 
 ## Como rodar
