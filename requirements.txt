@@ -8,5 +8,5 @@ scikit-learn>=1.4
 holidays>=0.50
 kagglehub>=0.3
 torch>=2.2
-chronos-forecasting>=1.4
+chronos-forecasting>=2.0
 jupyterlab

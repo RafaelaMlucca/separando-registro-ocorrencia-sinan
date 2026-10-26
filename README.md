@@ -29,6 +29,9 @@ notebooks/
   06_anomalias_calendario.ipynb     detectores avaliados contra o calendário
   07_contrafactual_pandemia.ipynb   backtest, intervalos conformes e efeito em 2020
   08_futebol.ipynb                  jogos (Brasileirão e Copa) e casos diários
+  09_comparacao_detectores.ipynb    LSTM, TCN e Chronos somados aos detectores do 06
+resultados/                         tabelas para o artigo (geradas por 07, 08 e 09)
+rodar.sh                            executa 07, 08 e 09 em sequência
 ```
 
 ## Como rodar
