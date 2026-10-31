@@ -30,8 +30,11 @@ notebooks/
   07_contrafactual_pandemia.ipynb   backtest, intervalos conformes e efeito em 2020
   08_futebol.ipynb                  jogos (Brasileirão e Copa) e casos diários
   09_comparacao_detectores.ipynb    LSTM, TCN e Chronos somados aos detectores do 06
+  10_estratos_hora.ipynb            efeitos por estrato, pandemia por estrato e hora da ocorrência
+  11_futebol_odds.ipynb             derrotas inesperadas com odds (replicação de Card & Dahl)
+  12_cobertura_intervalos.ipynb     cobertura dos intervalos conformes e nativos
 resultados/                         tabelas para o artigo (geradas por 07, 08 e 09)
-rodar.sh                            executa 07, 08 e 09 em sequência
+rodar.sh                            executa 07 a 12 (ou só os indicados: bash rodar.sh 10_estratos_hora)
 ```
 
 ## Como rodar
