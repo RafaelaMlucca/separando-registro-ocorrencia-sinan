@@ -25,7 +25,6 @@ notebooks/
   03_deteccao_anomalias.ipynb   detectores retrospectivos x causais, nulos, ablação do Matrix Profile
   04_pandemia.ipynb             projeção pré-pandemia, pseudointervenções, intervalo do total
   05_copa.ipynb                 jogos do Brasil na Copa: Poisson, robustez, placebos, hora a hora
-  exploratorio/                 versões anteriores (fora do artigo)
 resultados/                     tabelas geradas pelos notebooks
 figures/                        figuras
 data/raw/                       sinan_violencia_mulher.parquet
