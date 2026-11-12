@@ -1,0 +1,241 @@
+unidade,par,serie,ordem,dia
+SP,causal,volume,1,2025-01-01
+SP,causal,volume,2,2025-01-08
+SP,causal,volume,3,2025-04-06
+SP,causal,volume,4,2025-09-01
+SP,causal,volume,5,2025-08-21
+SP,causal,volume,6,2025-04-25
+SP,causal,volume,7,2025-04-16
+SP,causal,volume,8,2025-07-01
+SP,causal,volume,9,2025-03-19
+SP,causal,volume,10,2025-08-28
+SP,causal,composicao,1,2025-01-15
+SP,causal,composicao,2,2025-01-08
+SP,causal,composicao,3,2025-04-01
+SP,causal,composicao,4,2025-03-10
+SP,causal,composicao,5,2025-06-19
+SP,causal,composicao,6,2025-01-22
+SP,causal,composicao,7,2025-03-04
+SP,causal,composicao,8,2025-02-06
+SP,causal,composicao,9,2025-01-04
+SP,causal,composicao,10,2025-01-31
+SP,retrospectivo,volume,1,2025-01-01
+SP,retrospectivo,volume,2,2025-06-24
+SP,retrospectivo,volume,3,2025-04-16
+SP,retrospectivo,volume,4,2025-08-14
+SP,retrospectivo,volume,5,2025-09-01
+SP,retrospectivo,volume,6,2025-06-01
+SP,retrospectivo,volume,7,2025-07-31
+SP,retrospectivo,volume,8,2025-04-06
+SP,retrospectivo,volume,9,2025-05-10
+SP,retrospectivo,volume,10,2025-06-18
+SP,retrospectivo,composicao,1,2025-06-19
+SP,retrospectivo,composicao,2,2025-01-04
+SP,retrospectivo,composicao,3,2025-01-15
+SP,retrospectivo,composicao,4,2025-04-01
+SP,retrospectivo,composicao,5,2025-01-08
+SP,retrospectivo,composicao,6,2025-03-04
+SP,retrospectivo,composicao,7,2025-01-20
+SP,retrospectivo,composicao,8,2025-03-10
+SP,retrospectivo,composicao,9,2025-04-13
+SP,retrospectivo,composicao,10,2025-04-18
+MG,causal,volume,1,2025-01-08
+MG,causal,volume,2,2025-01-01
+MG,causal,volume,3,2025-05-13
+MG,causal,volume,4,2025-05-17
+MG,causal,volume,5,2025-02-25
+MG,causal,volume,6,2025-03-25
+MG,causal,volume,7,2025-02-11
+MG,causal,volume,8,2025-09-10
+MG,causal,volume,9,2025-09-24
+MG,causal,volume,10,2025-05-09
+MG,causal,composicao,1,2025-07-11
+MG,causal,composicao,2,2025-04-05
+MG,causal,composicao,3,2025-04-09
+MG,causal,composicao,4,2025-01-23
+MG,causal,composicao,5,2025-03-03
+MG,causal,composicao,6,2025-06-12
+MG,causal,composicao,7,2025-06-24
+MG,causal,composicao,8,2025-04-26
+MG,causal,composicao,9,2025-09-17
+MG,causal,composicao,10,2025-01-29
+MG,retrospectivo,volume,1,2025-01-08
+MG,retrospectivo,volume,2,2025-08-20
+MG,retrospectivo,volume,3,2025-02-25
+MG,retrospectivo,volume,4,2025-08-02
+MG,retrospectivo,volume,5,2025-06-26
+MG,retrospectivo,volume,6,2025-03-21
+MG,retrospectivo,volume,7,2025-05-16
+MG,retrospectivo,volume,8,2025-01-01
+MG,retrospectivo,volume,9,2025-02-04
+MG,retrospectivo,volume,10,2025-03-07
+MG,retrospectivo,composicao,1,2025-03-15
+MG,retrospectivo,composicao,2,2025-04-05
+MG,retrospectivo,composicao,3,2025-01-01
+MG,retrospectivo,composicao,4,2025-04-09
+MG,retrospectivo,composicao,5,2025-07-10
+MG,retrospectivo,composicao,6,2025-01-23
+MG,retrospectivo,composicao,7,2025-03-03
+MG,retrospectivo,composicao,8,2025-03-28
+MG,retrospectivo,composicao,9,2025-07-26
+MG,retrospectivo,composicao,10,2025-06-12
+RJ,causal,volume,1,2025-01-01
+RJ,causal,volume,2,2025-03-19
+RJ,causal,volume,3,2025-05-22
+RJ,causal,volume,4,2025-05-14
+RJ,causal,volume,5,2025-07-29
+RJ,causal,volume,6,2025-05-01
+RJ,causal,volume,7,2025-09-26
+RJ,causal,volume,8,2025-03-04
+RJ,causal,volume,9,2025-06-20
+RJ,causal,volume,10,2025-01-08
+RJ,causal,composicao,1,2025-01-15
+RJ,causal,composicao,2,2025-01-22
+RJ,causal,composicao,3,2025-01-01
+RJ,causal,composicao,4,2025-08-12
+RJ,causal,composicao,5,2025-09-09
+RJ,causal,composicao,6,2025-08-24
+RJ,causal,composicao,7,2025-01-09
+RJ,causal,composicao,8,2025-03-25
+RJ,causal,composicao,9,2025-08-20
+RJ,causal,composicao,10,2025-03-18
+RJ,retrospectivo,volume,1,2025-01-01
+RJ,retrospectivo,volume,2,2025-03-19
+RJ,retrospectivo,volume,3,2025-04-30
+RJ,retrospectivo,volume,4,2025-06-20
+RJ,retrospectivo,volume,5,2025-05-14
+RJ,retrospectivo,volume,6,2025-04-17
+RJ,retrospectivo,volume,7,2025-05-22
+RJ,retrospectivo,volume,8,2025-03-04
+RJ,retrospectivo,volume,9,2025-04-01
+RJ,retrospectivo,volume,10,2025-03-24
+RJ,retrospectivo,composicao,1,2025-01-01
+RJ,retrospectivo,composicao,2,2025-03-04
+RJ,retrospectivo,composicao,3,2025-08-12
+RJ,retrospectivo,composicao,4,2025-08-24
+RJ,retrospectivo,composicao,5,2025-08-20
+RJ,retrospectivo,composicao,6,2025-01-15
+RJ,retrospectivo,composicao,7,2025-01-22
+RJ,retrospectivo,composicao,8,2025-03-16
+RJ,retrospectivo,composicao,9,2025-07-31
+RJ,retrospectivo,composicao,10,2025-03-26
+PR,causal,volume,1,2025-01-01
+PR,causal,volume,2,2025-06-24
+PR,causal,volume,3,2025-05-20
+PR,causal,volume,4,2025-08-25
+PR,causal,volume,5,2025-04-05
+PR,causal,volume,6,2025-06-20
+PR,causal,volume,7,2025-03-20
+PR,causal,volume,8,2025-04-13
+PR,causal,volume,9,2025-06-30
+PR,causal,volume,10,2025-09-22
+PR,causal,composicao,1,2025-01-04
+PR,causal,composicao,2,2025-09-28
+PR,causal,composicao,3,2025-04-30
+PR,causal,composicao,4,2025-03-19
+PR,causal,composicao,5,2025-02-10
+PR,causal,composicao,6,2025-07-03
+PR,causal,composicao,7,2025-05-16
+PR,causal,composicao,8,2025-01-08
+PR,causal,composicao,9,2025-08-10
+PR,causal,composicao,10,2025-08-18
+PR,retrospectivo,volume,1,2025-08-25
+PR,retrospectivo,volume,2,2025-01-01
+PR,retrospectivo,volume,3,2025-07-19
+PR,retrospectivo,volume,4,2025-06-24
+PR,retrospectivo,volume,5,2025-03-29
+PR,retrospectivo,volume,6,2025-08-05
+PR,retrospectivo,volume,7,2025-08-12
+PR,retrospectivo,volume,8,2025-01-14
+PR,retrospectivo,volume,9,2025-08-30
+PR,retrospectivo,volume,10,2025-06-20
+PR,retrospectivo,composicao,1,2025-02-10
+PR,retrospectivo,composicao,2,2025-03-05
+PR,retrospectivo,composicao,3,2025-01-01
+PR,retrospectivo,composicao,4,2025-03-19
+PR,retrospectivo,composicao,5,2025-06-23
+PR,retrospectivo,composicao,6,2025-05-16
+PR,retrospectivo,composicao,7,2025-07-03
+PR,retrospectivo,composicao,8,2025-04-30
+PR,retrospectivo,composicao,9,2025-02-27
+PR,retrospectivo,composicao,10,2025-07-21
+RS,causal,volume,1,2025-01-01
+RS,causal,volume,2,2025-04-19
+RS,causal,volume,3,2025-05-21
+RS,causal,volume,4,2025-04-07
+RS,causal,volume,5,2025-01-26
+RS,causal,volume,6,2025-03-03
+RS,causal,volume,7,2025-05-10
+RS,causal,volume,8,2025-04-27
+RS,causal,volume,9,2025-02-07
+RS,causal,volume,10,2025-09-27
+RS,causal,composicao,1,2025-02-06
+RS,causal,composicao,2,2025-07-27
+RS,causal,composicao,3,2025-08-17
+RS,causal,composicao,4,2025-01-19
+RS,causal,composicao,5,2025-07-13
+RS,causal,composicao,6,2025-08-03
+RS,causal,composicao,7,2025-04-26
+RS,causal,composicao,8,2025-08-30
+RS,causal,composicao,9,2025-03-30
+RS,causal,composicao,10,2025-05-12
+RS,retrospectivo,volume,1,2025-05-21
+RS,retrospectivo,volume,2,2025-03-03
+RS,retrospectivo,volume,3,2025-01-01
+RS,retrospectivo,volume,4,2025-05-10
+RS,retrospectivo,volume,5,2025-02-13
+RS,retrospectivo,volume,6,2025-07-01
+RS,retrospectivo,volume,7,2025-05-05
+RS,retrospectivo,volume,8,2025-01-26
+RS,retrospectivo,volume,9,2025-03-21
+RS,retrospectivo,volume,10,2025-04-19
+RS,retrospectivo,composicao,1,2025-08-17
+RS,retrospectivo,composicao,2,2025-02-06
+RS,retrospectivo,composicao,3,2025-07-13
+RS,retrospectivo,composicao,4,2025-01-19
+RS,retrospectivo,composicao,5,2025-06-05
+RS,retrospectivo,composicao,6,2025-07-27
+RS,retrospectivo,composicao,7,2025-08-30
+RS,retrospectivo,composicao,8,2025-06-22
+RS,retrospectivo,composicao,9,2025-01-02
+RS,retrospectivo,composicao,10,2025-05-07
+Brasil sem SP,causal,volume,1,2025-01-01
+Brasil sem SP,causal,volume,2,2025-01-22
+Brasil sem SP,causal,volume,3,2025-07-01
+Brasil sem SP,causal,volume,4,2025-02-01
+Brasil sem SP,causal,volume,5,2025-05-14
+Brasil sem SP,causal,volume,6,2025-02-13
+Brasil sem SP,causal,volume,7,2025-04-17
+Brasil sem SP,causal,volume,8,2025-05-10
+Brasil sem SP,causal,volume,9,2025-01-08
+Brasil sem SP,causal,volume,10,2025-01-28
+Brasil sem SP,causal,composicao,1,2025-01-08
+Brasil sem SP,causal,composicao,2,2025-01-15
+Brasil sem SP,causal,composicao,3,2025-01-01
+Brasil sem SP,causal,composicao,4,2025-01-29
+Brasil sem SP,causal,composicao,5,2025-03-04
+Brasil sem SP,causal,composicao,6,2025-01-22
+Brasil sem SP,causal,composicao,7,2025-08-12
+Brasil sem SP,causal,composicao,8,2025-03-31
+Brasil sem SP,causal,composicao,9,2025-04-21
+Brasil sem SP,causal,composicao,10,2025-09-02
+Brasil sem SP,retrospectivo,volume,1,2025-01-01
+Brasil sem SP,retrospectivo,volume,2,2025-05-10
+Brasil sem SP,retrospectivo,volume,3,2025-07-01
+Brasil sem SP,retrospectivo,volume,4,2025-09-20
+Brasil sem SP,retrospectivo,volume,5,2025-05-14
+Brasil sem SP,retrospectivo,volume,6,2025-06-10
+Brasil sem SP,retrospectivo,volume,7,2025-04-10
+Brasil sem SP,retrospectivo,volume,8,2025-04-01
+Brasil sem SP,retrospectivo,volume,9,2025-02-01
+Brasil sem SP,retrospectivo,volume,10,2025-08-12
+Brasil sem SP,retrospectivo,composicao,1,2025-01-01
+Brasil sem SP,retrospectivo,composicao,2,2025-03-04
+Brasil sem SP,retrospectivo,composicao,3,2025-01-08
+Brasil sem SP,retrospectivo,composicao,4,2025-02-13
+Brasil sem SP,retrospectivo,composicao,5,2025-01-15
+Brasil sem SP,retrospectivo,composicao,6,2025-01-29
+Brasil sem SP,retrospectivo,composicao,7,2025-03-31
+Brasil sem SP,retrospectivo,composicao,8,2025-04-21
+Brasil sem SP,retrospectivo,composicao,9,2025-08-12
+Brasil sem SP,retrospectivo,composicao,10,2025-06-27

@@ -110,6 +110,13 @@ O período de 1º/01 a 28/09/2025 (dados preliminares) nunca foi usado em análi
 - **Veredito:** confirma numa unidade se C2 vale nos dois pares e C1 vale ou não é testável nos dois. **Confirmado** se confirmar em SP e no conjunto; **parcial** se em só um deles.
 - **Limitação conhecida:** 2025 não tem Natal nem jogos do Brasil no período. Os eventos são Carnaval e feriados com efeito menor, o que reduz o poder do teste.
 
+**Resultado (12/11/2026): não confirmado.** Script: `scripts/confirmacao_2025.py`. Tabelas: `resultados/replicacao/confirmacao_2025*.csv`.
+
+- **C2 falhou nas duas unidades.** A fração de alertas em datas festivas ficou em 20%–30% em SP (acaso: até 30%) e em 20% no conjunto (acaso: até 20%).
+- **C1 valeu onde pôde ser testado.** Não houve semana de falha em 2025. No fim da série, o volume pôs um alerta em setembro (atraso) e a composição nenhum, em SP.
+- **Diagnóstico (descritivo, feito depois do teste).** O efeito das datas festivas existe em 2025: z médio de +0,68 em SP e +1,05 no conjunto, contra cerca de −0,1 nos demais dias; o Carnaval ficou no percentil 97–98 de |z|. O que tomou os primeiros lugares foram dias normais de janeiro com z muito negativo (8, 15, 22 e 29/01, até −6,1). A referência desses dias soma os 4 mesmos dias da semana anteriores, e isso inclui o Natal e o Ano Novo, que caem sempre no mesmo dia da semana (em 2024–25, quarta-feira) e têm proporção de álcool muito alta. Com a referência inflada, um dia normal parece uma queda forte. Os detectores de volume usam a mediana, que resiste a isso; o escore de composição usa a soma, que não resiste. A escolha estava errada.
+- **Consequência:** não resta amostra intocada nesta base. Qualquer correção do escore (por exemplo, tirar datas do calendário da referência) será exploratória.
+
 ## Compromisso
 
 Os resultados da replicação serão reportados qualquer que seja o resultado. Qualquer mudança nestas regras depois de olhar os dados de replicação será registrada aqui, com data e motivo.

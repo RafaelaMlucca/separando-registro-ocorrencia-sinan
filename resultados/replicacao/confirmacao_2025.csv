@@ -1,0 +1,25 @@
+unidade,par,serie,semanasFalha2025,casosClassificadosDia2025,pctIgnorado2024,pctIgnorado2025,falha,atraso,anoNovo,comportamento,outro,nuloP95comportamento
+SP,causal,volume,0,77.6,0.191,0.203,0.0,0.1,0.1,0.0,0.8,0.3
+SP,causal,composicao,0,77.6,0.191,0.203,0.0,0.0,0.0,0.2,0.8,0.3
+SP,retrospectivo,volume,0,77.6,0.191,0.203,0.0,0.1,0.1,0.2,0.6,0.3
+SP,retrospectivo,composicao,0,77.6,0.191,0.203,0.0,0.0,0.0,0.3,0.7,0.3
+MG,causal,volume,0,24.7,0.232,0.274,0.0,0.2,0.1,0.0,0.7,0.3
+MG,causal,composicao,0,24.7,0.232,0.274,0.0,0.1,0.0,0.2,0.7,0.3
+MG,retrospectivo,volume,0,24.7,0.232,0.274,0.0,0.0,0.1,0.0,0.9,0.3
+MG,retrospectivo,composicao,0,24.7,0.232,0.274,0.0,0.0,0.1,0.3,0.6,0.3
+RJ,causal,volume,0,35.8,0.269,0.262,0.0,0.1,0.1,0.3,0.5,0.3
+RJ,causal,composicao,0,35.8,0.269,0.262,0.0,0.1,0.1,0.0,0.8,0.3
+RJ,retrospectivo,volume,0,35.8,0.269,0.262,0.0,0.0,0.1,0.4,0.5,0.3
+RJ,retrospectivo,composicao,0,35.8,0.269,0.262,0.0,0.0,0.1,0.1,0.8,0.3
+PR,causal,volume,0,25.2,0.25,0.187,0.0,0.1,0.1,0.1,0.7,0.3
+PR,causal,composicao,0,25.2,0.25,0.187,0.0,0.1,0.0,0.2,0.7,0.3
+PR,retrospectivo,volume,0,25.2,0.25,0.187,0.0,0.0,0.1,0.1,0.8,0.3
+PR,retrospectivo,composicao,0,25.2,0.25,0.187,0.0,0.0,0.1,0.2,0.7,0.3
+RS,causal,volume,0,19.6,0.212,0.199,0.0,0.1,0.1,0.3,0.5,0.3
+RS,causal,composicao,0,19.6,0.212,0.199,0.0,0.0,0.0,0.1,0.9,0.3
+RS,retrospectivo,volume,0,19.6,0.212,0.199,0.0,0.0,0.1,0.3,0.6,0.3
+RS,retrospectivo,composicao,0,19.6,0.212,0.199,0.0,0.0,0.1,0.0,0.9,0.3
+Brasil sem SP,causal,volume,0,206.5,0.228,0.23,0.0,0.0,0.1,0.2,0.7,0.2
+Brasil sem SP,causal,composicao,0,206.5,0.228,0.23,0.0,0.1,0.1,0.2,0.6,0.2
+Brasil sem SP,retrospectivo,volume,0,206.5,0.228,0.23,0.0,0.1,0.1,0.1,0.7,0.2
+Brasil sem SP,retrospectivo,composicao,0,206.5,0.228,0.23,0.0,0.0,0.1,0.2,0.7,0.2
