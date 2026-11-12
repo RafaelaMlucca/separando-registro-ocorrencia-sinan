@@ -68,6 +68,22 @@ Script: `scripts/replicacao_alcool.py`. Tabelas: `resultados/replicacao/`. Nenhu
 - **H2: replica.** A razão |Δ log-odds| ÷ |Δ log volume| ficou entre 0,03 e 0,24 nos quatro estados e em 0,05 no conjunto, abaixo do limite de 0,5.
 - **H3: não vale pelo critério, nem em SP nem no conjunto.** A direção é a prevista em 6 das 8 comparações. No conjunto, a fração de alertas em eventos de comportamento sobe de 0,23–0,37 (volume) para 0,60–0,63 (log-odds). Mas em SP o baseline causal sobre a log-odds ainda põe 13% dos alertas em falhas (acaso: até 10%), e a STL sobre a log-odds marca sobretudo dias sem evento nem falha (67%).
 
+## Análise exploratória pós-replicação (12/11/2026)
+
+Definida depois de ver a H3 e antes de rodar. Não tem critério de sucesso.
+
+**Motivo:** a log-odds crua ignora quantos casos houve no dia. Com poucos casos ela oscila muito por acaso, e foram esses dias que a STL marcou em SP.
+
+**Escore de composição (teste de duas proporções).** Para o dia t: n_t = A_t + N_t; p̂ = proporção com álcool nos dias de referência (soma de A ÷ soma de n); m = total de casos classificados nos dias de referência.
+
+z_t = (A_t − n_t p̂) / √( n_t p̂ (1 − p̂) (1 + n_t / m) )
+
+- **Causal:** referência = mesmos dias da semana nas 4 semanas anteriores.
+- **Retrospectivo:** referência = mesmos dias da semana nas 4 semanas anteriores e nas 4 posteriores.
+- Escore principal: |z|. Secundário: só z positivo (aumentos da proporção com álcool).
+
+**Comparação** com os detectores de volume da H3 (baseline causal e STL sobre o log do volume), usando a mesma seleção de 30 alertas em 2017–2024, as mesmas categorias e o mesmo acaso. Unidades: SP, MG, RJ, PR, RS e Brasil sem SP.
+
 ## Compromisso
 
 Os resultados da replicação serão reportados qualquer que seja o resultado. Qualquer mudança nestas regras depois de olhar os dados de replicação será registrada aqui, com data e motivo.
