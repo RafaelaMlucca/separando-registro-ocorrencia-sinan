@@ -60,6 +60,14 @@ Pontos que o texto acima deixava ambíguos, resolvidos ao escrever o código:
 8. **H3 vale numa unidade (SP ou o conjunto)** se as duas previsões valem para os dois detectores.
 9. **Limitação:** `calendario.csv` foi gerado com os feriados de SP. Nos outros estados, "demais feriados" inclui o 9 de julho (feriado só de SP) e deixa de fora feriados estaduais.
 
+## Resultado da replicação (12/11/2026)
+
+Script: `scripts/replicacao_alcool.py`. Tabelas: `resultados/replicacao/`. Nenhum estado foi excluído pela regra de qualidade (ignorado entre 20% e 30% nos estados de replicação).
+
+- **H1: não replica pelo critério.** O Natal replica com folga: razão de chances de 2,2 a 2,6 nos quatro estados e 2,26 [1,74; 2,94] no conjunto. O dia de jogo fica significativo no conjunto, 1,18 [1,05; 1,31], mas a razão é > 1 só em 2 dos 4 estados (MG 1,24; RJ 1,72; PR 0,86; RS 0,92), abaixo dos 3 exigidos.
+- **H2: replica.** A razão |Δ log-odds| ÷ |Δ log volume| ficou entre 0,03 e 0,24 nos quatro estados e em 0,05 no conjunto, abaixo do limite de 0,5.
+- **H3: não vale pelo critério, nem em SP nem no conjunto.** A direção é a prevista em 6 das 8 comparações. No conjunto, a fração de alertas em eventos de comportamento sobe de 0,23–0,37 (volume) para 0,60–0,63 (log-odds). Mas em SP o baseline causal sobre a log-odds ainda põe 13% dos alertas em falhas (acaso: até 10%), e a STL sobre a log-odds marca sobretudo dias sem evento nem falha (67%).
+
 ## Compromisso
 
 Os resultados da replicação serão reportados qualquer que seja o resultado. Qualquer mudança nestas regras depois de olhar os dados de replicação será registrada aqui, com data e motivo.

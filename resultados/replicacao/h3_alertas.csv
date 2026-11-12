@@ -1,0 +1,241 @@
+unidade,serie,detector,ordem,dia
+SP,(a) log volume,sazonalPassado,1,2022-11-04
+SP,(a) log volume,sazonalPassado,2,2022-09-04
+SP,(a) log volume,sazonalPassado,3,2022-09-08
+SP,(a) log volume,sazonalPassado,4,2020-01-01
+SP,(a) log volume,sazonalPassado,5,2022-11-09
+SP,(a) log volume,sazonalPassado,6,2019-12-25
+SP,(a) log volume,sazonalPassado,7,2019-11-17
+SP,(a) log volume,sazonalPassado,8,2021-01-01
+SP,(a) log volume,sazonalPassado,9,2019-01-01
+SP,(a) log volume,sazonalPassado,10,2024-12-25
+SP,(a) log volume,sazonalPassado,11,2018-01-01
+SP,(a) log volume,sazonalPassado,12,2022-11-15
+SP,(a) log volume,sazonalPassado,13,2020-10-17
+SP,(a) log volume,sazonalPassado,14,2020-10-30
+SP,(a) log volume,sazonalPassado,15,2019-12-20
+SP,(a) log volume,sazonalPassado,16,2020-03-24
+SP,(a) log volume,sazonalPassado,17,2020-10-26
+SP,(a) log volume,sazonalPassado,18,2022-01-08
+SP,(a) log volume,sazonalPassado,19,2018-12-25
+SP,(a) log volume,sazonalPassado,20,2024-01-01
+SP,(a) log volume,sazonalPassado,21,2020-11-04
+SP,(a) log volume,sazonalPassado,22,2021-12-26
+SP,(a) log volume,sazonalPassado,23,2022-11-23
+SP,(a) log volume,sazonalPassado,24,2022-05-19
+SP,(a) log volume,sazonalPassado,25,2022-11-30
+SP,(a) log volume,sazonalPassado,26,2020-12-01
+SP,(a) log volume,sazonalPassado,27,2019-11-24
+SP,(a) log volume,sazonalPassado,28,2023-01-01
+SP,(a) log volume,sazonalPassado,29,2022-09-23
+SP,(a) log volume,sazonalPassado,30,2018-10-02
+SP,(a) log volume,stl,1,2022-11-04
+SP,(a) log volume,stl,2,2022-09-04
+SP,(a) log volume,stl,3,2022-09-08
+SP,(a) log volume,stl,4,2022-11-08
+SP,(a) log volume,stl,5,2020-01-01
+SP,(a) log volume,stl,6,2018-01-01
+SP,(a) log volume,stl,7,2019-01-01
+SP,(a) log volume,stl,8,2024-12-25
+SP,(a) log volume,stl,9,2021-01-01
+SP,(a) log volume,stl,10,2024-12-30
+SP,(a) log volume,stl,11,2018-12-25
+SP,(a) log volume,stl,12,2024-11-20
+SP,(a) log volume,stl,13,2020-10-30
+SP,(a) log volume,stl,14,2018-01-17
+SP,(a) log volume,stl,15,2024-05-01
+SP,(a) log volume,stl,16,2019-11-17
+SP,(a) log volume,stl,17,2017-03-09
+SP,(a) log volume,stl,18,2017-01-27
+SP,(a) log volume,stl,19,2023-01-08
+SP,(a) log volume,stl,20,2019-05-16
+SP,(a) log volume,stl,21,2020-06-28
+SP,(a) log volume,stl,22,2017-10-12
+SP,(a) log volume,stl,23,2022-01-01
+SP,(a) log volume,stl,24,2019-12-25
+SP,(a) log volume,stl,25,2019-10-15
+SP,(a) log volume,stl,26,2020-11-04
+SP,(a) log volume,stl,27,2024-07-08
+SP,(a) log volume,stl,28,2021-10-27
+SP,(a) log volume,stl,29,2019-07-08
+SP,(a) log volume,stl,30,2018-10-12
+SP,(b) log-odds álcool,sazonalPassado,1,2019-12-25
+SP,(b) log-odds álcool,sazonalPassado,2,2022-09-02
+SP,(b) log-odds álcool,sazonalPassado,3,2020-12-24
+SP,(b) log-odds álcool,sazonalPassado,4,2018-02-16
+SP,(b) log-odds álcool,sazonalPassado,5,2020-08-11
+SP,(b) log-odds álcool,sazonalPassado,6,2019-12-16
+SP,(b) log-odds álcool,sazonalPassado,7,2021-12-24
+SP,(b) log-odds álcool,sazonalPassado,8,2020-10-26
+SP,(b) log-odds álcool,sazonalPassado,9,2019-12-02
+SP,(b) log-odds álcool,sazonalPassado,10,2019-10-16
+SP,(b) log-odds álcool,sazonalPassado,11,2018-06-17
+SP,(b) log-odds álcool,sazonalPassado,12,2020-01-01
+SP,(b) log-odds álcool,sazonalPassado,13,2023-04-21
+SP,(b) log-odds álcool,sazonalPassado,14,2017-04-25
+SP,(b) log-odds álcool,sazonalPassado,15,2018-05-09
+SP,(b) log-odds álcool,sazonalPassado,16,2018-12-25
+SP,(b) log-odds álcool,sazonalPassado,17,2022-12-06
+SP,(b) log-odds álcool,sazonalPassado,18,2017-11-15
+SP,(b) log-odds álcool,sazonalPassado,19,2018-05-31
+SP,(b) log-odds álcool,sazonalPassado,20,2022-01-25
+SP,(b) log-odds álcool,sazonalPassado,21,2019-04-09
+SP,(b) log-odds álcool,sazonalPassado,22,2024-12-24
+SP,(b) log-odds álcool,sazonalPassado,23,2020-10-12
+SP,(b) log-odds álcool,sazonalPassado,24,2021-03-19
+SP,(b) log-odds álcool,sazonalPassado,25,2024-04-05
+SP,(b) log-odds álcool,sazonalPassado,26,2021-02-15
+SP,(b) log-odds álcool,sazonalPassado,27,2022-01-16
+SP,(b) log-odds álcool,sazonalPassado,28,2020-11-15
+SP,(b) log-odds álcool,sazonalPassado,29,2020-06-10
+SP,(b) log-odds álcool,sazonalPassado,30,2022-07-26
+SP,(b) log-odds álcool,stl,1,2019-12-25
+SP,(b) log-odds álcool,stl,2,2018-02-16
+SP,(b) log-odds álcool,stl,3,2020-06-10
+SP,(b) log-odds álcool,stl,4,2020-08-11
+SP,(b) log-odds álcool,stl,5,2018-06-17
+SP,(b) log-odds álcool,stl,6,2020-10-12
+SP,(b) log-odds álcool,stl,7,2017-11-22
+SP,(b) log-odds álcool,stl,8,2019-12-09
+SP,(b) log-odds álcool,stl,9,2019-11-15
+SP,(b) log-odds álcool,stl,10,2019-06-21
+SP,(b) log-odds álcool,stl,11,2022-09-02
+SP,(b) log-odds álcool,stl,12,2019-04-09
+SP,(b) log-odds álcool,stl,13,2023-04-21
+SP,(b) log-odds álcool,stl,14,2018-07-25
+SP,(b) log-odds álcool,stl,15,2018-03-27
+SP,(b) log-odds álcool,stl,16,2020-01-01
+SP,(b) log-odds álcool,stl,17,2020-07-16
+SP,(b) log-odds álcool,stl,18,2021-12-01
+SP,(b) log-odds álcool,stl,19,2020-12-26
+SP,(b) log-odds álcool,stl,20,2018-03-14
+SP,(b) log-odds álcool,stl,21,2022-06-14
+SP,(b) log-odds álcool,stl,22,2021-10-14
+SP,(b) log-odds álcool,stl,23,2022-11-11
+SP,(b) log-odds álcool,stl,24,2021-03-19
+SP,(b) log-odds álcool,stl,25,2023-07-12
+SP,(b) log-odds álcool,stl,26,2020-06-20
+SP,(b) log-odds álcool,stl,27,2020-06-28
+SP,(b) log-odds álcool,stl,28,2017-04-25
+SP,(b) log-odds álcool,stl,29,2017-12-16
+SP,(b) log-odds álcool,stl,30,2024-04-05
+Brasil sem SP,(a) log volume,sazonalPassado,1,2022-11-03
+Brasil sem SP,(a) log volume,sazonalPassado,2,2022-09-04
+Brasil sem SP,(a) log volume,sazonalPassado,3,2022-11-07
+Brasil sem SP,(a) log volume,sazonalPassado,4,2020-01-01
+Brasil sem SP,(a) log volume,sazonalPassado,5,2021-01-01
+Brasil sem SP,(a) log volume,sazonalPassado,6,2019-01-01
+Brasil sem SP,(a) log volume,sazonalPassado,7,2022-09-08
+Brasil sem SP,(a) log volume,sazonalPassado,8,2020-03-24
+Brasil sem SP,(a) log volume,sazonalPassado,9,2022-11-16
+Brasil sem SP,(a) log volume,sazonalPassado,10,2018-01-01
+Brasil sem SP,(a) log volume,sazonalPassado,11,2024-01-01
+Brasil sem SP,(a) log volume,sazonalPassado,12,2022-01-01
+Brasil sem SP,(a) log volume,sazonalPassado,13,2024-12-25
+Brasil sem SP,(a) log volume,sazonalPassado,14,2023-01-01
+Brasil sem SP,(a) log volume,sazonalPassado,15,2019-12-25
+Brasil sem SP,(a) log volume,sazonalPassado,16,2018-12-25
+Brasil sem SP,(a) log volume,sazonalPassado,17,2022-11-22
+Brasil sem SP,(a) log volume,sazonalPassado,18,2022-11-30
+Brasil sem SP,(a) log volume,sazonalPassado,19,2022-08-31
+Brasil sem SP,(a) log volume,sazonalPassado,20,2017-01-01
+Brasil sem SP,(a) log volume,sazonalPassado,21,2021-12-26
+Brasil sem SP,(a) log volume,sazonalPassado,22,2021-09-07
+Brasil sem SP,(a) log volume,sazonalPassado,23,2020-03-29
+Brasil sem SP,(a) log volume,sazonalPassado,24,2017-04-28
+Brasil sem SP,(a) log volume,sazonalPassado,25,2020-12-25
+Brasil sem SP,(a) log volume,sazonalPassado,26,2022-09-15
+Brasil sem SP,(a) log volume,sazonalPassado,27,2022-10-01
+Brasil sem SP,(a) log volume,sazonalPassado,28,2022-01-08
+Brasil sem SP,(a) log volume,sazonalPassado,29,2022-09-22
+Brasil sem SP,(a) log volume,sazonalPassado,30,2017-02-01
+Brasil sem SP,(a) log volume,stl,1,2022-09-04
+Brasil sem SP,(a) log volume,stl,2,2022-11-03
+Brasil sem SP,(a) log volume,stl,3,2022-11-07
+Brasil sem SP,(a) log volume,stl,4,2021-01-01
+Brasil sem SP,(a) log volume,stl,5,2022-09-08
+Brasil sem SP,(a) log volume,stl,6,2018-01-01
+Brasil sem SP,(a) log volume,stl,7,2022-01-01
+Brasil sem SP,(a) log volume,stl,8,2024-12-25
+Brasil sem SP,(a) log volume,stl,9,2023-01-01
+Brasil sem SP,(a) log volume,stl,10,2019-01-01
+Brasil sem SP,(a) log volume,stl,11,2024-01-01
+Brasil sem SP,(a) log volume,stl,12,2020-01-01
+Brasil sem SP,(a) log volume,stl,13,2019-12-18
+Brasil sem SP,(a) log volume,stl,14,2020-12-25
+Brasil sem SP,(a) log volume,stl,15,2018-05-01
+Brasil sem SP,(a) log volume,stl,16,2019-05-01
+Brasil sem SP,(a) log volume,stl,17,2022-08-31
+Brasil sem SP,(a) log volume,stl,18,2017-01-01
+Brasil sem SP,(a) log volume,stl,19,2017-08-31
+Brasil sem SP,(a) log volume,stl,20,2020-04-28
+Brasil sem SP,(a) log volume,stl,21,2021-12-25
+Brasil sem SP,(a) log volume,stl,22,2017-12-25
+Brasil sem SP,(a) log volume,stl,23,2018-12-18
+Brasil sem SP,(a) log volume,stl,24,2018-07-06
+Brasil sem SP,(a) log volume,stl,25,2020-12-01
+Brasil sem SP,(a) log volume,stl,26,2020-03-21
+Brasil sem SP,(a) log volume,stl,27,2018-11-15
+Brasil sem SP,(a) log volume,stl,28,2021-09-07
+Brasil sem SP,(a) log volume,stl,29,2017-10-12
+Brasil sem SP,(a) log volume,stl,30,2017-06-14
+Brasil sem SP,(b) log-odds álcool,sazonalPassado,1,2024-12-25
+Brasil sem SP,(b) log-odds álcool,sazonalPassado,2,2018-12-25
+Brasil sem SP,(b) log-odds álcool,sazonalPassado,3,2019-12-25
+Brasil sem SP,(b) log-odds álcool,sazonalPassado,4,2017-12-25
+Brasil sem SP,(b) log-odds álcool,sazonalPassado,5,2021-06-03
+Brasil sem SP,(b) log-odds álcool,sazonalPassado,6,2022-11-03
+Brasil sem SP,(b) log-odds álcool,sazonalPassado,7,2020-12-25
+Brasil sem SP,(b) log-odds álcool,sazonalPassado,8,2019-03-05
+Brasil sem SP,(b) log-odds álcool,sazonalPassado,9,2020-01-01
+Brasil sem SP,(b) log-odds álcool,sazonalPassado,10,2017-11-15
+Brasil sem SP,(b) log-odds álcool,sazonalPassado,11,2023-12-25
+Brasil sem SP,(b) log-odds álcool,sazonalPassado,12,2017-10-25
+Brasil sem SP,(b) log-odds álcool,sazonalPassado,13,2024-01-01
+Brasil sem SP,(b) log-odds álcool,sazonalPassado,14,2022-04-21
+Brasil sem SP,(b) log-odds álcool,sazonalPassado,15,2017-09-07
+Brasil sem SP,(b) log-odds álcool,sazonalPassado,16,2017-04-14
+Brasil sem SP,(b) log-odds álcool,sazonalPassado,17,2017-07-18
+Brasil sem SP,(b) log-odds álcool,sazonalPassado,18,2023-09-07
+Brasil sem SP,(b) log-odds álcool,sazonalPassado,19,2019-01-01
+Brasil sem SP,(b) log-odds álcool,sazonalPassado,20,2020-09-07
+Brasil sem SP,(b) log-odds álcool,sazonalPassado,21,2017-03-17
+Brasil sem SP,(b) log-odds álcool,sazonalPassado,22,2020-10-12
+Brasil sem SP,(b) log-odds álcool,sazonalPassado,23,2021-09-07
+Brasil sem SP,(b) log-odds álcool,sazonalPassado,24,2023-10-12
+Brasil sem SP,(b) log-odds álcool,sazonalPassado,25,2017-02-28
+Brasil sem SP,(b) log-odds álcool,sazonalPassado,26,2020-01-14
+Brasil sem SP,(b) log-odds álcool,sazonalPassado,27,2019-08-26
+Brasil sem SP,(b) log-odds álcool,sazonalPassado,28,2019-04-19
+Brasil sem SP,(b) log-odds álcool,sazonalPassado,29,2021-04-16
+Brasil sem SP,(b) log-odds álcool,sazonalPassado,30,2019-09-20
+Brasil sem SP,(b) log-odds álcool,stl,1,2024-12-25
+Brasil sem SP,(b) log-odds álcool,stl,2,2017-11-15
+Brasil sem SP,(b) log-odds álcool,stl,3,2021-06-03
+Brasil sem SP,(b) log-odds álcool,stl,4,2022-11-03
+Brasil sem SP,(b) log-odds álcool,stl,5,2020-12-25
+Brasil sem SP,(b) log-odds álcool,stl,6,2018-12-25
+Brasil sem SP,(b) log-odds álcool,stl,7,2017-12-25
+Brasil sem SP,(b) log-odds álcool,stl,8,2019-03-05
+Brasil sem SP,(b) log-odds álcool,stl,9,2020-10-12
+Brasil sem SP,(b) log-odds álcool,stl,10,2017-10-25
+Brasil sem SP,(b) log-odds álcool,stl,11,2023-09-07
+Brasil sem SP,(b) log-odds álcool,stl,12,2019-04-19
+Brasil sem SP,(b) log-odds álcool,stl,13,2022-04-21
+Brasil sem SP,(b) log-odds álcool,stl,14,2019-11-15
+Brasil sem SP,(b) log-odds álcool,stl,15,2022-09-07
+Brasil sem SP,(b) log-odds álcool,stl,16,2019-12-24
+Brasil sem SP,(b) log-odds álcool,stl,17,2019-01-01
+Brasil sem SP,(b) log-odds álcool,stl,18,2018-06-27
+Brasil sem SP,(b) log-odds álcool,stl,19,2017-09-07
+Brasil sem SP,(b) log-odds álcool,stl,20,2019-08-26
+Brasil sem SP,(b) log-odds álcool,stl,21,2017-07-18
+Brasil sem SP,(b) log-odds álcool,stl,22,2021-11-05
+Brasil sem SP,(b) log-odds álcool,stl,23,2019-12-18
+Brasil sem SP,(b) log-odds álcool,stl,24,2017-02-28
+Brasil sem SP,(b) log-odds álcool,stl,25,2024-08-27
+Brasil sem SP,(b) log-odds álcool,stl,26,2020-05-28
+Brasil sem SP,(b) log-odds álcool,stl,27,2017-11-02
+Brasil sem SP,(b) log-odds álcool,stl,28,2018-07-05
+Brasil sem SP,(b) log-odds álcool,stl,29,2018-01-08
+Brasil sem SP,(b) log-odds álcool,stl,30,2019-08-03
