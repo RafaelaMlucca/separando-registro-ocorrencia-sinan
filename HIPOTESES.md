@@ -46,6 +46,20 @@ Proposta: usar os casos **sem** suspeita de uso de álcool pelo agressor como s�
 - Pandemia (16/03 a 31/05/2020): a composição mudou?
 - Composição só nos municípios que continuaram notificando durante as falhas, para saber se a pequena queda da log-odds em SP é efeito de mistura entre municípios.
 
+## Esclarecimentos (12/11/2026, antes de olhar os dados de replicação)
+
+Pontos que o texto acima deixava ambíguos, resolvidos ao escrever o código:
+
+1. **UF de residência** = dois primeiros dígitos de `COD_MUNICIPIO_RESID`, como no notebook 01.
+2. **Brasil sem SP** = todos os outros 26 estados que passam na regra de qualidade.
+3. **Falhas por estado.** A regra de falha é aplicada a cada estado separadamente, com semanas sem nenhum município notificante contadas como zero.
+4. **H1 no conjunto:** modelo binomial sobre as somas de A e N dos estados incluídos, retirando de cada dia os casos dos estados que estão em semana de falha. O Poisson do conjunto (descritivo) usa as mesmas somas, com offset para a fração do volume esperado que ficou na amostra.
+5. **H2 no conjunto:** somam-se os casos de todos os episódios de falha (estado × semana) e das 5 semanas em volta de cada um, e aplica-se o critério ao total. Um estado de replicação sem nenhuma semana de falha conta como "não replicou" na regra de 3 em 4.
+6. **H3 no conjunto:** a regra de falha é aplicada à série agregada (municípios notificantes de todos os estados incluídos).
+7. **H3, classificação dos alertas,** nesta ordem: *falha* (dia em semana de falha); *Ano Novo* (1º ou 2 de janeiro); *comportamento* (até ±1 dia do Natal, de um jogo, do Carnaval ou de outra data de `calendario.csv`, exceto a Confraternização Universal); *outro*.
+8. **H3 vale numa unidade (SP ou o conjunto)** se as duas previsões valem para os dois detectores.
+9. **Limitação:** `calendario.csv` foi gerado com os feriados de SP. Nos outros estados, "demais feriados" inclui o 9 de julho (feriado só de SP) e deixa de fora feriados estaduais.
+
 ## Compromisso
 
 Os resultados da replicação serão reportados qualquer que seja o resultado. Qualquer mudança nestas regras depois de olhar os dados de replicação será registrada aqui, com data e motivo.
