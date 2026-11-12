@@ -84,6 +84,12 @@ z_t = (A_t − n_t p̂) / √( n_t p̂ (1 − p̂) (1 + n_t / m) )
 
 **Comparação** com os detectores de volume da H3 (baseline causal e STL sobre o log do volume), usando a mesma seleção de 30 alertas em 2017–2024, as mesmas categorias e o mesmo acaso. Unidades: SP, MG, RJ, PR, RS e Brasil sem SP.
 
+**Resultado (12/11/2026; exploratório).** Script: `scripts/exploratoria_zscore.py`. Tabela: `resultados/replicacao/exploratoria_zscore.csv`.
+
+- **SP e Brasil sem SP** (56 e 142 casos classificados por dia): o |z| de composição não pôs nenhum dos 30 alertas em semana de falha, contra 10%–27% dos detectores de volume. A fração em eventos de comportamento ficou entre 50% e 73%, contra 20%–37% do volume. Com o z positivo, chegou a 60%–87%.
+- **MG, RJ, PR e RS** (14 a 24 casos classificados por dia): as falhas também quase somem dos alertas (0% a 7%), mas a maioria dos alertas cai em dias sem evento conhecido (43%–77%), e a fração em eventos de comportamento fica entre 17% e 50%.
+- **Leitura:** o escore de composição separa bem os tipos de anomalia quando há volume. Com menos de uns 25 casos classificados por dia, ainda descarta as falhas, mas os eventos se perdem no ruído. Parte dos "outros" nos estados pode ser feriado estadual ausente de `calendario.csv`.
+
 ## Compromisso
 
 Os resultados da replicação serão reportados qualquer que seja o resultado. Qualquer mudança nestas regras depois de olhar os dados de replicação será registrada aqui, com data e motivo.
