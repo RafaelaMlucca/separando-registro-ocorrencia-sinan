@@ -90,6 +90,26 @@ z_t = (A_t − n_t p̂) / √( n_t p̂ (1 − p̂) (1 + n_t / m) )
 - **MG, RJ, PR e RS** (14 a 24 casos classificados por dia): as falhas também quase somem dos alertas (0% a 7%), mas a maioria dos alertas cai em dias sem evento conhecido (43%–77%), e a fração em eventos de comportamento fica entre 17% e 50%.
 - **Leitura:** o escore de composição separa bem os tipos de anomalia quando há volume. Com menos de uns 25 casos classificados por dia, ainda descarta as falhas, mas os eventos se perdem no ruído. Parte dos "outros" nos estados pode ser feriado estadual ausente de `calendario.csv`.
 
+## Confirmação em 2025 (12/11/2026, antes de olhar os dados de 2025 para esta análise)
+
+O período de 1º/01 a 28/09/2025 (dados preliminares) nunca foi usado em análises de álcool ou de detecção. Ele só apareceu em tabelas descritivas do notebook 01 (atraso, preenchimento, dia 1º).
+
+- **Unidades confirmatórias:** SP e Brasil sem SP, as que têm 50 ou mais casos classificados por dia. MG, RJ, PR e RS entram só como descrição.
+- **Escores:** composição |z| causal e retrospectiva (definidos na seção anterior), comparados, respectivamente, ao baseline causal e à STL sobre o log do volume. Tudo calculado na série de 2011 até 28/09/2025.
+- **Alertas:** top 10 entre 1º/01 e 28/09/2025, com exclusão de ±3 dias. O k cai de 30 para 10 porque o período tem 271 dias, e não 2.922.
+- **Categorias, nesta ordem:**
+  - *falha*: semana de falha pela regra de cobertura;
+  - *atraso*: 01 a 28/09/2025, quando parte das notificações tardias ainda não tinha entrado na base;
+  - *Ano Novo*: 1º e 2/01;
+  - *comportamento*: até ±1 dia de uma data de `calendario.csv`, exceto a Confraternização Universal;
+  - *outro*.
+- **Acaso:** a mesma seleção sobre 500 vetores de scores aleatórios.
+- **Critérios,** para cada par (causal × causal e retrospectivo × retrospectivo):
+  - **C1:** a fração de alertas em *falha* + *atraso* é menor na composição que no volume. Se o volume não tiver nenhum alerta nessas categorias, C1 é "não testável".
+  - **C2:** a fração em *comportamento* é maior na composição que no volume e maior que o percentil 95 do acaso.
+- **Veredito:** confirma numa unidade se C2 vale nos dois pares e C1 vale ou não é testável nos dois. **Confirmado** se confirmar em SP e no conjunto; **parcial** se em só um deles.
+- **Limitação conhecida:** 2025 não tem Natal nem jogos do Brasil no período. Os eventos são Carnaval e feriados com efeito menor, o que reduz o poder do teste.
+
 ## Compromisso
 
 Os resultados da replicação serão reportados qualquer que seja o resultado. Qualquer mudança nestas regras depois de olhar os dados de replicação será registrada aqui, com data e motivo.
