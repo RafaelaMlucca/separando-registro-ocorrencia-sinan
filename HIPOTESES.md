@@ -352,6 +352,23 @@ Mesmos parâmetros e critérios, injeções em janeiro–agosto de 2025. O perí
 
 **Registro de um detalhe da tipagem.** Na injeção, a composição da série "três camadas" foi calculada com as contagens corrigidas. Os pesos aumentam as contagens sem aumentar a informação e inflam o escore dentro das janelas corrigidas. Nos dados reais (`painel_real.py`) a composição passou a vir sempre da série observada, e só o volume muda com a correção. As frações de tipagem da injeção ficam como rodaram.
 
+## Conferência dos dois achados da base nos arquivos originais do DATASUS (24/11/2026, antes de baixar os arquivos)
+
+**Motivo.** Os dois achados sobre a base (nenhuma notificação com data de 1 a 10/09/2022 e de 1 a 10/11/2022; data de ocorrência igual à de notificação em 100% dos registros de 2011 a 2015) foram vistos na consolidação do projeto Flor de Aço. Podem ser da fonte ou ter sido criados na consolidação. O artigo se apoia nos dois.
+
+**Arquivos.** `VIOLBR11.dbc` a `VIOLBR24.dbc` (pasta `FINAIS`) e `VIOLBR25.dbc` (pasta `PRELIM`) do FTP do DATASUS (`ftp.datasus.gov.br/dissemin/publicos/SINAN/DADOS/`), baixados hoje. Ficam registrados o tamanho, a data de modificação no servidor e o SHA-256 de cada arquivo. Antes de baixar só vi a listagem do FTP: os arquivos finais têm data de 24/07/2026 e o preliminar de 2025, de 19/10/2026.
+
+**Perguntas e critérios, escritos antes de abrir os arquivos.**
+
+- **C1. Lacunas de 2022.** Conto os registros por data de notificação (todos os arquivos juntos; todos os registros, e só mulheres) e comparo cada um dos 20 dias com a mediana do mesmo dia da semana nas 8 semanas anteriores, que é a regra do método. *Está na fonte* se os 20 dias tiverem até 15% da referência (o limiar do método). *É da consolidação* se tiverem 50% ou mais. Entre os dois, relato como parcial. O mesmo para 30/10/2020. Em seguida aplico a mesma regra a todo o período de 2011 a 2024, para listar outros dias de lacuna que existam na fonte (descritivo).
+- **C2. Datas antes de 2016.** Por arquivo, a fração de registros com data de ocorrência igual à de notificação, entre os que têm as duas datas (todos os registros, e só mulheres). *Está na fonte* se a fração for de 99% ou mais em cada arquivo de 2011 a 2015 e ficar abaixo de 70% a partir de 2016. *É da consolidação* se os arquivos de 2011 a 2015 tiverem fração abaixo de 70%, como os seguintes.
+- **C3. A consolidação corresponde aos arquivos atuais? (descritivo)** Número de registros de mulheres sem lesão autoprovocada por arquivo, no DATASUS e na consolidação, e a contagem diária por data de notificação nas duas.
+- **C4. Campos que o artigo diz não ter (descritivo).** Se os arquivos originais trazem a unidade notificadora e a data de digitação, e com que preenchimento. O artigo aponta a falta dos dois como limitação.
+
+**O que muda conforme o resultado.** Só a redação do artigo e do README (o que é "da base" e o que é "do DATASUS") e a lista de limitações. Nenhuma série é recalculada nesta etapa. Se um achado for da consolidação, isso entra como limitação das etapas anteriores, e qualquer reanálise com os arquivos originais será descrita aqui antes de rodar.
+
+Script: `scripts/conferencia_datasus.py`. Saídas em `resultados/conferencia_datasus/`.
+
 ## Compromisso
 
 Os resultados da replicação serão reportados qualquer que seja o resultado. Qualquer mudança nestas regras depois de olhar os dados de replicação será registrada aqui, com data e motivo.
