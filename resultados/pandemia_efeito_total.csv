@@ -1,0 +1,9 @@
+variante,modelo,observado,esperado,esperadoInf,esperadoSup,efeitoPct,efeitoInfPct,efeitoSupPct
+bruta,ets,4145,5616.2,4947.6,6150.1,-26.2,-32.6,-16.2
+bruta,mlp,4145,6534.3,5583.6,7922.2,-36.6,-47.7,-25.8
+bruta,sazonalIngenuo,4145,5839.1,4892.5,7350.6,-29.0,-43.6,-15.3
+bruta,stlArima,4145,5687.6,4978.8,6899.6,-27.1,-39.9,-16.7
+limpa,ets,4145,5596.7,4944.8,6046.8,-25.9,-31.5,-16.2
+limpa,mlp,4145,6207.9,5304.0,7540.7,-33.2,-45.0,-21.9
+limpa,sazonalIngenuo,4145,5839.1,4892.5,7350.6,-29.0,-43.6,-15.3
+limpa,stlArima,4145,5716.4,5011.1,6971.5,-27.5,-40.5,-17.3

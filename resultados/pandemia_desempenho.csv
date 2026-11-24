@@ -1,0 +1,9 @@
+variante,modelo,mase,maeLog,viesLog,erroTotalMediano,erroTotalAbsMedio
+bruta,ets,0.595,0.117,0.028,0.045,0.081
+bruta,mlp,0.757,0.149,0.048,0.051,0.115
+bruta,sazonalIngenuo,0.945,0.188,0.12,0.113,0.155
+bruta,stlArima,0.776,0.152,0.043,0.024,0.109
+limpa,ets,0.586,0.115,0.025,0.046,0.078
+limpa,mlp,0.733,0.144,0.043,0.049,0.11
+limpa,sazonalIngenuo,0.937,0.186,0.118,0.113,0.154
+limpa,stlArima,0.772,0.151,0.04,0.024,0.11

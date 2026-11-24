@@ -1,0 +1,9 @@
+variante,modelo,n,cobertura,larguraPct
+bruta,ets,35,0.657,21.969
+bruta,mlp,35,0.8,40.679
+bruta,sazonalIngenuo,35,0.943,55.087
+bruta,stlArima,35,0.8,44.219
+limpa,ets,35,0.743,22.601
+limpa,mlp,35,0.8,40.826
+limpa,sazonalIngenuo,35,0.943,55.087
+limpa,stlArima,35,0.8,45.367

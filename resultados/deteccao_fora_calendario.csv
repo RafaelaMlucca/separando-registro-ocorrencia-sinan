@@ -1,0 +1,18 @@
+semana,detectores,nDet,dia,casos,excesso
+2017-01-23/2017-01-29,"['lstm_s0', 'mlp_s0', 'mpNivel', 'sazonalCentrado', 'stl', 'tcn_s0']",6,2017-01-27,24,0.53
+2019-05-13/2019-05-19,"['lstm_s0', 'mlp_s0', 'stl']",3,2019-05-16,31,0.57
+2019-11-11/2019-11-17,"['lstm_s0', 'mlp_s0', 'sazonalCentrado', 'sazonalPassado', 'stl']",5,2019-11-17,25,0.35
+2019-11-18/2019-11-24,"['sazonalCentrado', 'sazonalPassado', 'tcn_s0']",3,2019-11-19,20,0.42
+2019-12-16/2019-12-22,"['lstm_s0', 'mlp_s0', 'sazonalPassado', 'tcn_s0']",4,2019-12-20,81,1.64
+2020-03-23/2020-03-29,"['lstm_s0', 'mlp_s0', 'sazonalPassado', 'tcn_s0']",4,2020-03-23,39,0.59
+2020-06-22/2020-06-28,"['mpZnorm', 'sazonalCentrado', 'stl']",3,2020-06-25,52,1.02
+2020-10-12/2020-10-18,"['lstm_s0', 'mlp_s0', 'sazonalPassado', 'tcn_s0']",4,2020-10-16,21,0.64
+2020-10-26/2020-11-01,"['lstm_s0', 'mlp_s0', 'sazonalCentrado', 'sazonalPassado', 'stl', 'tcn_s0']",6,2020-10-26,21,0.57
+2020-11-02/2020-11-08,"['lstm_s0', 'mlp_s0', 'sazonalCentrado', 'sazonalPassado']",4,2020-11-04,16,0.45
+2020-11-30/2020-12-06,"['lstm_s0', 'mlp_s0', 'sazonalPassado']",3,2020-12-01,63,1.77
+2020-12-14/2020-12-20,"['mlp_s0', 'sazonalPassado', 'tcn_s0']",3,2020-12-20,93,1.42
+2022-01-03/2022-01-09,"['mpNivel', 'sazonalCentrado', 'sazonalPassado']",3,2022-01-03,65,0.94
+2022-05-16/2022-05-22,"['lstm_s0', 'mlp_s0', 'mpNivel', 'sazonalCentrado', 'sazonalPassado', 'tcn_s0']",6,2022-05-17,48,0.76
+2022-08-29/2022-09-04,"['lstm_s0', 'mlp_s0', 'mpNivel', 'sazonalCentrado', 'sazonalPassado', 'stl', 'tcn_s0']",7,2022-08-31,52,0.71
+2022-10-31/2022-11-06,"['lstm_s0', 'mlp_s0', 'mpNivel', 'sazonalCentrado', 'stl', 'tcn_s0']",6,2022-10-31,77,0.93
+2022-11-07/2022-11-13,"['lstm_s0', 'mlp_s0', 'mpNivel', 'sazonalCentrado', 'sazonalPassado', 'stl', 'tcn_s0']",7,2022-11-07,15,0.18
