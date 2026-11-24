@@ -7,5 +7,6 @@ statsmodels>=0.14
 stumpy>=1.12
 scikit-learn>=1.4
 holidays>=0.50
+datasus-dbc>=0.1
 torch>=2.2
 jupyterlab

@@ -1,0 +1,134 @@
+lido VIOLBR11.dbc: 107530 registros, 0 apagados
+lido VIOLBR12.dbc: 157033 registros, 0 apagados
+lido VIOLBR13.dbc: 188728 registros, 0 apagados
+lido VIOLBR14.dbc: 198113 registros, 0 apagados
+lido VIOLBR15.dbc: 227901 registros, 0 apagados
+lido VIOLBR16.dbc: 243259 registros, 0 apagados
+lido VIOLBR17.dbc: 307367 registros, 0 apagados
+lido VIOLBR18.dbc: 350354 registros, 0 apagados
+lido VIOLBR19.dbc: 405497 registros, 0 apagados
+lido VIOLBR20.dbc: 326503 registros, 0 apagados
+lido VIOLBR21.dbc: 373262 registros, 0 apagados
+lido VIOLBR22.dbc: 442680 registros, 0 apagados
+lido VIOLBR23.dbc: 588388 registros, 0 apagados
+lido VIOLBR24.dbc: 616548 registros, 0 apagados
+lido VIOLBR25.dbc: 737540 registros, 0 apagados
+
+== C3. A consolidação corresponde aos arquivos atuais?
+              datasus_registros  datasus_mulheres_sem_autoprovocada  consolidacao  diferenca  diferenca_pct
+VIOLBR11.dbc             107530                               65337         65337          0           0.00
+VIOLBR12.dbc             157033                               95126         95126          0           0.00
+VIOLBR13.dbc             188728                              115507        115507          0           0.00
+VIOLBR14.dbc             198113                              124043        124043          0           0.00
+VIOLBR15.dbc             227901                              132909        132909          0           0.00
+VIOLBR16.dbc             243259                              145702        145702          0           0.00
+VIOLBR17.dbc             307367                              174119        174119          0           0.00
+VIOLBR18.dbc             350354                              191136        191136          0           0.00
+VIOLBR19.dbc             405497                              199429        199429          0           0.00
+VIOLBR20.dbc             326503                              165917        165917          0           0.00
+VIOLBR21.dbc             373262                              187413        187413          0           0.00
+VIOLBR22.dbc             442680                              219718        219718          0           0.00
+VIOLBR23.dbc             588388                              292852        292852          0           0.00
+VIOLBR24.dbc             616548                              305961        305961          0           0.00
+VIOLBR25.dbc             737540                              357067        330782     -26285          -7.36
+dias de 2011 a 2024 com a mesma contagem nas duas: 100.0%; correlação diária: 1.0000; maior diferença absoluta num dia: 0
+
+== C1. Lacunas de 2022 (e 30/10/2020)
+        unidade       data dia_semana  datasus_todos  ref_datasus_todos  razao_datasus_todos  datasus_mulheres  ref_datasus_mulheres  razao_datasus_mulheres  consolidacao  ref_consolidacao  razao_consolidacao
+         Brasil 2022-09-01        qui             39             1407.0                0.028                20                 709.0                   0.028            20             709.0               0.028
+         Brasil 2022-09-02        sex             53             1328.5                0.040                31                 674.0                   0.046            31             674.0               0.046
+         Brasil 2022-09-03        sáb             25              820.5                0.030                 7                 389.5                   0.018             7             389.5               0.018
+         Brasil 2022-09-04        dom             27              958.0                0.028                10                 455.5                   0.022            10             455.5               0.022
+         Brasil 2022-09-05        seg             48             1918.0                0.025                24                 972.0                   0.025            24             972.0               0.025
+         Brasil 2022-09-06        ter             51             1538.5                0.033                20                 791.0                   0.025            20             791.0               0.025
+         Brasil 2022-09-07        qua             18             1487.0                0.012                 4                 743.0                   0.005             4             743.0               0.005
+         Brasil 2022-09-08        qui             46             1407.0                0.033                20                 709.0                   0.028            20             709.0               0.028
+         Brasil 2022-09-09        sex             49             1328.5                0.037                18                 674.0                   0.027            18             674.0               0.027
+         Brasil 2022-09-10        sáb             20              820.5                0.024                 7                 389.5                   0.018             7             389.5               0.018
+         Brasil 2022-11-01        ter             62             1754.0                0.035                27                 847.0                   0.032            27             847.0               0.032
+         Brasil 2022-11-02        qua             21             1720.5                0.012                 2                 839.5                   0.002             2             839.5               0.002
+         Brasil 2022-11-03        qui             52             1653.0                0.031                24                 795.5                   0.030            24             795.5               0.030
+         Brasil 2022-11-04        sex             53             1546.5                0.034                22                 757.0                   0.029            22             757.0               0.029
+         Brasil 2022-11-05        sáb             18              990.5                0.018                 6                 455.5                   0.013             6             455.5               0.013
+         Brasil 2022-11-06        dom             15             1118.5                0.013                 5                 511.0                   0.010             5             511.0               0.010
+         Brasil 2022-11-07        seg             65             2136.5                0.030                33                1050.5                   0.031            33            1050.5               0.031
+         Brasil 2022-11-08        ter             57             1754.0                0.032                30                 847.0                   0.035            30             847.0               0.035
+         Brasil 2022-11-09        qua             49             1720.5                0.028                22                 839.5                   0.026            22             839.5               0.026
+         Brasil 2022-11-10        qui             49             1653.0                0.030                28                 795.5                   0.035            28             795.5               0.035
+         Brasil 2020-10-30        sex            570              973.5                0.586               260                 511.5                   0.508           260             511.5               0.508
+SP (residência) 2022-09-01        qui              0              364.0                0.000                 0                 174.5                   0.000             0             174.5               0.000
+SP (residência) 2022-09-02        sex              0              349.0                0.000                 0                 172.5                   0.000             0             172.5               0.000
+SP (residência) 2022-09-03        sáb              0              221.5                0.000                 0                 104.0                   0.000             0             104.0               0.000
+SP (residência) 2022-09-04        dom              0              251.5                0.000                 0                 124.5                   0.000             0             124.5               0.000
+SP (residência) 2022-09-05        seg              0              474.0                0.000                 0                 239.5                   0.000             0             239.5               0.000
+SP (residência) 2022-09-06        ter              0              384.0                0.000                 0                 190.0                   0.000             0             190.0               0.000
+SP (residência) 2022-09-07        qua              0              388.0                0.000                 0                 177.0                   0.000             0             177.0               0.000
+SP (residência) 2022-09-08        qui              0              364.0                0.000                 0                 174.5                   0.000             0             174.5               0.000
+SP (residência) 2022-09-09        sex              0              349.0                0.000                 0                 172.5                   0.000             0             172.5               0.000
+SP (residência) 2022-09-10        sáb              0              221.5                0.000                 0                 104.0                   0.000             0             104.0               0.000
+SP (residência) 2022-11-01        ter              0              430.0                0.000                 0                 192.5                   0.000             0             192.5               0.000
+SP (residência) 2022-11-02        qua              0              413.5                0.000                 0                 192.0                   0.000             0             192.0               0.000
+SP (residência) 2022-11-03        qui              0              440.5                0.000                 0                 207.5                   0.000             0             207.5               0.000
+SP (residência) 2022-11-04        sex              0              390.5                0.000                 0                 180.5                   0.000             0             180.5               0.000
+SP (residência) 2022-11-05        sáb              0              254.5                0.000                 0                 113.0                   0.000             0             113.0               0.000
+SP (residência) 2022-11-06        dom              0              308.5                0.000                 0                 140.0                   0.000             0             140.0               0.000
+SP (residência) 2022-11-07        seg              0              525.5                0.000                 0                 255.5                   0.000             0             255.5               0.000
+SP (residência) 2022-11-08        ter              0              430.0                0.000                 0                 192.5                   0.000             0             192.5               0.000
+SP (residência) 2022-11-09        qua              1              413.5                0.002                 0                 192.0                   0.000             0             192.0               0.000
+SP (residência) 2022-11-10        qui              0              440.5                0.000                 0                 207.5                   0.000             0             207.5               0.000
+SP (residência) 2020-10-30        sex             49              226.5                0.216                19                 107.5                   0.177            19             107.5               0.177
+
+C1, 20 dias de 2022, Brasil, todos os registros do DATASUS: razão de 0.012 a 0.040 -> ESTÁ NA FONTE
+C1, 30/10/2020, Brasil: DATASUS 570 (razão 0.586), consolidação 260 (razão 0.508)
+C1, 30/10/2020, SP (residência): DATASUS 49 (razão 0.216), consolidação 19 (razão 0.177)
+
+Registros do DATASUS nos 20 dias de 2022, por UF de notificação: 817 no total; UFs com algum registro: {'ES': 817} (razão para a referência: {'ES': 0.869}); UFs com zero: 26
+Os mesmos registros, por UF de residência: {'ES': 814, 'RJ': 2, 'SP': 1}
+30/10/2020, por UF de notificação (razão para a referência, ordem crescente):
+  RO 0.00, SP 0.22, PA 0.22, RR 0.29, ES 0.33, RJ 0.43, RN 0.47, SE 0.50, AL 0.50, PR 0.51, TO 0.64, DF 0.68, MT 0.71, CE 0.73, PE 0.73, PB 0.82, MA 0.86, MG 0.88, BA 0.96, RS 0.96, SC 0.97, GO 0.97, AM 1.00, AC 1.00, MS 1.33, PI 1.43, AP 4.00
+
+Dias com até 15% da referência, 2011 a 2024, por série:
+  Brasil, datasus_todos: 20 dias; fora dos 21 já conhecidos: []
+  Brasil, datasus_mulheres: 20 dias; fora dos 21 já conhecidos: []
+  Brasil, consolidacao: 20 dias; fora dos 21 já conhecidos: []
+  SP (residência), datasus_todos: 20 dias; fora dos 21 já conhecidos: []
+  SP (residência), datasus_mulheres: 20 dias; fora dos 21 já conhecidos: []
+  SP (residência), consolidacao: 20 dias; fora dos 21 já conhecidos: []
+
+== C2. Data de ocorrência igual à de notificação, por arquivo
+     arquivo  n_datasus_todos  iguais_datasus_todos  ocor_antes_datasus_todos  sem_data_ocor_datasus_todos  iguais_datasus_mulheres  n_consolidacao  iguais_consolidacao  sem_data_ocor_consolidacao
+VIOLBR11.dbc           107530                1.0000                    0.0000                       0.0000                   1.0000           65337               1.0000                      0.0000
+VIOLBR12.dbc           157033                1.0000                    0.0000                       0.0000                   1.0000           95126               1.0000                      0.0000
+VIOLBR13.dbc           188728                1.0000                    0.0000                       0.0000                   1.0000          115507               1.0000                      0.0000
+VIOLBR14.dbc           198113                1.0000                    0.0000                       0.0000                   1.0000          124043               1.0000                      0.0000
+VIOLBR15.dbc           227901                1.0000                    0.0000                       0.0000                   1.0000          132909               1.0000                      0.0000
+VIOLBR16.dbc           243259                0.4904                    0.5096                       0.0000                   0.4697          145702               0.4697                      0.0000
+VIOLBR17.dbc           307367                0.4928                    0.5072                       0.0000                   0.4693          174119               0.4693                      0.0000
+VIOLBR18.dbc           350354                0.5034                    0.4965                       0.0000                   0.4802          191136               0.4802                      0.0000
+VIOLBR19.dbc           405496                0.5186                    0.4814                       0.0000                   0.4824          199428               0.4824                      0.0000
+VIOLBR20.dbc           326503                0.5362                    0.4638                       0.0000                   0.4923          165917               0.4923                      0.0000
+VIOLBR21.dbc           372737                0.5230                    0.4770                       0.0014                   0.4778          187061               0.4778                      0.0019
+VIOLBR22.dbc           442680                0.5255                    0.4745                       0.0000                   0.4792          219718               0.4792                      0.0000
+VIOLBR23.dbc           588388                0.5246                    0.4754                       0.0000                   0.4727          292852               0.4727                      0.0000
+VIOLBR24.dbc           616548                0.5148                    0.4852                       0.0000                   0.4656          305961               0.4656                      0.0000
+VIOLBR25.dbc           713612                0.5134                    0.4866                       0.0324                   0.4657          314516               0.4608                      0.0492
+
+C2, DATASUS, todos os registros: iguais em 2011-2015 de 100.0% a 100.0%; de 2016 em diante de 49.0% a 53.6% -> ESTÁ NA FONTE
+
+== C4. Unidade notificadora e data de digitação nos arquivos originais
+     arquivo  tem_unidade_notificadora  data_digitacao_preenchida  digitacao_menos_notificacao_mediana_dias  digitacao_ate_7_dias  digitacao_ate_30_dias  digitacao_antes_da_notificacao
+VIOLBR11.dbc                     False                     1.0000                                      17.0                0.3092                 0.6364                             0.0
+VIOLBR12.dbc                     False                     1.0000                                      16.0                0.3039                 0.6460                             0.0
+VIOLBR13.dbc                     False                     1.0000                                      17.0                0.3013                 0.6364                             0.0
+VIOLBR14.dbc                     False                     1.0000                                      16.0                0.3074                 0.6595                             0.0
+VIOLBR15.dbc                     False                     1.0000                                      15.0                0.3229                 0.6703                             0.0
+VIOLBR16.dbc                     False                     1.0000                                      14.0                0.3357                 0.6891                             0.0
+VIOLBR17.dbc                     False                     1.0000                                      13.0                0.3547                 0.7183                             0.0
+VIOLBR18.dbc                     False                     1.0000                                      13.0                0.3490                 0.7171                             0.0
+VIOLBR19.dbc                     False                     0.9999                                      13.0                0.3601                 0.7144                             0.0
+VIOLBR20.dbc                     False                     0.9780                                      13.0                0.3578                 0.6868                             0.0
+VIOLBR21.dbc                     False                     0.9746                                      13.0                0.3517                 0.7077                             0.0
+VIOLBR22.dbc                     False                     1.0000                                      11.0                0.4036                 0.7586                             0.0
+VIOLBR23.dbc                     False                     1.0000                                       9.0                0.4534                 0.7772                             0.0
+VIOLBR24.dbc                     False                     1.0000                                       9.0                0.4610                 0.7826                             0.0
+VIOLBR25.dbc                     False                     1.0000                                       8.0                0.4798                 0.7972                             0.0

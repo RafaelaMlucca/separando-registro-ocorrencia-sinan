@@ -369,6 +369,32 @@ Mesmos parâmetros e critérios, injeções em janeiro–agosto de 2025. O perí
 
 Script: `scripts/conferencia_datasus.py`. Saídas em `resultados/conferencia_datasus/`.
 
+### Resultado da conferência (24/11/2026)
+
+Foram lidos 15 arquivos, com 5.270.703 registros e nenhum marcado como apagado. Tamanho, data no servidor e SHA-256 de cada um estão em `arquivos.csv`.
+
+| Pergunta | Resultado |
+|---|---|
+| C1. Lacunas de 2022 | **Estão na fonte.** Nos 20 dias, o país tem de 1,2% a 4,0% da referência (15 a 65 registros por dia, contra 820 a 2.137). |
+| C1. 30/10/2020 | **Parcial, e na fonte.** O país tem 59% da referência; os residentes em SP, 22%. |
+| C2. Datas antes de 2016 | **Está na fonte.** A data de ocorrência é igual à de notificação em 100,0% dos 879.305 registros de 2011 a 2015, e em 49% a 54% de 2016 em diante. |
+| C3. Consolidação e arquivos atuais | **Idênticas de 2011 a 2024**: mesma contagem em cada arquivo e em cada dia. Em 2025 a consolidação tem 7,4% menos registros que o arquivo preliminar atual. |
+| C4. Campos | Os arquivos públicos **não trazem a unidade notificadora** e **trazem a data de digitação**, preenchida em 97,5% a 100% dos registros. |
+
+**C1 corrige o que eu tinha escrito.** Escrevi que não havia nenhuma notificação nesses 20 dias "em nenhuma das unidades". Isso vale para SP, MG, PR e RS, mas não para o país: há 817 registros nos arquivos do DATASUS (360 de mulheres sem lesão autoprovocada, os mesmos da consolidação). **Todos os 817 foram notificados no Espírito Santo**, que manteve 87% da sua referência nesses dias; as outras 26 UFs têm zero. Por residência, 814 são do ES, 2 do RJ e 1 de SP. No conjunto "Brasil sem SP", portanto, os dias de lacuna não estão vazios: têm as fichas do ES. O método descarta as notificações feitas em dia de lacuna e estima esses dias pelas demais (`usavel = ~gapExt[u.s]` em `painel.py`), de modo que essas fichas não entram duas vezes; nada foi rodado de novo.
+
+**Leitura feita depois de ver o resultado (não estava no plano).** O Espírito Santo deixou o SINAN em 2020 e registra a violência em sistema próprio, o e-SUS VS, segundo a secretaria de saúde do estado: "Em 2020, o ES deixa o sistema de registro do Ministério da Saúde: o SINAN e passa a usar sistema próprio: ESUS-VS" ([relatório de 10/01/2022](https://saude.es.gov.br/Media/sesa/DANTS/viol%C3%AAncia-cultura%20de%20paz/RELATORIO%20VIOLENCIA%20dados%202020-2021%20EM%2012.01.22.pdf)). A lacuna atinge as 26 UFs que registram no SINAN e poupa a única que não registra. Isso é o que se espera de uma perda no sistema nacional e não de uma queda da violência. A causa continua desconhecida.
+
+**Outros dias de lacuna.** Com a regra de até 15% da referência, de 2011 a 2024 só esses 20 dias são marcados, no país e em SP, nos arquivos do DATASUS e na consolidação. O dia 30/10/2020 fica acima do limiar nesta conferência (22% em SP, com todos os registros). Por UF de notificação, esse dia tem 0% da referência em RO, 22% em SP e no PA, 43% no RJ, 51% no PR, 88% em MG e 96% no RS: é uma perda parcial e desigual, não uma lacuna nacional.
+
+**C2 em detalhe.** Nos cinco arquivos de 2011 a 2015 não há um único registro com as duas datas diferentes. De 2016 em diante a fração de datas iguais vai de 49,0% a 53,6% (todos os registros) e de 46,6% a 49,2% (mulheres sem lesão autoprovocada), e quase nenhum registro tem ocorrência depois da notificação.
+
+**C4 em detalhe.** Nenhum dos 15 arquivos tem o campo da unidade notificadora. A data de digitação existe em todos. A mediana entre a notificação e a digitação cai de 17 dias (2011) para 8 dias (2025), e de 30% a 48% dos registros são digitados em até 7 dias. A consolidação não traz esse campo; o que eu tinha anotado como "não há data de digitação" vale só para ela.
+
+**Dois desvios do plano.** (a) No script, um dia só é marcado como lacuna se a referência for de pelo menos 20 registros; isso não muda nada nas séries do país e de SP, que têm referências de centenas. (b) A quebra por UF de notificação foi acrescentada depois de ver que os 20 dias não estavam vazios no país.
+
+**O que muda.** Só redação, como previsto: no artigo e no README, os 20 dias passam a ser "sem notificações em 26 das 27 UFs", os dois achados passam a ser dos arquivos do DATASUS e não só da consolidação, e a data de digitação entra nos trabalhos futuros. Fica registrada uma limitação nova: as etapas que usam 2025 rodaram com uma versão preliminar anterior à atual. Nenhuma série foi recalculada.
+
 ## Compromisso
 
 Os resultados da replicação serão reportados qualquer que seja o resultado. Qualquer mudança nestas regras depois de olhar os dados de replicação será registrada aqui, com data e motivo.
