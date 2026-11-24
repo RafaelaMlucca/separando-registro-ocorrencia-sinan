@@ -1,0 +1,33 @@
+modelo,falhaNoHistorico,h,historico,mean,size
+alisamento exponencial simples,False,1,histórico corrigido,0.07602132609678658,183
+alisamento exponencial simples,False,1,histórico observado,0.0758669745082047,183
+alisamento exponencial simples,False,2,histórico corrigido,0.07965963949195942,181
+alisamento exponencial simples,False,2,histórico observado,0.077556984693684,181
+alisamento exponencial simples,False,3,histórico corrigido,0.08774016256040217,181
+alisamento exponencial simples,False,3,histórico observado,0.08609499356712462,181
+alisamento exponencial simples,False,4,histórico corrigido,0.0882739539848295,182
+alisamento exponencial simples,False,4,histórico observado,0.08436139475131309,182
+alisamento exponencial simples,True,1,histórico corrigido,0.06902730910056147,27
+alisamento exponencial simples,True,1,histórico observado,0.10841824273706298,27
+alisamento exponencial simples,True,2,histórico corrigido,0.06919308388959014,30
+alisamento exponencial simples,True,2,histórico observado,0.12428371670945747,30
+alisamento exponencial simples,True,3,histórico corrigido,0.0680594741478971,31
+alisamento exponencial simples,True,3,histórico observado,0.1290466145672217,31
+alisamento exponencial simples,True,4,histórico corrigido,0.08625885729239138,31
+alisamento exponencial simples,True,4,histórico observado,0.15750913951369283,31
+mediana das 4 últimas semanas,False,1,histórico corrigido,0.07520965968646556,183
+mediana das 4 últimas semanas,False,1,histórico observado,0.07325108440894562,183
+mediana das 4 últimas semanas,False,2,histórico corrigido,0.08041930966397072,181
+mediana das 4 últimas semanas,False,2,histórico observado,0.07775766705071449,181
+mediana das 4 últimas semanas,False,3,histórico corrigido,0.08769148001519252,181
+mediana das 4 últimas semanas,False,3,histórico observado,0.08538880127095905,181
+mediana das 4 últimas semanas,False,4,histórico corrigido,0.09263385431742735,182
+mediana das 4 últimas semanas,False,4,histórico observado,0.08992805152690989,182
+mediana das 4 últimas semanas,True,1,histórico corrigido,0.0667797365133434,27
+mediana das 4 últimas semanas,True,1,histórico observado,0.11306204606517901,27
+mediana das 4 últimas semanas,True,2,histórico corrigido,0.06628140893474142,30
+mediana das 4 últimas semanas,True,2,histórico observado,0.11521792012985663,30
+mediana das 4 últimas semanas,True,3,histórico corrigido,0.07593358562285304,31
+mediana das 4 últimas semanas,True,3,histórico observado,0.11751911050000989,31
+mediana das 4 últimas semanas,True,4,histórico corrigido,0.08473690208276194,31
+mediana das 4 últimas semanas,True,4,histórico observado,0.12235390258412267,31

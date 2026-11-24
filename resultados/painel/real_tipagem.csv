@@ -1,0 +1,181 @@
+unidade,serie,grupo,tipo,dias,totalDias
+SP,observada,"semana marcada (completude < 0,9)",alta da composição,1,238
+SP,observada,"semana marcada (completude < 0,9)",queda da composição,0,238
+SP,observada,"semana marcada (completude < 0,9)",queda de volume,36,238
+SP,observada,"semana marcada (completude < 0,9)",alta de volume,1,238
+SP,observada,"semana marcada (completude < 0,9)",normal,200,238
+SP,observada,data do calendário ou jogo,alta da composição,12,128
+SP,observada,data do calendário ou jogo,queda da composição,0,128
+SP,observada,data do calendário ou jogo,queda de volume,0,128
+SP,observada,data do calendário ou jogo,alta de volume,7,128
+SP,observada,data do calendário ou jogo,normal,109,128
+SP,observada,demais dias,alta da composição,3,2191
+SP,observada,demais dias,queda da composição,4,2191
+SP,observada,demais dias,queda de volume,7,2191
+SP,observada,demais dias,alta de volume,17,2191
+SP,observada,demais dias,normal,2160,2191
+SP,corrigida,"semana marcada (completude < 0,9)",alta da composição,1,238
+SP,corrigida,"semana marcada (completude < 0,9)",queda da composição,0,238
+SP,corrigida,"semana marcada (completude < 0,9)",queda de volume,2,238
+SP,corrigida,"semana marcada (completude < 0,9)",alta de volume,3,238
+SP,corrigida,"semana marcada (completude < 0,9)",normal,232,238
+SP,corrigida,data do calendário ou jogo,alta da composição,12,128
+SP,corrigida,data do calendário ou jogo,queda da composição,0,128
+SP,corrigida,data do calendário ou jogo,queda de volume,0,128
+SP,corrigida,data do calendário ou jogo,alta de volume,7,128
+SP,corrigida,data do calendário ou jogo,normal,109,128
+SP,corrigida,demais dias,alta da composição,3,2191
+SP,corrigida,demais dias,queda da composição,4,2191
+SP,corrigida,demais dias,queda de volume,9,2191
+SP,corrigida,demais dias,alta de volume,6,2191
+SP,corrigida,demais dias,normal,2169,2191
+MG,observada,"semana marcada (completude < 0,9)",alta da composição,0,35
+MG,observada,"semana marcada (completude < 0,9)",queda da composição,0,35
+MG,observada,"semana marcada (completude < 0,9)",queda de volume,17,35
+MG,observada,"semana marcada (completude < 0,9)",alta de volume,0,35
+MG,observada,"semana marcada (completude < 0,9)",normal,17,35
+MG,observada,data do calendário ou jogo,alta da composição,7,141
+MG,observada,data do calendário ou jogo,queda da composição,0,141
+MG,observada,data do calendário ou jogo,queda de volume,0,141
+MG,observada,data do calendário ou jogo,alta de volume,5,141
+MG,observada,data do calendário ou jogo,normal,129,141
+MG,observada,demais dias,alta da composição,4,2381
+MG,observada,demais dias,queda da composição,6,2381
+MG,observada,demais dias,queda de volume,17,2381
+MG,observada,demais dias,alta de volume,4,2381
+MG,observada,demais dias,normal,2350,2381
+MG,corrigida,"semana marcada (completude < 0,9)",alta da composição,0,35
+MG,corrigida,"semana marcada (completude < 0,9)",queda da composição,0,35
+MG,corrigida,"semana marcada (completude < 0,9)",queda de volume,0,35
+MG,corrigida,"semana marcada (completude < 0,9)",alta de volume,0,35
+MG,corrigida,"semana marcada (completude < 0,9)",normal,34,35
+MG,corrigida,data do calendário ou jogo,alta da composição,7,141
+MG,corrigida,data do calendário ou jogo,queda da composição,0,141
+MG,corrigida,data do calendário ou jogo,queda de volume,0,141
+MG,corrigida,data do calendário ou jogo,alta de volume,5,141
+MG,corrigida,data do calendário ou jogo,normal,129,141
+MG,corrigida,demais dias,alta da composição,4,2381
+MG,corrigida,demais dias,queda da composição,6,2381
+MG,corrigida,demais dias,queda de volume,21,2381
+MG,corrigida,demais dias,alta de volume,3,2381
+MG,corrigida,demais dias,normal,2347,2381
+RJ,observada,"semana marcada (completude < 0,9)",alta da composição,0,105
+RJ,observada,"semana marcada (completude < 0,9)",queda da composição,0,105
+RJ,observada,"semana marcada (completude < 0,9)",queda de volume,18,105
+RJ,observada,"semana marcada (completude < 0,9)",alta de volume,0,105
+RJ,observada,"semana marcada (completude < 0,9)",normal,87,105
+RJ,observada,data do calendário ou jogo,alta da composição,8,139
+RJ,observada,data do calendário ou jogo,queda da composição,0,139
+RJ,observada,data do calendário ou jogo,queda de volume,0,139
+RJ,observada,data do calendário ou jogo,alta de volume,5,139
+RJ,observada,data do calendário ou jogo,normal,126,139
+RJ,observada,demais dias,alta da composição,3,2313
+RJ,observada,demais dias,queda da composição,1,2313
+RJ,observada,demais dias,queda de volume,8,2313
+RJ,observada,demais dias,alta de volume,3,2313
+RJ,observada,demais dias,normal,2298,2313
+RJ,corrigida,"semana marcada (completude < 0,9)",alta da composição,0,105
+RJ,corrigida,"semana marcada (completude < 0,9)",queda da composição,0,105
+RJ,corrigida,"semana marcada (completude < 0,9)",queda de volume,1,105
+RJ,corrigida,"semana marcada (completude < 0,9)",alta de volume,2,105
+RJ,corrigida,"semana marcada (completude < 0,9)",normal,102,105
+RJ,corrigida,data do calendário ou jogo,alta da composição,8,139
+RJ,corrigida,data do calendário ou jogo,queda da composição,0,139
+RJ,corrigida,data do calendário ou jogo,queda de volume,0,139
+RJ,corrigida,data do calendário ou jogo,alta de volume,6,139
+RJ,corrigida,data do calendário ou jogo,normal,125,139
+RJ,corrigida,demais dias,alta da composição,3,2313
+RJ,corrigida,demais dias,queda da composição,1,2313
+RJ,corrigida,demais dias,queda de volume,11,2313
+RJ,corrigida,demais dias,alta de volume,1,2313
+RJ,corrigida,demais dias,normal,2297,2313
+PR,observada,"semana marcada (completude < 0,9)",alta da composição,0,42
+PR,observada,"semana marcada (completude < 0,9)",queda da composição,0,42
+PR,observada,"semana marcada (completude < 0,9)",queda de volume,15,42
+PR,observada,"semana marcada (completude < 0,9)",alta de volume,0,42
+PR,observada,"semana marcada (completude < 0,9)",normal,27,42
+PR,observada,data do calendário ou jogo,alta da composição,0,141
+PR,observada,data do calendário ou jogo,queda da composição,0,141
+PR,observada,data do calendário ou jogo,queda de volume,1,141
+PR,observada,data do calendário ou jogo,alta de volume,4,141
+PR,observada,data do calendário ou jogo,normal,136,141
+PR,observada,demais dias,alta da composição,1,2374
+PR,observada,demais dias,queda da composição,7,2374
+PR,observada,demais dias,queda de volume,12,2374
+PR,observada,demais dias,alta de volume,1,2374
+PR,observada,demais dias,normal,2353,2374
+PR,corrigida,"semana marcada (completude < 0,9)",alta da composição,0,42
+PR,corrigida,"semana marcada (completude < 0,9)",queda da composição,0,42
+PR,corrigida,"semana marcada (completude < 0,9)",queda de volume,0,42
+PR,corrigida,"semana marcada (completude < 0,9)",alta de volume,0,42
+PR,corrigida,"semana marcada (completude < 0,9)",normal,42,42
+PR,corrigida,data do calendário ou jogo,alta da composição,0,141
+PR,corrigida,data do calendário ou jogo,queda da composição,0,141
+PR,corrigida,data do calendário ou jogo,queda de volume,1,141
+PR,corrigida,data do calendário ou jogo,alta de volume,5,141
+PR,corrigida,data do calendário ou jogo,normal,135,141
+PR,corrigida,demais dias,alta da composição,1,2374
+PR,corrigida,demais dias,queda da composição,7,2374
+PR,corrigida,demais dias,queda de volume,11,2374
+PR,corrigida,demais dias,alta de volume,1,2374
+PR,corrigida,demais dias,normal,2354,2374
+RS,observada,"semana marcada (completude < 0,9)",alta da composição,0,77
+RS,observada,"semana marcada (completude < 0,9)",queda da composição,0,77
+RS,observada,"semana marcada (completude < 0,9)",queda de volume,8,77
+RS,observada,"semana marcada (completude < 0,9)",alta de volume,0,77
+RS,observada,"semana marcada (completude < 0,9)",normal,69,77
+RS,observada,data do calendário ou jogo,alta da composição,2,140
+RS,observada,data do calendário ou jogo,queda da composição,0,140
+RS,observada,data do calendário ou jogo,queda de volume,1,140
+RS,observada,data do calendário ou jogo,alta de volume,0,140
+RS,observada,data do calendário ou jogo,normal,137,140
+RS,observada,demais dias,alta da composição,3,2340
+RS,observada,demais dias,queda da composição,4,2340
+RS,observada,demais dias,queda de volume,15,2340
+RS,observada,demais dias,alta de volume,1,2340
+RS,observada,demais dias,normal,2317,2340
+RS,corrigida,"semana marcada (completude < 0,9)",alta da composição,0,77
+RS,corrigida,"semana marcada (completude < 0,9)",queda da composição,0,77
+RS,corrigida,"semana marcada (completude < 0,9)",queda de volume,0,77
+RS,corrigida,"semana marcada (completude < 0,9)",alta de volume,0,77
+RS,corrigida,"semana marcada (completude < 0,9)",normal,77,77
+RS,corrigida,data do calendário ou jogo,alta da composição,2,140
+RS,corrigida,data do calendário ou jogo,queda da composição,0,140
+RS,corrigida,data do calendário ou jogo,queda de volume,1,140
+RS,corrigida,data do calendário ou jogo,alta de volume,0,140
+RS,corrigida,data do calendário ou jogo,normal,137,140
+RS,corrigida,demais dias,alta da composição,3,2340
+RS,corrigida,demais dias,queda da composição,4,2340
+RS,corrigida,demais dias,queda de volume,16,2340
+RS,corrigida,demais dias,alta de volume,0,2340
+RS,corrigida,demais dias,normal,2317,2340
+Brasil sem SP,observada,"semana marcada (completude < 0,9)",alta da composição,0,35
+Brasil sem SP,observada,"semana marcada (completude < 0,9)",queda da composição,0,35
+Brasil sem SP,observada,"semana marcada (completude < 0,9)",queda de volume,20,35
+Brasil sem SP,observada,"semana marcada (completude < 0,9)",alta de volume,0,35
+Brasil sem SP,observada,"semana marcada (completude < 0,9)",normal,15,35
+Brasil sem SP,observada,data do calendário ou jogo,alta da composição,20,141
+Brasil sem SP,observada,data do calendário ou jogo,queda da composição,0,141
+Brasil sem SP,observada,data do calendário ou jogo,queda de volume,1,141
+Brasil sem SP,observada,data do calendário ou jogo,alta de volume,4,141
+Brasil sem SP,observada,data do calendário ou jogo,normal,116,141
+Brasil sem SP,observada,demais dias,alta da composição,1,2381
+Brasil sem SP,observada,demais dias,queda da composição,0,2381
+Brasil sem SP,observada,demais dias,queda de volume,15,2381
+Brasil sem SP,observada,demais dias,alta de volume,3,2381
+Brasil sem SP,observada,demais dias,normal,2362,2381
+Brasil sem SP,corrigida,"semana marcada (completude < 0,9)",alta da composição,0,35
+Brasil sem SP,corrigida,"semana marcada (completude < 0,9)",queda da composição,0,35
+Brasil sem SP,corrigida,"semana marcada (completude < 0,9)",queda de volume,0,35
+Brasil sem SP,corrigida,"semana marcada (completude < 0,9)",alta de volume,0,35
+Brasil sem SP,corrigida,"semana marcada (completude < 0,9)",normal,35,35
+Brasil sem SP,corrigida,data do calendário ou jogo,alta da composição,20,141
+Brasil sem SP,corrigida,data do calendário ou jogo,queda da composição,0,141
+Brasil sem SP,corrigida,data do calendário ou jogo,queda de volume,1,141
+Brasil sem SP,corrigida,data do calendário ou jogo,alta de volume,4,141
+Brasil sem SP,corrigida,data do calendário ou jogo,normal,116,141
+Brasil sem SP,corrigida,demais dias,alta da composição,1,2381
+Brasil sem SP,corrigida,demais dias,queda da composição,0,2381
+Brasil sem SP,corrigida,demais dias,queda de volume,16,2381
+Brasil sem SP,corrigida,demais dias,alta de volume,1,2381
+Brasil sem SP,corrigida,demais dias,normal,2363,2381

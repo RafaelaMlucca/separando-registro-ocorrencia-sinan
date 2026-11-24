@@ -307,6 +307,51 @@ Sobredispersões e coeficiente de variação: estimados em cada unidade de 01/07
 - Sem critério (previsão registrada): no dia do evento, corrigido ÷ verdadeiro entre 0,95 e 1,05; a falha geral de uma semana (perda de 30%) é pouco corrigida nos estados menores; depois da correção, os dias de lacuna deixam de ser tipados como queda de volume.
 - **2025** (janeiro a agosto, SP e Brasil sem SP): os mesmos P1 a P3.
 
+### Resultado da replicação da série corrigida (24/11/2026)
+
+Rodado uma vez, com os parâmetros congelados. Tabelas em `resultados/painel/` (`injecao_metricas_*.csv`, `criterios.csv`).
+
+| Unidade | Sem correção | Casos por município | Cobertura + imputação | Três camadas | Distorção normal | Evento | P1 | P2 | P3 |
+|---|---|---|---|---|---|---|---|---|---|
+| SP (desenvolvimento) | 36,5% | 26,7% | 19,8% | 10,6% | 1,8% | 1,015 | sim | sim | sim |
+| MG | 34,9% | 20,4% | 15,3% | 13,5% | 0,6% | 1,000 | sim | sim | sim |
+| RJ | 37,5% | 29,8% | 23,2% | 16,0% | 1,4% | 1,006 | sim | sim | sim |
+| PR | 34,3% | 24,0% | 18,5% | 19,3% | 1,4% | 1,010 | **não** | sim | **não** |
+| RS | 27,4% | 21,5% | 16,1% | 16,4% | 1,7% | 0,996 | **não** | sim | **não** |
+| Brasil sem SP | 34,0% | 20,2% | 17,1% | 6,9% | 1,4% | 1,014 | sim | sim | sim |
+
+(Erro médio do total da janela nas falhas visíveis; 50 réplicas, 1.050 janelas por unidade.)
+
+- **P1: não vale pelo critério.** Vale no conjunto e em 2 dos 4 estados (MG e RJ); o critério pedia 3. No PR e no RS o erro cai de 34,3% para 19,3% e de 27,4% para 16,4%, menos que a metade exigida.
+- **P2: vale.** A distorção nas semanas normais ficou entre 0,6% e 1,7% nos quatro estados e em 1,4% no conjunto (limite: 3%).
+- **P3: não vale pelo critério.** Vale no conjunto e em MG e RJ. No PR e no RS, a regra de cobertura com imputação erra um pouco menos no total (18,5% contra 19,3%; 16,1% contra 16,4%).
+
+**Por tipo de falha** (erro do total da janela, sem correção → três camadas):
+
+- *Lacuna de datas:* corrigida em todas as unidades: de 62%–81% para 4%–11%. A regra de cobertura com imputação fica em 19%–31%.
+- *Concentrada:* de 3,5%–27% para 1,7%–8% (no RS, 3,5% → 4,0%: a maior fonte pesa pouco).
+- *Geral de 4 semanas:* depende do tamanho do controle. Conjunto 41% → 6,5%; SP 42% → 8%; MG 44% → 13%; RJ 43% → 21%; RS 35% → 21%; PR 41% → 28%. O PR e o RS têm cerca de 50 fichas de controle por semana.
+- *Geral de uma semana (perda de 30%):* quase sem correção nos estados (MG 21,5% → 21,5%; RJ, PR e RS pioram de 1 a 2 pontos; SP 21% → 17%); conjunto 20% → 8%. Era a previsão registrada.
+- *Espalhada (1 e 4 semanas):* a regra de cobertura com imputação erra menos no total da janela em quase todos os casos. As exceções são a de 4 semanas em SP (11,2% contra 10,3% das três camadas) e no conjunto (10,4% contra 8,5%). No PR, as três camadas mal corrigem a de uma semana (34% → 31%).
+- *Parcial:* ganho pequeno (17% → 10,5% no conjunto; nenhum em MG e PR).
+
+**Previsões sem critério.** No dia do evento, corrigido ÷ verdadeiro ficou entre 0,996 e 1,015 (previsto: 0,95 a 1,05). Depois da correção, os dias de lacuna tipados como queda de volume passam de 34%–93% para 0%–1%.
+
+**Leitura.** O método corrige bem o que tem informação para corrigir: lacunas em qualquer unidade, e perdas gerais e falhas de município onde há volume (SP, MG, RJ e o conjunto). Nos dois estados menores, a camada 3 não tem fichas de controle suficientes, e o método completo empata com a imputação simples. É o mesmo limite de volume visto nas etapas de álcool. Os critérios P1 e P3 não foram alcançados e ficam assim relatados; não houve ajuste depois deste resultado.
+
+### Resultado em 2025 (24/11/2026)
+
+Mesmos parâmetros e critérios, injeções em janeiro–agosto de 2025. O período tem só 3 blocos de 9 semanas, então cada réplica recebe 2 anomalias e 1 bloco fica normal; foram 300 réplicas em SP (523 falhas) e 120 no conjunto (208 falhas), de 25 a 84 por tipo.
+
+| Unidade | Sem correção | Casos por município | Cobertura + imputação | Três camadas | Distorção normal | Evento | P1 | P2 | P3 |
+|---|---|---|---|---|---|---|---|---|---|
+| SP | 35,5% | 25,2% | 17,9% | 11,0% | 1,2% | 1,010 | sim | sim | sim |
+| Brasil sem SP | 33,8% | 20,9% | 16,4% | 7,3% | 0,8% | 1,007 | sim | sim | sim |
+
+**P1, P2 e P3 valem em 2025**, em SP e no conjunto. É o que a replicação de 2018–2024 fazia esperar, porque são as duas unidades com mais volume; 2025 não testa os estados menores. Por tipo, o padrão é o mesmo: lacuna 76,5% → 5,6% (SP) e 3,7% (conjunto); geral de 4 semanas 42% → 11%; nas falhas espalhadas, a regra de cobertura com imputação continua errando menos no total (5,3% e 8,1% contra 11,4% e 16,0% em SP).
+
+**Registro de um detalhe da tipagem.** Na injeção, a composição da série "três camadas" foi calculada com as contagens corrigidas. Os pesos aumentam as contagens sem aumentar a informação e inflam o escore dentro das janelas corrigidas. Nos dados reais (`painel_real.py`) a composição passou a vir sempre da série observada, e só o volume muda com a correção. As frações de tipagem da injeção ficam como rodaram.
+
 ## Compromisso
 
 Os resultados da replicação serão reportados qualquer que seja o resultado. Qualquer mudança nestas regras depois de olhar os dados de replicação será registrada aqui, com data e motivo.

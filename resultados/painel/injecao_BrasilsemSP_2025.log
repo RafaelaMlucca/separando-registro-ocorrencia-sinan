@@ -1,0 +1,298 @@
+Brasil sem SP: 120 réplicas; calibração phiDia=0.0102, phiMun=0.0420, phiGrupo=0.0009, phiControle=0.0057, cv=0.1009
+
+=== distorção em semanas normais ===
+unidade                                Brasil sem SP
+metodo                          nivel               
+sem correção                    todas          0.006
+casos por município notificante todas          0.063
+regra de cobertura + imputação  todas          0.006
+três camadas                    todas          0.008
+só lacunas                      todas          0.006
+lacunas + municípios            todas          0.008
+lacunas + controle              todas          0.002
+três camadas, sem combinação    todas          0.008
+
+=== viés em semanas normais ===
+unidade                                Brasil sem SP
+metodo                          nivel               
+sem correção                    todas         -0.006
+casos por município notificante todas         -0.020
+regra de cobertura + imputação  todas         -0.006
+três camadas                    todas          0.006
+só lacunas                      todas         -0.006
+lacunas + municípios            todas          0.003
+lacunas + controle              todas         -0.000
+três camadas, sem combinação    todas          0.006
+
+=== erro do total da janela ===
+unidade                                                 Brasil sem SP
+metodo                          nivel                                
+sem correção                    parcial                         0.168
+                                concentrada                     0.120
+                                espalhada de 4 semanas          0.406
+                                evento                          0.001
+                                geral de 4 semanas              0.420
+                                lacuna de datas                 0.765
+                                geral                           0.200
+                                espalhada                       0.338
+                                falhas visíveis                 0.338
+casos por município notificante parcial                         0.070
+                                concentrada                     0.077
+                                espalhada de 4 semanas          0.116
+                                evento                          0.061
+                                geral de 4 semanas              0.177
+                                lacuna de datas                 0.632
+                                geral                           0.064
+                                espalhada                       0.325
+                                falhas visíveis                 0.209
+regra de cobertura + imputação  parcial                         0.168
+                                concentrada                     0.120
+                                espalhada de 4 semanas          0.068
+                                evento                          0.001
+                                geral de 4 semanas              0.358
+                                lacuna de datas                 0.235
+                                geral                           0.200
+                                espalhada                       0.036
+                                falhas visíveis                 0.164
+três camadas                    parcial                         0.106
+                                concentrada                     0.021
+                                espalhada de 4 semanas          0.098
+                                evento                          0.008
+                                geral de 4 semanas              0.114
+                                lacuna de datas                 0.037
+                                geral                           0.069
+                                espalhada                       0.086
+                                falhas visíveis                 0.073
+só lacunas                      parcial                         0.168
+                                concentrada                     0.120
+                                espalhada de 4 semanas          0.406
+                                evento                          0.001
+                                geral de 4 semanas              0.420
+                                lacuna de datas                 0.039
+                                geral                           0.200
+                                espalhada                       0.338
+                                falhas visíveis                 0.233
+lacunas + municípios            parcial                         0.161
+                                concentrada                     0.021
+                                espalhada de 4 semanas          0.276
+                                evento                          0.008
+                                geral de 4 semanas              0.417
+                                lacuna de datas                 0.038
+                                geral                           0.197
+                                espalhada                       0.225
+                                falhas visíveis                 0.180
+lacunas + controle              parcial                         0.111
+                                concentrada                     0.101
+                                espalhada de 4 semanas          0.084
+                                evento                          0.000
+                                geral de 4 semanas              0.114
+                                lacuna de datas                 0.038
+                                geral                           0.070
+                                espalhada                       0.068
+                                falhas visíveis                 0.083
+três camadas, sem combinação    parcial                         0.106
+                                concentrada                     0.021
+                                espalhada de 4 semanas          0.098
+                                evento                          0.008
+                                geral de 4 semanas              0.114
+                                lacuna de datas                 0.073
+                                geral                           0.069
+                                espalhada                       0.086
+                                falhas visíveis                 0.078
+
+=== erro diário ===
+unidade                                                 Brasil sem SP
+metodo                          nivel                                
+sem correção                    parcial                         0.168
+                                concentrada                     0.120
+                                espalhada de 4 semanas          0.406
+                                evento                          0.001
+                                geral de 4 semanas              0.420
+                                lacuna de datas                 0.765
+                                geral                           0.200
+                                espalhada                       0.338
+casos por município notificante parcial                         0.079
+                                concentrada                     0.083
+                                espalhada de 4 semanas          0.142
+                                evento                          0.061
+                                geral de 4 semanas              0.190
+                                lacuna de datas                 0.659
+                                geral                           0.072
+                                espalhada                       0.328
+regra de cobertura + imputação  parcial                         0.168
+                                concentrada                     0.120
+                                espalhada de 4 semanas          0.130
+                                evento                          0.001
+                                geral de 4 semanas              0.363
+                                lacuna de datas                 0.278
+                                geral                           0.200
+                                espalhada                       0.095
+três camadas                    parcial                         0.110
+                                concentrada                     0.031
+                                espalhada de 4 semanas          0.125
+                                evento                          0.008
+                                geral de 4 semanas              0.126
+                                lacuna de datas                 0.082
+                                geral                           0.077
+                                espalhada                       0.097
+só lacunas                      parcial                         0.168
+                                concentrada                     0.120
+                                espalhada de 4 semanas          0.406
+                                evento                          0.001
+                                geral de 4 semanas              0.420
+                                lacuna de datas                 0.084
+                                geral                           0.200
+                                espalhada                       0.338
+lacunas + municípios            parcial                         0.161
+                                concentrada                     0.031
+                                espalhada de 4 semanas          0.276
+                                evento                          0.008
+                                geral de 4 semanas              0.417
+                                lacuna de datas                 0.083
+                                geral                           0.197
+                                espalhada                       0.225
+lacunas + controle              parcial                         0.115
+                                concentrada                     0.101
+                                espalhada de 4 semanas          0.106
+                                evento                          0.000
+                                geral de 4 semanas              0.126
+                                lacuna de datas                 0.083
+                                geral                           0.078
+                                espalhada                       0.081
+três camadas, sem combinação    parcial                         0.110
+                                concentrada                     0.031
+                                espalhada de 4 semanas          0.125
+                                evento                          0.008
+                                geral de 4 semanas              0.126
+                                lacuna de datas                 0.142
+                                geral                           0.077
+                                espalhada                       0.097
+
+=== viés do total da janela ===
+unidade                                                 Brasil sem SP
+metodo                          nivel                                
+sem correção                    parcial                        -0.168
+                                concentrada                    -0.120
+                                espalhada de 4 semanas         -0.406
+                                evento                         -0.001
+                                geral de 4 semanas             -0.420
+                                lacuna de datas                -0.765
+                                geral                          -0.200
+                                espalhada                      -0.338
+casos por município notificante parcial                        -0.045
+                                concentrada                    -0.064
+                                espalhada de 4 semanas          0.060
+                                evento                         -0.025
+                                geral de 4 semanas             -0.177
+                                lacuna de datas                -0.632
+                                geral                          -0.040
+                                espalhada                       0.325
+regra de cobertura + imputação  parcial                        -0.168
+                                concentrada                    -0.120
+                                espalhada de 4 semanas         -0.060
+                                evento                         -0.001
+                                geral de 4 semanas             -0.358
+                                lacuna de datas                -0.233
+                                geral                          -0.200
+                                espalhada                      -0.023
+três camadas                    parcial                        -0.100
+                                concentrada                     0.008
+                                espalhada de 4 semanas         -0.055
+                                evento                          0.007
+                                geral de 4 semanas             -0.052
+                                lacuna de datas                -0.012
+                                geral                          -0.047
+                                espalhada                      -0.048
+só lacunas                      parcial                        -0.168
+                                concentrada                    -0.120
+                                espalhada de 4 semanas         -0.406
+                                evento                         -0.001
+                                geral de 4 semanas             -0.420
+                                lacuna de datas                -0.019
+                                geral                          -0.200
+                                espalhada                      -0.338
+lacunas + municípios            parcial                        -0.161
+                                concentrada                     0.008
+                                espalhada de 4 semanas         -0.276
+                                evento                          0.007
+                                geral de 4 semanas             -0.417
+                                lacuna de datas                -0.012
+                                geral                          -0.197
+                                espalhada                      -0.225
+lacunas + controle              parcial                        -0.106
+                                concentrada                    -0.033
+                                espalhada de 4 semanas         -0.032
+                                evento                         -0.000
+                                geral de 4 semanas             -0.056
+                                lacuna de datas                -0.018
+                                geral                          -0.052
+                                espalhada                      -0.030
+três camadas, sem combinação    parcial                        -0.100
+                                concentrada                     0.008
+                                espalhada de 4 semanas         -0.055
+                                evento                          0.007
+                                geral de 4 semanas             -0.052
+                                lacuna de datas                 0.026
+                                geral                          -0.047
+                                espalhada                      -0.048
+
+=== semana detectada ===
+unidade                                                Brasil sem SP
+metodo                         nivel                                
+três camadas                   parcial                         0.345
+                               concentrada                     1.000
+                               normal                          0.006
+                               espalhada de 4 semanas          1.000
+                               geral de 4 semanas              1.000
+                               lacuna de datas                 1.000
+                               geral                           0.724
+                               espalhada                       1.000
+regra de cobertura + imputação parcial                         0.000
+                               concentrada                     0.000
+                               normal                          0.000
+                               espalhada de 4 semanas          0.893
+                               geral de 4 semanas              0.210
+                               lacuna de datas                 0.650
+                               geral                           0.000
+                               espalhada                       1.000
+
+=== perda injetada ===
+unidade                              Brasil sem SP
+metodo       nivel                                
+sem correção parcial                         0.168
+             concentrada                     0.120
+             espalhada de 4 semanas          0.406
+             geral de 4 semanas              0.420
+             lacuna de datas                 0.765
+             geral                           0.200
+             espalhada                       0.338
+
+=== evento: corrigido / verdadeiro ===
+unidade                  Brasil sem SP
+metodo       nivel                    
+sem correção total               0.999
+             com álcool          0.999
+três camadas total               1.007
+             com álcool          1.008
+
+=== tipagem: fração dos dias de cada grupo por tipo atribuído ===
+tipo                                               normal  alta da composição  alta de volume  queda de volume  queda da composição
+unidade       serie        grupo                                                                                                   
+Brasil sem SP sem correção normal                   0.998               0.000           0.002            0.000                0.000
+                           parcial                  0.970               0.000           0.000            0.030                0.000
+                           concentrada              0.984               0.000           0.008            0.008                0.000
+                           espalhada de 4 semanas   0.554               0.001           0.006            0.439                0.000
+                           evento                   0.031               0.938           0.031            0.000                0.000
+                           geral de 4 semanas       0.549               0.002           0.022            0.428                0.000
+                           lacuna de datas          0.020               0.000           0.000            0.953                0.027
+                           geral                    0.925               0.000           0.000            0.075                0.000
+                           espalhada                0.394               0.000           0.000            0.606                0.000
+              três camadas normal                   1.000               0.000           0.000            0.000                0.000
+                           parcial                  0.990               0.000           0.000            0.010                0.000
+                           concentrada              1.000               0.000           0.000            0.000                0.000
+                           espalhada de 4 semanas   0.966               0.007           0.004            0.021                0.001
+                           evento                   0.031               0.938           0.031            0.000                0.000
+                           geral de 4 semanas       0.988               0.002           0.005            0.005                0.002
+                           lacuna de datas          0.967               0.017           0.017            0.000                0.000
+                           geral                    0.995               0.000           0.000            0.005                0.000
+                           espalhada                0.962               0.009           0.000            0.019                0.009
