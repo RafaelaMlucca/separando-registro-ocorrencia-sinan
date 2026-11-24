@@ -1,0 +1,871 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[brazilian]{babel}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage[a4paper,margin=2.5cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\graphicspath{{figuras/}{./}}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{caption}
+\usepackage{float}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta}
+\usepackage[hidelinks]{hyperref}
+\usepackage[alf]{abntex2cite}
+
+\definecolor{azul}{HTML}{2A78D6}
+\newcommand{\pendente}[1]{\textcolor{red!70!black}{[Pendente: #1]}}
+\captionsetup{font=small, labelfont=bf}
+\setlist{itemsep=2pt, topsep=4pt}
+\newcommand{\celula}[1]{\begin{tabular}[b]{@{}c@{}}#1\end{tabular}}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\emergencystretch=1.5em
+
+
+\title{Separando registro e ocorrência nas notificações diárias de violência doméstica (SINAN): uma série corrigida por séries-controle}
+\author{\pendente{nome(s) do grupo}\\[2pt]
+  \small SCC5977 -- Aprendizado de Máquina para Séries Temporais, ICMC-USP}
+\date{Rascunho -- novembro de 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Séries diárias de notificações de violência doméstica medem a violência que chega aos serviços e também o funcionamento do registro, e o volume sozinho não separa os dois. Com as notificações do SINAN de 2011 a 2025 (mulheres adultas, agressor parceiro íntimo ou familiar), propomos corrigir as falhas de registro com séries-controle tiradas da mesma ficha: algo que a falha atinge do mesmo jeito e o comportamento não. São três camadas. As lacunas de datas são recuperadas pelas notificações feitas depois, com a distribuição do atraso. Os municípios em baixa são repostos a partir dos outros municípios da mesma semana. As perdas gerais são estimadas pelas fichas de mulheres adultas fora do recorte. Uma quarta série-controle, os casos sem suspeita de álcool do agressor, objeto das etapas anteriores do trabalho, verifica o resultado e tipa o que sobra. O exame de São Paulo mostrou que as maiores falhas reais não são de municípios, como supúnhamos: são lacunas de datas (20 dias de 2022 sem nenhuma notificação em 26 das 27 UFs) e perdas gerais de várias semanas; e que os arquivos do DATASUS não têm data de ocorrência própria antes de 2016. O método foi desenvolvido em SP e avaliado com oito tipos de anomalia injetados nos microdados; parâmetros e critérios foram congelados antes da replicação em quatro estados e no conjunto do país. No conjunto, o erro médio do total de casos nas falhas injetadas caiu de 34\% para 7\%, contra 17\% do melhor comparador simples; em SP, de 37\% para 11\%. As lacunas foram corrigidas em todas as unidades. Nos dois estados menores, porém, o controle tem poucas fichas, o método empatou com a imputação simples, e dois dos três critérios congelados não foram alcançados na replicação; em 2025, testados em SP e no conjunto, os três valeram. As semanas normais não foram distorcidas (até 1,8\%), e um evento real injetado não foi apagado nem inflado. Nos dados reais, a composição de álcool quase não muda nas semanas corrigidas, o efeito estimado dos jogos da Copa em SP cai de $+33\%$ para $+18\%$, e o erro de previsão depois de uma falha cai de 10,8\% para 6,9\%. A detecção de eventos pela composição de álcool, com hipóteses pré-registradas, não se confirmou em 2025 e fica relatada como resultado negativo.
+
+\medskip
+\noindent\textbf{Palavras-chave:} séries temporais de contagem; qualidade de dados; atraso de notificação; série-controle; anomalias injetadas; violência doméstica; pré-registro.
+\end{abstract}
+
+
+% =====================================================================
+\section{Introdução e descrição do problema}
+
+A notificação de violência contra a mulher atendida em serviço de saúde é compulsória no Brasil desde a Lei n.º 10.778/2003 \cite{brasil2003}, e o SINAN reúne essas fichas. Séries de notificações e de registros policiais são usadas para estudar a relação da violência doméstica com o álcool, os jogos de futebol e a pandemia \cite{mascarenhas2020,arabe2026,goncalves2025}. Uma contagem diária de notificações, porém, mede duas coisas ao mesmo tempo: a violência que chega aos serviços e o funcionamento do próprio registro.
+
+A Figura~\ref{fig:corrigida} mostra o problema em São Paulo. Em novembro de 2022 a série diária cai a quase zero por dez dias. Em novembro de 2019, em outubro e novembro de 2020 e em janeiro de 2022, ela cai a cerca de metade por quatro a sete semanas. Nenhuma dessas quedas é de violência: são falhas do registro. Um detector de anomalias aplicado ao volume marca essas semanas antes de qualquer data festiva, e um modelo que as tenha na amostra estima efeitos errados. O efeito dos jogos do Brasil na Copa sobre as notificações de SP, por exemplo, cai de $+33\%$ para $+18\%$ quando as falhas são corrigidas (Seção~\ref{sec:res-copa}). Quem estuda comportamento precisa descontar o registro, e o volume sozinho não diz de que tipo é cada desvio.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\textwidth]{fig_serie_corrigida.pdf}
+\caption{As falhas de registro de São Paulo e a série corrigida. Acima: casos por dia de ocorrência em volta da lacuna de novembro de 2022 (não há nenhuma notificação de SP com data de 1 a 10/11); a série corrigida recupera esses dias pelas notificações feitas depois da lacuna. Abaixo: três perdas gerais, em que todas as notificações do estado caem juntas por semanas; a correção usa as fichas de mulheres adultas fora do recorte, do mesmo sistema, como série-controle.}
+\label{fig:corrigida}
+\end{figure}
+
+\paragraph{Ponto de partida.} A primeira versão deste trabalho comparou detectores de anomalia sobre o volume diário de SP (resíduo sazonal, STL, Matrix Profile e redes MLP, LSTM e TCN). Os alertas mais fortes caíram em semanas de falha de registro, e nenhum detector separava as origens. A segunda versão propôs uma \textbf{série-controle}: os casos sem suspeita de álcool do agressor, que uma falha de registro derruba junto com os casos com álcool e um evento ligado ao álcool não. As hipóteses foram registradas antes de cada etapa. O resultado foi misto: a composição de álcool de fato quase não muda nas falhas (replicou em quatro estados e no conjunto do país), mas um detector de eventos baseado nela não se confirmou em 2025 (Seção~\ref{sec:res-alcool}).
+
+\paragraph{Proposta.} Esta versão muda o que o método entrega. Em vez de um alerta por dia, ele devolve uma \textbf{série corrigida} das falhas de registro, por dia de ocorrência e por classe de álcool. A ideia continua a mesma da série-controle, um controle negativo \cite{lipsitch2010}: comparar o que se quer medir com algo que a falha de registro atinge do mesmo jeito e o comportamento não. Ela é aplicada em quatro eixos da mesma ficha:
+\begin{itemize}
+  \item \textbf{datas de notificação.} Parte dos casos ocorridos num dia é notificada dias depois. Se as notificações de certas datas somem, as que foram feitas em outras datas permitem recuperar o dia;
+  \item \textbf{municípios.} Se um município para de notificar, os outros municípios da mesma semana dizem qual era o nível comum;
+  \item \textbf{tipo de ficha.} As notificações de mulheres adultas com agressor não doméstico passam pelo mesmo sistema. Se todas as notificações caem juntas, a queda é do sistema;
+  \item \textbf{álcool.} O que resta depois dessas correções é comparado entre casos com e sem suspeita de álcool, para dizer se um desvio tem a marca de um evento ligado ao álcool.
+\end{itemize}
+Os três primeiros eixos corrigem a série. O quarto é o da versão anterior e fica com dois papéis: verificar, por um caminho independente, que as semanas corrigidas eram mesmo de registro, e tipar os desvios que sobram.
+
+\paragraph{Contribuições.}
+\begin{enumerate}
+  \item \textbf{Um diagnóstico das falhas reais.} As maiores falhas de SP não são de municípios que param de notificar, como supúnhamos: são lacunas de datas (20 dias de 2022 sem nenhuma notificação em 26 das 27 UFs) e perdas gerais de várias semanas. Achamos também que os arquivos do DATASUS não têm data de ocorrência própria antes de 2016 (Seção~\ref{sec:res-falhas}).
+  \item \textbf{Um método de três camadas} (datas, municípios, tipo de ficha) que estima a completude do registro e devolve a série diária corrigida, sem dados externos e sem modelo de previsão do fenômeno (Seção~\ref{sec:metodo}).
+  \item \textbf{Uma avaliação com verdade conhecida.} Oito tipos de anomalia injetados nos microdados reais; método desenvolvido em SP, parâmetros e critérios congelados e replicação em quatro estados, no conjunto do país e em 2025 (Seções~\ref{sec:injecao}, \ref{sec:res-replicacao} e~\ref{sec:res-2025}).
+  \item \textbf{A série-controle de álcool}, com hipóteses pré-registradas, replicação e confirmação, incluídos os resultados negativos (Seção~\ref{sec:res-alcool} e Apêndice~\ref{sec:apendice}).
+  \item \textbf{Dois usos da série corrigida}: a reestimação do efeito dos jogos da Copa e a previsão semanal depois de uma falha (Seções~\ref{sec:res-copa} e~\ref{sec:res-previsao}).
+\end{enumerate}
+
+% =====================================================================
+\section{Trabalhos relacionados}
+\label{sec:relacionados}
+
+A literatura de detecção de anomalias raramente separa as anomalias do fenômeno das anomalias do processo de medição. Os estudos sobre eventos e violência doméstica, por sua vez, tratam o registro como ruído. Este trabalho fica entre as duas.
+
+\paragraph{Detecção de anomalias em séries temporais.} \citeonline{chandola2009} e \citeonline{blazquez2021} revisam os métodos. Agrupamos aqui os que usamos em três famílias, com um representante de cada: resíduo de um modelo, erro de previsão e dissimilaridade de subsequências. São eles a decomposição STL \cite{cleveland1990}, a previsão com redes MLP, LSTM \cite{hochreiter1997} e TCN \cite{bai2018}, e o Matrix Profile \cite{yeh2016}, pela biblioteca STUMPY \cite{law2019}. \citeonline{wu2021} mostram que a maioria dos exemplares dos benchmarks mais usados tem falhas (trivialidade, densidade irreal de anomalias, rótulos errados ou viés de posição) e que muitos se resolvem com uma linha de código, de modo que o progresso aparente pode ser ilusório. Aqui também os baselines simples empataram com as redes.
+
+\paragraph{Vigilância epidemiológica.} Sistemas de detecção de aberrações comparam a contagem atual com uma referência histórica, como os mesmos períodos de anos anteriores \cite{farrington1996} ou os dias imediatamente anteriores \cite{hutwagner2003,hutwagner2005}. \citeonline{tokars2009} mostram que esses algoritmos melhoram com uma linha de base mais longa, com a estratificação por dia da semana e com o ajuste pelo total de atendimentos, que é uma forma de usar outra série do mesmo serviço como controle. O atraso de notificação é tratado como um problema de correção dos dados mais recentes \cite{bastos2019}. Aqui usamos a distribuição do atraso para outro fim: recuperar dias de ocorrência cujas notificações se perderam.
+
+\paragraph{Avaliação com anomalias injetadas.} Na vigilância, a falta de rótulos é contornada com dados semissintéticos. \citeonline{tokars2009} somam contagens artificiais a séries reais e medem a sensibilidade com a taxa de alerta fixa em 1\%. \citeonline{enki2016} separam os surtos da linha de base de séries reais e os recombinam em posições conhecidas. Seguimos o mesmo princípio, com uma diferença: além de eventos, injetamos falhas do registro, feitas nos microdados.
+
+\paragraph{Eventos, álcool e violência doméstica.} \citeonline{card2011} acharam mais violência por parceiro registrada pela polícia depois de derrotas inesperadas de times da NFL. \citeonline{kirby2014} acharam mais ocorrências de violência doméstica em dias de jogo da Inglaterra na Copa. \citeonline{trendl2021} separam os registros policiais com e sem marcação de álcool e acham aumento só nos casos com álcool, em dias de vitória da Inglaterra. No Brasil, \citeonline{arabe2026} e \citeonline{cerqueira2022} acham mais registros policiais de violência doméstica em dias de jogo do Campeonato Brasileiro, e \citeonline{mascarenhas2020} associam a violência por parceiro íntimo notificada no SINAN à ingestão de álcool pelo agressor. Na pandemia, os registros oficiais de violência doméstica aumentaram em vários países \cite{leslie2020,piquero2021}. No Brasil, registros e notificações caíram no início das restrições \cite{goncalves2025,levandowski2021}, o que é compatível com a queda da procura por serviços. \citeonline{leonard2005} discute em que condições o álcool pode ser tratado como causa contribuinte da violência por parceiro.
+
+\paragraph{Qualidade das notificações de violência do SINAN.} Os estudos de qualidade medem completude, consistência e duplicidade das fichas \cite{abath2014,girianelli2018,sousa2020}. A completude é ruim nos campos sobre o provável autor \cite{sousa2020}, e \citeonline{santos2016} acharam o campo de suspeita de álcool preenchido em menos da metade das notificações de Pernambuco. A subnotificação é alta: comparando o SINAN com a Pesquisa Nacional de Saúde, \citeonline{vasconcelos2024} estimam que mais de 75\% da violência física contra mulheres não é notificada. Esses estudos avaliam o registro em períodos agregados. Não encontramos trabalho que trate as falhas de registro como anomalias de uma série diária, nem que as corrija.
+
+\paragraph{Controles e protocolo.} \citeonline{lipsitch2010} propõem controles negativos para detectar viés em estudos observacionais: uma variável que sofre o mesmo viés, mas não o efeito de interesse. As quatro comparações deste trabalho são controles desse tipo para o viés de registro. Em séries temporais interrompidas, uma série-controle serve para excluir o efeito de eventos simultâneos à intervenção \cite{lopezbernal2018}; aqui o evento simultâneo a excluir é a falha de registro. A separação entre casos com e sem álcool já foi usada por \citeonline{trendl2021} para medir o efeito de jogos de futebol; o que propomos de novo é usá-la, junto com os outros controles, contra o viés de registro. O pré-registro \cite{nosek2018} protege contra os ``caminhos que se bifurcam'' da análise flexível \cite{gelman2014}.
+
+% =====================================================================
+\section{Dados}
+\label{sec:dados}
+
+A fonte são os microdados da ficha de violência interpessoal do SINAN, consolidados pelo projeto Flor de Aço\footnote{\url{https://github.com/rafa-trindade/flor-de-aco-foundation}}, com 2.814.808 registros de violência contra mulheres (sem as lesões autoprovocadas). Conferimos a consolidação com os arquivos públicos do DATASUS\footnote{\texttt{VIOLBR11} a \texttt{VIOLBR24} (finais) e \texttt{VIOLBR25} (preliminar), baixados do FTP do DATASUS em 24/11/2026.}: de 2011 a 2024 as duas têm a mesma contagem em cada arquivo e em cada dia, e o arquivo preliminar de 2025 já tem 8\% mais registros que a versão consolidada. Os arquivos públicos não trazem a unidade notificadora. Trazem a data de digitação, que a consolidação não tem e que não usamos.
+
+\paragraph{Recorte.} Mulheres com 18 anos ou mais; agressor parceiro íntimo ou familiar; datas de ocorrência e notificação consistentes; ocorrência entre 01/01/2011 e 31/12/2024. São 1.022.079 notificações de 27 UFs. Os dados de 2025 são preliminares e só entram nas etapas de confirmação. A UF é a de residência. As séries de interesse são diárias, pela data de ocorrência. São contagens de notificações, não de mulheres nem de episódios de violência.
+
+\paragraph{Controle.} As notificações de mulheres adultas em que o agressor não é parceiro íntimo nem familiar (ou não foi informado) ficam fora do recorte e servem de série-controle do registro: 622.552 notificações de 2011 a 2024. Só a data e o município de notificação dessas fichas são usados.
+
+\paragraph{Séries de álcool.} O campo 63 da ficha registra a suspeita de uso de álcool pelo provável autor no momento da ocorrência, informada pela pessoa atendida ou pelo acompanhante, e não é de preenchimento obrigatório \cite{brasil2016}. Ele gera três séries por UF: $A$ (``sim''), $N$ (``não'') e $I$ (``ignorado'' ou vazio). No país, 40,8\% dos casos são $A$, 36,4\% $N$ e 22,8\% $I$. Chamamos de \textbf{classificados} os casos $A+N$.
+
+\paragraph{Atraso e data de ocorrência.} De 2016 a 2024, 52\% das notificações do recorte foram feitas no dia da ocorrência, 29\% de 1 a 6 dias depois, 10\% de 7 a 28 dias e 10\% depois disso. \textbf{Nos arquivos de 2011 a 2015 a data de ocorrência é igual à de notificação em 100\% dos registros}, na consolidação e nos arquivos originais do DATASUS: não há data de ocorrência própria nesses anos. As séries ``por data de ocorrência'' são, até 2015, séries por data de notificação. Por isso o método, que depende do atraso, é calibrado de julho de 2016 a dezembro de 2017 e avaliado de 2018 a 2024.
+
+\paragraph{Regra de cobertura.} Nas etapas anteriores, uma semana (segunda a domingo, pela data de notificação) é de falha quando o número de municípios que notificaram fica abaixo de 65\% da mediana das 13 semanas anteriores (mínimo de 8). Aqui ela serve de comparador.
+
+\paragraph{Calendário.} Feriados de SP e datas comemorativas, gerados com a biblioteca \texttt{holidays}. Os 17 jogos do Brasil nas Copas de 2014, 2018 e 2022 vêm da base \texttt{jfjelstul/worldcup}\footnote{\url{https://github.com/jfjelstul/worldcup}}.
+
+\paragraph{Unidades de análise.} SP é a unidade de desenvolvimento. MG, RJ, PR e RS, os quatro estados com mais notificações depois de SP, e o conjunto das outras 26 UFs (``Brasil sem SP'') são as unidades de replicação (Tabela~\ref{tab:unidades}).
+
+\begin{table}[ht]
+\centering
+\caption{Unidades de análise. As contagens por semana são de 2018--2024.}
+\label{tab:unidades}
+\small
+\begin{tabular}{llrrrr}
+\toprule
+Unidade & Papel & \celula{Recorte\\2011--2024} & \celula{Álcool\\ignorado} & \celula{Recorte\\por semana} & \celula{Controle\\por semana} \\
+\midrule
+SP & desenvolvimento & 283.016 & 22,8\% & 521 & 272 \\
+MG & replicação & 138.539 & 21,0\% & 209 & 124 \\
+RJ & replicação & 110.424 & 29,7\% & 221 & 154 \\
+PR & replicação & 83.413 & 20,0\% & 155 & 58 \\
+RS & replicação & 75.849 & 23,9\% & 128 & 47 \\
+Brasil sem SP (26 UFs) & replicação & 739.063 & 22,8\% & 1.333 & 785 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% =====================================================================
+\section{Método}
+\label{sec:metodo}
+
+Seja $n(o, s, m)$ o número de notificações do recorte com ocorrência no dia $o$, feitas no dia $s \ge o$ pelo município $m$. A série de interesse é $y_o = \sum_{s, m} n(o, s, m)$. Uma falha de registro apaga notificações de uma região do plano (data de notificação, município), e $y_o$ cai nos dias de ocorrência cujas notificações estavam ali. O método tem três camadas, cada uma para uma forma de região (Tabela~\ref{tab:camadas}). As três são estimadas com todas as notificações de mulheres adultas da unidade (recorte e controle), pela data de notificação, e a correção é aplicada ao recorte, por dia de ocorrência e por classe de álcool.
+
+\begin{table}[ht]
+\centering
+\caption{As camadas do método. Cada uma compara o que se quer medir com um controle que a falha atinge do mesmo jeito.}
+\label{tab:camadas}
+\small
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{2.5cm}YYY}
+\toprule
+Camada & Falha que enxerga & Controle & Correção \\
+\midrule
+1. Datas & Lacuna: dias sem (quase) nenhuma notificação na unidade & Notificações do mesmo dia de ocorrência feitas em outras datas & Divisão pela fração esperada das notificações que sobraram \\
+\addlinespace
+2. Municípios & Município muito abaixo da sua participação usual na semana & Os outros municípios da mesma semana & Déficit reposto como peso nas notificações dos municípios sãos \\
+\addlinespace
+3. Tipo de ficha & Perda geral: todas as notificações da unidade caem juntas & Fichas de adultas fora do recorte & Peso $1/\text{completude}$ nas notificações da semana \\
+\addlinespace
+Álcool (não corrige) & Desvio que sobra depois das três camadas & Casos sem suspeita de álcool & Tipagem volume $\times$ composição \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Camada 1: lacunas de datas}
+
+\paragraph{Detecção.} Seja $M_s$ o total de notificações de adultas da unidade com data $s$, e $E_s$ a mediana de $M$ nos 8 mesmos dias da semana anteriores que não são de lacuna. O dia $s$ é de lacuna se $M_s \le 0{,}15\,E_s$ e se a probabilidade de um valor tão baixo for menor que $10^{-4}$ numa binomial negativa de média $E_s$. O limite de 15\% evita marcar feriados, em que se notifica de 30\% a 40\% do normal sem que nada se perca.
+
+\paragraph{Correção.} As notificações com data em lacuna são descartadas. Para o dia de ocorrência $o$, seja $S_o$ a soma das notificações feitas fora de lacuna com atraso de até $K = 28$ dias, e $L_o$ a soma das de atraso maior. O perfil do atraso $\hat p_k(o)$ é a fração média das notificações que chegam com atraso $k$, calculada nos 26 mesmos dias da semana anteriores a $o$. A fração esperada das notificações de $o$ que caem fora de lacuna é $P_o = \sum_{k \le K,\; o+k \notin \text{lacuna}} \hat p_k(o)$, e a estimativa é um estimador de razão:
+\begin{equation}
+  \hat y_o = L_o + \frac{S_o}{P_o}.
+  \label{eq:razao}
+\end{equation}
+Fora das lacunas, $P_o = 1$ e nada muda. No meio de uma lacuna longa, $P_o$ é pequeno (sobram só as notificações com muitos dias de atraso) e a razão fica ruidosa. Quando $P_o < 0{,}5$, combinamos a contagem com o nível recente da série, pela média a posteriori de um modelo gama--Poisson:
+\begin{equation}
+  \hat y_o = L_o + \frac{a + S_o}{a / b_o + P_o},
+  \label{eq:gama}
+\end{equation}
+em que $b_o$ é a mediana da parte de atraso curto nos 4 mesmos dias da semana anteriores, já corrigidos, e $a = 1/\text{cv}^2$, com cv o coeficiente de variação diário estimado no período de calibração. Quanto menos notificações sobram, mais a estimativa se aproxima de $b_o$. O mesmo vale por classe de álcool.
+
+\subsection{Camada 2: painel de municípios}
+
+Seja $O_{mw}$ o número de notificações do município $m$ na semana $w$ (segunda a domingo). A \textbf{participação} $\pi_{mw}$ é a razão entre a soma de $O_m$ e a soma do total comum $T$ nas 26 semanas anteriores em que $m$ não foi marcado em baixa (mínimo de 8). O \textbf{total comum} da semana vem dos dados da própria semana:
+\begin{equation}
+  T_w = \frac{\sum_{m \in H_w} O_{mw}}{\sum_{m \in H_w} \pi_{mw}},
+\end{equation}
+com $H_w$ o conjunto dos municípios sãos. Tendência, sazonalidade e eventos que atingem todos os municípios na mesma proporção entram em $T_w$ e não marcam ninguém: o painel não faz previsão do nível. Um município é \textbf{marcado} quando $O_{mw}$ é improvável dado $\pi_{mw} T_w$ numa binomial negativa ($\alpha = 10^{-3}$ em cada cauda). Municípios com esperado menor que 5 são pequenos demais para o teste e são testados em grupo. $T_w$ começa no quantil ponderado 0,65 das razões $O_{mw}/\pi_{mw}$ e é refeito com os sãos até estabilizar. O quantil acima da mediana reflete que uma falha só retira notificações.
+
+O déficit da semana, $D_w = \sum_{m \text{ em baixa}} (\pi_{mw} T_w - O_{mw})^+$, é distribuído como peso $\phi_w = 1 + D_w / \sum_{m \in H_w} O_{mw}$ sobre as notificações dos municípios sãos. Se menos de 20\% da participação fica sã, a semana não é corrigida por esta camada: uma queda que atinge quase todos é assunto da camada 3.
+
+\subsection{Camada 3: controle pelo tipo de ficha}
+
+Seja $X_w$ o número de fichas do controle na semana $w$, já com os pesos da camada 2 e sem os dias de lacuna. A \textbf{completude} é $c_w = X_w / \tilde X_w$, com $\tilde X_w$ a mediana das 8 semanas anteriores completas e não marcadas. Um episódio de perda geral começa quando $c_w \le 0{,}85$ e o valor é improvável ($p < 10^{-3}$, binomial negativa), e continua enquanto $c_w \le 0{,}85$. As notificações da semana recebem peso $1/c_w$. Uma falha de registro acaba: um episódio com mais de 12 semanas é tratado como mudança de nível e desfeito. É essa regra que deixa a queda da pandemia fora da correção (Seção~\ref{sec:res-pandemia}).
+
+\paragraph{Juntando as camadas.} Cada notificação do recorte feita fora de lacuna recebe o peso $\phi_w / c_w$ (ou $1/c_w$, se o seu município está marcado), e as somas $S_o$ e $L_o$ das Equações~\ref{eq:razao} e~\ref{eq:gama} são feitas com esses pesos. A completude estimada de uma semana é a razão entre o observado e o corrigido. As sobredispersões das binomiais negativas são estimadas em cada unidade no período de calibração. O método é retrospectivo: a correção de um dia usa notificações feitas até 28 dias depois.
+
+\subsection{Composição de álcool: escore e tipagem}
+\label{sec:escore}
+
+O escore testa se a proporção de casos com álcool no dia $t$ difere da proporção em um conjunto de dias de referência $R_t$ (teste de duas proporções). Com $n_t = A_t + N_t$:
+\begin{equation}
+  z_t = \frac{A_t - n_t \hat p_t}{\sqrt{n_t \hat p_t (1 - \hat p_t)(1 + n_t / m_t)}}, \qquad
+  \hat p_t = \frac{\sum_{j \in R_t} A_j}{m_t}, \qquad
+  m_t = \sum_{j \in R_t} n_j.
+  \label{eq:z}
+\end{equation}
+Na versão original, pré-registrada, $R_t$ são os mesmos dias da semana nas 4 semanas anteriores. Na versão corrigida ($z$ limpo), $R_t$ são os 4 mesmos dias da semana mais recentes fora de um conjunto $C$ de dias contaminados conhecidos de antemão (datas do calendário e 2 de janeiro, com $\pm 1$ dia; dias de jogo e o dia seguinte), procurando até 12 semanas atrás. O Apêndice~\ref{sec:apendice} explica por que a correção foi necessária.
+\label{sec:tipagem}
+
+Para \textbf{tipar} um dia, o $z$ limpo é combinado com um escore de volume sobre os mesmos dias de referência, $v_t = \log(y_t + 0{,}5) - \operatorname{mediana}_{j \in R_t} \log(y_j + 0{,}5)$. Os dois são padronizados pela mediana e pela MAD dos 364 dias anteriores. Com limiar fixo $\tau = 3$, nesta ordem: $z^*_t \ge \tau$ é \textbf{alta da composição} (compatível com evento ligado ao álcool); $z^*_t \le -\tau$, \textbf{queda da composição}; $v^*_t \le -\tau$, \textbf{queda de volume com composição estável} (compatível com falha de registro); $v^*_t \ge \tau$, \textbf{alta de volume com composição estável}; senão, normal.
+
+\subsection{Comparadores}
+
+Dois métodos simples servem de comparação para a série corrigida: (1) \textbf{casos por município notificante}, em que o total do dia é multiplicado pela razão entre a mediana do número de municípios notificantes das 13 semanas anteriores e o número da semana; (2) \textbf{regra de cobertura + imputação}, em que os dias das semanas marcadas pela regra de cobertura são trocados pela mediana dos 4 mesmos dias da semana anteriores não marcados. Os detectores de volume e os modelos de efeito das etapas anteriores estão no Apêndice~\ref{sec:apendice}.
+
+% =====================================================================
+\section{Metodologia e protocolo de avaliação}
+\label{sec:metodologia}
+
+As hipóteses, os critérios e as definições foram escritos no arquivo \texttt{HIPOTESES.md} antes de cada etapa olhar dados novos (Figura~\ref{fig:etapas}). As etapas 1 a 5 são as da série-controle de álcool e foram versionadas no git a cada passo. As etapas 6 e 7 e a conferência com os arquivos do DATASUS foram registradas no mesmo arquivo, com data. Os commits delas separam plano e resultado, mas foram feitos depois dos resultados e não atestam a ordem.
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[
+  font=\small,
+  caixa/.style={draw=black!45, rounded corners=3pt, align=center, inner sep=4pt, line width=0.6pt},
+  seta/.style={-{Stealth[length=2mm]}, black!45, line width=0.6pt}]
+  \fill[black!6, rounded corners=4pt] (10.9,0.35) rectangle (15.0,-8.55);
+  \node[font=\small\bfseries] at (6.6,0) {2011--2024};
+  \node[font=\small\bfseries] at (12.95,0) {2025};
+  \draw[black!20] (0,-0.4) -- (10.6,-0.4);
+  \draw[black!20] (0,-5.2) -- (10.6,-5.2);
+  \node[anchor=west, font=\small\bfseries] at (0,-1.5) {SP};
+  \node[anchor=west, font=\small\bfseries, align=left] at (0,-4.0) {MG, RJ, PR, RS\\e Brasil sem SP};
+  \node[anchor=west, font=\small\bfseries, align=left] at (0,-6.9) {Todas as\\unidades};
+  \node[caixa, minimum width=2.7cm, minimum height=1.4cm] (desc) at (5.0,-1.5) {\textbf{1. Descoberta}\\volume em SP\\e hipóteses};
+  \node[caixa, minimum width=2.7cm, minimum height=1.4cm] (rep) at (5.0,-4.0) {\textbf{3. Replicação}\\H1, H2 e H3};
+  \node[caixa, minimum width=2.7cm, minimum height=4.3cm] (exp) at (8.3,-2.75) {\textbf{4. Exploratório}\\escore binomial\\todas as unidades};
+  \node[caixa, minimum width=3.5cm, minimum height=4.3cm] (conf) at (12.95,-2.75)
+    {\textbf{5. Confirmação}\\SP e Brasil sem SP\\critérios C1 e C2};
+  \node[caixa, dashed, minimum width=11.9cm, minimum height=1.0cm] (pos) at (8.75,-6.0)
+    {\textbf{6. Pós-hoc:} anomalias injetadas e escore corrigido (2017--2024 e 2025)};
+  \node[caixa, draw=azul, fill=azul!10, line width=1pt, minimum width=11.9cm, minimum height=1.45cm] (ser) at (8.75,-7.6)
+    {\textbf{7. Série corrigida:} desenvolvida em SP (2018--2024), parâmetros e critérios congelados,\\replicação nas outras unidades (2018--2024) e em 2025};
+  \draw[seta] (desc) -- node[left, font=\footnotesize, align=right, text=black!60] {2. registro\\prévio} (rep);
+  \draw[seta] (rep.east) -- (rep.east -| exp.west);
+  \draw[seta] (exp) -- node[above, font=\footnotesize, align=center, text=black!60] {critérios\\prévios} (conf);
+  \draw[seta] (conf.south) -- (conf.south |- pos.north);
+  \draw[seta] (pos) -- (ser);
+\end{tikzpicture}
+\caption{Etapas do protocolo e dados usados em cada uma. As etapas 1 a 5 (série-controle de álcool) foram registradas antes de olhar os dados da etapa seguinte. A etapa 6 é exploratória. A etapa 7, objeto principal deste artigo, repete o desenho descoberta--replicação com anomalias injetadas.}
+\label{fig:etapas}
+\end{figure}
+
+\begin{enumerate}
+  \item \textbf{Descoberta (SP).} Detectores de volume e primeiras análises da composição de álcool.
+  \item \textbf{Registro prévio (11 e 12/11/2026).} Hipóteses H1 a H3 e critérios de replicação.
+  \item \textbf{Replicação} de H1 a H3 em MG, RJ, PR, RS e Brasil sem SP.
+  \item \textbf{Análise exploratória} do escore binomial de composição.
+  \item \textbf{Confirmação em 2025}, com critérios registrados antes.
+  \item \textbf{Pós-hoc (23/11/2026).} Anomalias injetadas para entender a não confirmação, e correção do escore.
+  \item \textbf{Série corrigida (24/11/2026).} O plano foi escrito antes de rodar. O método foi desenvolvido só em SP; depois, parâmetros e critérios foram congelados por escrito e o método foi rodado uma vez nas outras unidades e em 2025.
+\end{enumerate}
+As etapas 1 a 6 estão detalhadas no Apêndice~\ref{sec:apendice}. O restante desta seção trata da etapa 7.
+
+\subsection{Anomalias injetadas}
+\label{sec:injecao}
+
+Nos dados reais não se sabe quantos casos uma falha apagou. Para ter verdade conhecida, injetamos falhas nos microdados reais e comparamos a série corrigida com a série de antes da injeção, como se faz na avaliação de algoritmos de vigilância \cite{tokars2009,enki2016}. As falhas reais continuam na série; as injetadas se somam a elas, em semanas sem falha real.
+
+\paragraph{Desenho.} A janela de 2018--2024 é dividida em blocos de 9 semanas. Em cada réplica sorteiam-se 24 blocos, e cada um recebe uma anomalia que começa numa das suas 4 primeiras semanas: 3 de cada um de 8 tipos. As falhas são aplicadas a todas as notificações de adultas da unidade (recorte e controle), pela data de notificação:
+\begin{itemize}
+  \item \textbf{lacuna de datas:} somem todas as notificações de 10 dias seguidos, como em 2022;
+  \item \textbf{geral de 4 semanas:} cada notificação some com probabilidade 0,5 durante 4 semanas, como em 2019 e 2020;
+  \item \textbf{geral:} cada notificação de uma semana some com probabilidade 0,3;
+  \item \textbf{concentrada:} some a maior fonte de notificações das 13 semanas anteriores (o maior município; no conjunto, a maior UF) por uma semana;
+  \item \textbf{parcial:} metade dos municípios, sorteados, perde cada notificação da semana com probabilidade 0,5;
+  \item \textbf{espalhada:} cada município notificante da semana sai com probabilidade 0,5;
+  \item \textbf{espalhada de 4 semanas:} os mesmos municípios, sorteados com probabilidade 0,5, ficam fora por 4 semanas;
+  \item \textbf{evento ligado ao álcool:} num dia, a série $A$ do recorte recebe $\operatorname{Poisson}(\bar A_t)$ casos a mais (isto é, $+100\%$), distribuídos entre os municípios na proporção dos casos do dia. Não é falha: serve para verificar que a correção não apaga nem infla um evento real.
+\end{itemize}
+São 50 réplicas por unidade, isto é, 150 anomalias de cada tipo. As injeções não são informadas ao método.
+
+\paragraph{Medidas.} A \emph{janela} de uma falha são os dias de ocorrência das semanas (ou dos 10 dias) em que ela foi injetada.
+\begin{itemize}
+  \item \textbf{Erro do total da janela:} $|\text{total corrigido} - \text{total verdadeiro}| \div \text{total verdadeiro}$; e \textbf{erro diário}, a soma dos erros absolutos dia a dia, dividida pelo total verdadeiro.
+  \item \textbf{Distorção nas semanas normais:} diferença relativa média entre o corrigido e o verdadeiro nas semanas dos blocos sem anomalia e sem falha real (completude real estimada de pelo menos 95\%).
+  \item \textbf{Evento:} corrigido $\div$ verdadeiro no dia do evento.
+  \item \textbf{Detecção:} fração das semanas de falha com completude estimada abaixo de 90\%.
+  \item \textbf{Tipagem} dos dias de cada janela, antes e depois da correção.
+\end{itemize}
+São comparados a série sem correção, os dois comparadores, o método completo e versões com uma camada a menos.
+
+\subsection{Desenvolvimento, congelamento e critérios}
+
+Tudo o que foi tentado em SP está em \texttt{HIPOTESES.md} e no log de desenvolvimento, inclusive o que foi abandonado (Seção~\ref{sec:res-falhas}). Antes de rodar o método em qualquer outra unidade, congelamos os parâmetros e três critérios. Chamamos de \emph{falhas visíveis} os sete tipos de falha, somados. Cada critério vale se valer em pelo menos 3 dos 4 estados e também no conjunto:
+\begin{itemize}
+  \item \textbf{P1. O método corrige.} O erro médio do total da janela nas falhas visíveis, com as três camadas, é no máximo metade do erro sem correção.
+  \item \textbf{P2. O método não estraga as semanas normais.} A distorção média nas semanas normais é de no máximo 3\%.
+  \item \textbf{P3. O método ganha dos comparadores.} O erro médio das três camadas nas falhas visíveis é menor que o de cada comparador.
+\end{itemize}
+Os mesmos critérios valem para 2025 (janeiro a agosto), em SP e no conjunto, com as injeções feitas nesse período. Ficaram registradas, sem critério, três previsões: no dia do evento, corrigido $\div$ verdadeiro entre 0,95 e 1,05; a falha geral de uma semana é pouco corrigida nos estados menores; e, depois da correção, os dias de lacuna deixam de ser tipados como queda de volume.
+
+\subsection{Usos nos dados reais}
+
+Nos dados reais, a série corrigida é avaliada por quatro caminhos indiretos, todos descritivos: (i) a composição de álcool nas semanas que o método marca, que deve ficar estável se elas são de registro; (ii) a tipagem dos dias antes e depois da correção; (iii) o efeito dos jogos da Copa em SP, estimado na série observada, na série observada sem as semanas da regra de cobertura e na série corrigida; (iv) a previsão do total semanal de SP, de 1 a 4 semanas à frente e com origem móvel, usando o histórico observado ou o corrigido, avaliada só em semanas-alvo sem falha.
+
+% =====================================================================
+\section{Resultados}
+
+\subsection{O que são as falhas reais de São Paulo}
+\label{sec:res-falhas}
+
+O plano da etapa 7 era um painel de municípios: supúnhamos, como nas etapas anteriores, que uma falha de registro é um conjunto de municípios que para de notificar. Os dados de SP mostraram outra coisa, e o método mudou durante o desenvolvimento.
+
+\paragraph{As falhas de 2022 são lacunas de datas.} Não há nenhuma notificação com data de 1 a 10 de setembro nem de 1 a 10 de novembro de 2022, em nenhum município de SP. Conferimos nos arquivos originais do DATASUS: nesses 20 dias, 26 das 27 UFs não têm nenhum registro, de nenhum sexo. Os 817 registros que existem foram todos notificados no Espírito Santo, que manteve 87\% do seu volume usual e que desde 2020 registra a violência em sistema próprio, fora do SINAN\footnote{Secretaria de Estado da Saúde do Espírito Santo, relatório \emph{Dados de violência interpessoal/autoprovocada de pessoas notificadas ao SUS do Espírito Santo, 2016 a 2021}, Vitória, 10 jan. 2022: ``Em 2020, o ES deixa o sistema de registro do Ministério da Saúde: o SINAN e passa a usar sistema próprio: ESUS-VS''. O endereço do documento está no arquivo \texttt{HIPOTESES.md} do repositório.}. A lacuna atinge as UFs que registram no SINAN e poupa a única que não registra: é o que se espera de uma perda no sistema nacional, e não de uma queda da violência. Um painel de municípios não vê uma lacuna assim, porque todos caem juntos. Mas ela atua no eixo da data de notificação, e o comportamento atua no da data de ocorrência: quase metade dos casos é notificada depois do dia em que ocorreu, e as notificações feitas depois da lacuna permitem recuperar os dias que ela apagou. Daí a camada 1.
+
+\paragraph{As falhas de 2019 e de 2020 são perdas gerais.} De 11 de novembro a 15 de dezembro de 2019 e de 12 de outubro a 29 de novembro de 2020, a capital, os municípios grandes e os pequenos caem juntos, entre 30\% e 65\%. A regra de cobertura dispara nessas semanas porque, com metade das notificações, muitos municípios pequenos ficam sem nenhuma por acaso; não porque tenham saído. O painel também não vê essa queda. O que a distingue de uma queda de comportamento é que as fichas de mulheres adultas fora do recorte caem na mesma proporção: em 2019, a razão entre a semana e a mediana das 13 anteriores foi de 0,44 a 0,62 no controle e de 0,45 a 0,59 no recorte. Daí a camada 3.
+
+\paragraph{Falhas de município existem, mas pesam pouco.} Em 2018--2024, as correções da camada 2 somam 1,9\% do volume de SP. Um exemplo é um município que notificava de 20 a 30 casos por semana e passou meses de 2020 e 2021 notificando de 2 a 5.
+
+\paragraph{A base não tem data de ocorrência própria antes de 2016} (Seção~\ref{sec:dados}). Isso limita o método a 2016 em diante e afeta as análises anteriores que usam 2011--2015.
+
+\paragraph{O que foi tentado e abandonado.} (i) Um painel que partia do nível das semanas anteriores tratava qualquer queda comum como falha: ``corrigia'' a primeira semana da pandemia de 325 para 503 casos. Foi trocado pelo total comum da própria semana. (ii) Estimar a completude só pelo atraso, com o modelo $n(o,s) = \lambda_o\, p_{s-o}\, c_s$ e a repartição das notificações de cada dia de ocorrência entre as datas de notificação. A ideia é imune ao comportamento por construção, mas quase não tem informação numa perda de várias semanas, em que só as bordas ligam o período de falha ao período normal: nas semanas de falha de 2019 e de 2020, a estatística ficou entre $-2{,}8$ e $+0{,}3$ desvios. (iii) Incluir as fichas de menores de 18 anos no controle: em dezembro de 2023 e janeiro de 2024 elas caíram cerca de 20\% sem haver falha, o que inflaria o Natal e o Ano Novo na série corrigida. (iv) Um controle sem duração máxima de episódio marcava a pandemia inteira como falha (Seção~\ref{sec:res-pandemia}).
+
+\subsection{Desenvolvimento em São Paulo}
+
+Com 50 réplicas, o erro médio do total da janela nas falhas visíveis foi de 36,5\% sem correção, 26,7\% com casos por município notificante, 19,8\% com a regra de cobertura e imputação, e 10,6\% com as três camadas (Figura~\ref{fig:erro}, primeiro painel). A distorção nas semanas normais foi de 1,8\%, e no dia do evento a razão corrigido $\div$ verdadeiro foi 1,015. Esses números são da amostra de desenvolvimento e não contam como evidência. Entre as variantes testadas, só uma mudança de parâmetro foi adotada (o quantil inicial do total comum, de 0,5 para 0,65); as demais não melhoraram o erro ou abriam episódios com evidência mais fraca.
+
+\subsection{Replicação: o método corrige onde há volume}
+\label{sec:res-replicacao}
+
+Com os parâmetros congelados, o método foi rodado uma vez nas cinco unidades de replicação (Tabela~\ref{tab:replicacao} e Figura~\ref{fig:erro}).
+
+\begin{table}[ht]
+\centering
+\caption{Erro relativo médio do total da janela nas falhas visíveis (50 réplicas por unidade, 2018--2024), distorção nas semanas normais e critérios congelados. P1: erro das três camadas até metade do erro sem correção. P2: distorção até 3\%. P3: três camadas com erro menor que o dos dois comparadores.}
+\label{tab:replicacao}
+\small\setlength{\tabcolsep}{4.5pt}
+\begin{tabular}{lrrrrrccc}
+\toprule
+Unidade & \celula{Sem\\correção} & \celula{Casos por\\município} & \celula{Cobertura +\\imputação} & \celula{Três\\camadas} & \celula{Distorção\\normal} & P1 & P2 & P3 \\
+\midrule
+SP (desenv.) & 36,5\% & 26,7\% & 19,8\% & 10,6\% & 1,8\% & sim & sim & sim \\
+\addlinespace
+MG & 34,9\% & 20,4\% & 15,3\% & 13,5\% & 0,6\% & sim & sim & sim \\
+RJ & 37,5\% & 29,8\% & 23,2\% & 16,0\% & 1,4\% & sim & sim & sim \\
+PR & 34,3\% & 24,0\% & 18,5\% & 19,3\% & 1,4\% & \textbf{não} & sim & \textbf{não} \\
+RS & 27,4\% & 21,5\% & 16,1\% & 16,4\% & 1,7\% & \textbf{não} & sim & \textbf{não} \\
+Brasil sem SP & 34,0\% & 20,2\% & 17,1\% & 6,9\% & 1,4\% & sim & sim & sim \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{P2 valeu; P1 e P3 não valeram pelo critério.} O método não estraga as semanas normais em nenhuma unidade (distorção de 0,6\% a 1,7\%). No conjunto do país ele reduz o erro a um quinto (de 34,0\% para 6,9\%) e ganha dos dois comparadores, e o mesmo vale, com folga menor, em MG e no RJ. No PR e no RS o erro cai de 34,3\% para 19,3\% e de 27,4\% para 16,4\%, menos que a metade exigida, e empata com a regra de cobertura seguida de imputação. O critério pedia 3 dos 4 estados.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\textwidth]{fig_erro_injecao.pdf}
+\caption{As três camadas corrigem as lacunas em todas as unidades; nas perdas gerais, o ganho depende do tamanho do controle. Erro relativo médio do total de casos da janela afetada, por tipo de falha injetada, método e unidade (50 réplicas, até 150 falhas de cada tipo). A faixa de baixo soma os sete tipos e é a medida dos critérios P1 e P3.}
+\label{fig:erro}
+\end{figure}
+
+O resultado por tipo de falha explica a diferença entre as unidades:
+\begin{itemize}
+  \item \textbf{Lacuna de datas.} É corrigida em todas as unidades: o erro cai de 62\%--81\% para 4\%--11\%. A imputação pela regra de cobertura fica em 19\%--31\%, porque a regra só marca cerca de dois terços das semanas de lacuna e porque a mediana das semanas anteriores não acompanha o que de fato ocorreu naqueles dias. A combinação gama--Poisson (Equação~\ref{eq:gama}) reduz o erro diário nesses dias, em SP, de 26\% para 12\%.
+  \item \textbf{Perda geral de 4 semanas.} Depende do número de fichas de controle. O erro cai de 41\% para 6,5\% no conjunto (785 fichas de controle por semana), de 42\% para 8\% em SP (272) e de 44\% para 13\% em MG (124). No RJ, no RS e no PR, fica em 21\%, 21\% e 28\%. O RS e o PR têm cerca de 50 fichas de controle por semana; o RJ tem 154, mas com o triplo da sobredispersão de SP.
+  \item \textbf{Perda geral de uma semana (30\%).} Quase não é corrigida nos estados (em MG, 21,5\% antes e depois), e cai de 20\% para 8\% no conjunto. Era a previsão registrada: uma queda de 30\% numa semana fica dentro do ruído do controle.
+  \item \textbf{Falha concentrada.} O painel a corrige quando a maior fonte pesa: de 27\% para 8\% no RJ, de 21\% para 7\% em SP, de 13\% para 2\% no conjunto.
+  \item \textbf{Falha espalhada.} É o ponto fraco. Com metade dos municípios fora ao mesmo tempo, o painel não sabe qual metade é a sã, e a imputação pela regra de cobertura, que detecta mais de 90\% dessas semanas, erra menos no total (por exemplo, 13\% contra 31\% no PR). As exceções são a falha de 4 semanas em SP e no conjunto.
+\end{itemize}
+
+Sem a camada 3, o erro do conjunto sobe de 6,9\% para 19,4\%; sem a camada 2, para 8,3\%; só com a camada 1, fica em 23,8\%. As lacunas e as perdas gerais respondem pela maior parte do ganho, o que combina com o que se viu nas falhas reais de SP.
+
+\paragraph{A correção não apaga nem infla um evento real.} No dia do evento injetado ($+100\%$ de casos com álcool), a razão entre o total corrigido e o verdadeiro ficou entre 0,996 e 1,015 nas seis unidades. O pequeno excesso vem das correções de município que o método faz nos dados reais.
+
+\paragraph{Depois da correção, a tipagem deixa de ver as lacunas.} Dos dias de lacuna injetada, de 34\% (RS) a 93\% (conjunto) eram tipados como queda de volume com composição estável na série sem correção. Na série corrigida, de 0\% a 1\%.
+
+\subsection{2025}
+\label{sec:res-2025}
+
+Os mesmos critérios foram aplicados a 2025 (janeiro a agosto), em SP e no conjunto, com as injeções feitas nesse período (300 e 120 réplicas; 523 e 208 falhas). \textbf{Os três critérios valeram} (Tabela~\ref{tab:2025}). É o que a replicação fazia esperar, porque são as duas unidades com mais volume; 2025 não põe à prova os estados menores. O padrão por tipo de falha se repete: a lacuna cai de 76,5\% para 5,6\% em SP e 3,7\% no conjunto, a perda geral de 4 semanas cai de 42\% para 11\%, e nas falhas espalhadas a imputação pela regra de cobertura continua errando menos no total.
+
+\begin{table}[ht]
+\centering
+\caption{Os mesmos critérios em 2025 (janeiro a agosto).}
+\label{tab:2025}
+\small\setlength{\tabcolsep}{4.5pt}
+\begin{tabular}{lrrrrrccc}
+\toprule
+Unidade & \celula{Sem\\correção} & \celula{Casos por\\município} & \celula{Cobertura +\\imputação} & \celula{Três\\camadas} & \celula{Distorção\\normal} & P1 & P2 & P3 \\
+\midrule
+SP & 35,5\% & 25,2\% & 17,9\% & 11,0\% & 1,2\% & sim & sim & sim \\
+Brasil sem SP & 33,8\% & 20,9\% & 16,4\% & 7,3\% & 0,8\% & sim & sim & sim \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+
+\subsection{A série corrigida de São Paulo}
+\label{sec:res-real}
+
+De 2018 a 2024, a série corrigida de SP tem 4,7\% mais casos que a observada: 0,8\% vêm das lacunas, 1,9\% do painel de municípios e 1,9\% do controle. Nas outras unidades a correção total vai de 0,9\% (MG) a 3,1\% (RJ). As lacunas de 2022 aparecem em todas, com os mesmos 20 dias; episódios de perda geral, só em SP (19 semanas) e no RJ (5). A correção se concentra em 34 das 365 semanas, aquelas com completude estimada abaixo de 90\% (Figura~\ref{fig:corrigida}). A regra de cobertura das etapas anteriores marcava 13 semanas no período, todas entre essas 34. As outras 21 são as bordas dos mesmos episódios, um episódio inteiro que ela não via (seis semanas de janeiro e fevereiro de 2022, com completude de 57\% a 78\%), uma semana de junho de 2024 e semanas em que municípios grandes ficaram em baixa.
+
+\paragraph{A composição de álcool confirma, por outro caminho, que as semanas marcadas são de registro.} O método não usa o campo de álcool para marcar nem para corrigir. Se as semanas marcadas fossem quedas de comportamento, a composição poderia mudar; numa falha de registro, não deve. Nas 34 semanas marcadas, o volume observado caiu 36\% em relação às cinco semanas de cada lado, e a fração de casos com álcool entre os classificados foi de 49,7\%, contra 50,5\% em volta. A variação da log-odds foi 7\% da variação do log do volume (3\% nas semanas de lacuna e 21\% nas marcadas pelo controle), abaixo do limite de 50\% que a hipótese H2 tinha fixado para as semanas da regra de cobertura. Nas unidades de replicação, a mesma razão foi de 2\% no conjunto, 4\% em MG, 7\% no PR, 22\% no RJ e 42\% no RS. No RS, as semanas de lacuna têm razão de 73\%, acima do limite. Nessas semanas sobram poucos casos, em boa parte notificados com atraso; não investigamos se a composição deles difere.
+
+\paragraph{Tipagem antes e depois.} Na tipagem volume $\times$ composição, a composição é calculada na série observada, porque os pesos da correção aumentam as contagens sem aumentar a informação, e o volume, na série observada ou na corrigida. Dos 238 dias das semanas marcadas, 36 eram tipados como queda de volume com composição estável na série observada e 2 na corrigida. Nos demais dias a tipagem quase não muda.
+
+\subsection{Uso 1: o efeito dos jogos da Copa}
+\label{sec:res-copa}
+
+O modelo de Poisson das etapas anteriores estimava que o total de notificações de SP sobe 33\% nos dias de jogo do Brasil na Copa. Os cinco jogos de 2022 aconteceram de 14 a 29 dias depois da lacuna de 1 a 10 de novembro. A lacuna derruba a média de novembro de 2022, que entra no modelo como efeito fixo de ano-mês, e os dias de jogo parecem altos por comparação. Retirar as semanas da regra de cobertura reduz o efeito para $+25\%$, mas a regra só marca a primeira das duas semanas da lacuna. Com a série corrigida, e sem retirar nenhum dia, o efeito é de $+18\%$ (IC 95\%: $+7\%$ a $+30\%$; Figura~\ref{fig:copa}). Só com os dados de 2016 em diante, em que a data de ocorrência é própria, os números são quase os mesmos: $+35\%$, $+26\%$ e $+17\%$ ($+8\%$ a $+26\%$). O efeito continua positivo, com cerca de metade do tamanho.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.95\textwidth]{fig_copa_series.pdf}
+\caption{O efeito estimado dos jogos da Copa cai pela metade quando as falhas de registro são corrigidas. Modelo de Poisson para o total diário de SP, com efeitos fixos de dia da semana e de ano-mês, feriados e erros HAC.}
+\label{fig:copa}
+\end{figure}
+
+\subsection{Uso 2: previsão semanal depois de uma falha}
+\label{sec:res-previsao}
+
+Uma falha no histórico contamina a previsão das semanas seguintes. Com origem móvel em 2018--2024 e alvos sem falha, o erro absoluto relativo da previsão de uma semana à frente é de 7,6\% com qualquer um dos dois históricos quando não há falha nas oito semanas anteriores (183 origens). Quando há (27 origens), o erro sobe para 10,8\% com o histórico observado e fica em 6,9\% com o corrigido, por alisamento exponencial simples; a quatro semanas, 15,8\% contra 8,6\% (Tabela~\ref{tab:previsao}). São só 27 origens, de quatro episódios; o resultado é ilustrativo.
+
+\begin{table}[ht]
+\centering
+\caption{Erro absoluto relativo médio da previsão do total semanal de SP (2018--2024, alvos sem falha), quando há semana com completude abaixo de 90\% nas oito semanas anteriores à origem (27 origens).}
+\label{tab:previsao}
+\small
+\begin{tabular}{lrrrrrrrr}
+\toprule
+ & \multicolumn{4}{c}{Alisamento exponencial simples} & \multicolumn{4}{c}{Mediana das 4 últimas semanas} \\
+\cmidrule(lr){2-5}\cmidrule(lr){6-9}
+Histórico & $h=1$ & $h=2$ & $h=3$ & $h=4$ & $h=1$ & $h=2$ & $h=3$ & $h=4$ \\
+\midrule
+Observado & 10,8\% & 12,4\% & 12,9\% & 15,8\% & 11,3\% & 11,5\% & 11,8\% & 12,2\% \\
+Corrigido & 6,9\% & 6,9\% & 6,8\% & 8,6\% & 6,7\% & 6,6\% & 7,6\% & 8,5\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{O caso que o método deixa de fora: a pandemia}
+\label{sec:res-pandemia}
+
+De 16/03 a 31/05/2020, as notificações do recorte em SP caíram 35\% em relação às onze semanas anteriores, e as do controle, 38\%. Nenhum município se destaca, não há lacuna, e a fração de casos com álcool passou de 49,9\% para 51,4\%. Pelos três controles, a queda é comum a todo o sistema. Ela dura mais de 12 semanas, e por isso o método a trata como mudança de nível e não a corrige. Sem essa regra, a camada 3 marcaria 23 semanas seguidas e devolveria uma série sem queda nenhuma. Os dados não permitem dizer se a queda foi de violência, de procura por atendimento ou de notificação; a literatura aponta a queda da procura \cite{levandowski2021,goncalves2025}. O que o método pode afirmar é mais limitado: a queda não foi específica da violência doméstica.
+
+\subsection{A série-controle de álcool: resumo das etapas anteriores}
+\label{sec:res-alcool}
+
+A Tabela~\ref{tab:resumo} resume as etapas 1 a 6, detalhadas no Apêndice~\ref{sec:apendice}. A parte que trata do registro se sustentou: as falhas quase não mudam a composição (H2 replicada; alerta em cerca de 1\% dos dias de falha injetada; e agora a mesma estabilidade nas semanas marcadas por outro método). A parte que trata do comportamento vale para eventos fortes, como o Natal, e não foi confirmada fora da amostra.
+
+\begin{table}[H]
+\centering
+\caption{Resumo dos resultados da série-controle de álcool (etapas 1 a 6).}
+\label{tab:resumo}
+\small
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{4.3cm}>{\raggedright\arraybackslash}p{2.5cm}Y}
+\toprule
+Pergunta & Estatuto & Resultado \\
+\midrule
+H1. Os eventos se concentram nos casos com álcool? & pré-registrada, replicação & \textbf{Não replicou} pelo critério. O Natal replicou em todos os estados (razão de chances de 2,2 a 2,6); os jogos, só em 2 de 4. \\
+\addlinespace
+H2. As falhas mudam pouco a composição? & pré-registrada, replicação & \textbf{Replicou} nos 4 estados e no conjunto. \\
+\addlinespace
+H3. A log-odds separa os tipos de anomalia? & pré-registrada, 1.º teste & \textbf{Não valeu} pelo critério; direção prevista em 6 de 8 comparações. \\
+\addlinespace
+O escore binomial separa os tipos em 2017--2024? & exploratória & Sim onde há volume (SP e conjunto); não nos estados menores. \\
+\addlinespace
+O escore se confirma em 2025? & pré-registrada, confirmação & \textbf{Não confirmado.} \\
+\addlinespace
+O que cada escore enxerga em anomalias de tipo conhecido? & pós-hoc, injeção & A composição ignora as falhas (alerta em 1\% dos dias) e detecta eventos de $+100\%$ ou mais; os de $+25\%$ ficam abaixo do ruído. \\
+\addlinespace
+A correção da referência muda o resultado de 2025? & pós-hoc & Elimina os falsos alertas de janeiro, mas \textbf{não mudaria o veredito}. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+% =====================================================================
+\section{Discussão}
+
+O trabalho começou procurando anomalias de comportamento e terminou corrigindo o registro. A mudança veio dos dados: em todas as etapas, o que mais pesava nos resultados eram as falhas de registro, e elas não eram do tipo que supúnhamos. A série-controle de álcool, pensada para detectar eventos, mostrou-se melhor para outra coisa: atestar que uma queda é de registro. A série corrigida aplica a mesma ideia em três eixos em que o controle tem mais informação que o campo de álcool.
+
+Uma lição atravessa as etapas: \textbf{referências contaminadas produzem resultados falsos.} A lacuna de novembro de 2022 entrava nos efeitos fixos da Copa e dobrava o efeito estimado. O Natal e o Ano Novo, na referência do escore de composição, faziam janeiro parecer anômalo todos os anos. Uma falha no histórico piora a previsão das semanas seguintes. A outra lição é de avaliação. Sem verdade conhecida, avaliávamos pela categoria dos primeiros alertas, o que levou a um critério de confirmação que o método não podia satisfazer. A injeção de anomalias nos microdados, com desenvolvimento numa unidade e replicação nas outras, deu uma medida direta do erro.
+
+\subsection*{Pontos fortes}
+\begin{itemize}
+  \item O método entrega uma série diária corrigida, por data de ocorrência e classe de álcool, que outros estudos podem usar no lugar da observada.
+  \item Os controles vêm da mesma ficha e do mesmo sistema, sem dados externos.
+  \item As camadas 2 e 3 não fazem previsão do nível: usam os dados da própria semana. Por isso um evento real que atinge todos os municípios não é apagado (corrigido $\div$ verdadeiro de 0,996 a 1,015 no dia do evento).
+  \item A avaliação tem verdade conhecida, oito tipos de anomalia, dois comparadores simples e versões com uma camada a menos. O método foi desenvolvido em SP e replicado, com parâmetros e critérios congelados, em quatro estados e no conjunto do país.
+  \item A composição de álcool, que o método não usa, confirma por outro caminho que as semanas corrigidas são de registro.
+  \item O diagnóstico da base serve a outros usuários: as lacunas de datas de 2022 e a falta de data de ocorrência própria antes de 2016, as duas conferidas nos arquivos originais do DATASUS.
+  \item Hipóteses, critérios, tentativas abandonadas e resultados negativos estão registrados por data em \texttt{HIPOTESES.md}, e todos os números saem de scripts do repositório.
+\end{itemize}
+
+\subsection*{Pontos fracos}
+\begin{itemize}
+  \item Dois dos três critérios congelados não valeram na replicação: nos dois estados menores (PR e RS), o método não reduziu o erro à metade e não ganhou da imputação simples. O ganho depende do volume da unidade.
+  \item A camada 3 é a mais frágil. O controle tem ruído próprio (em SP, cerca de 12\% por semana), de modo que a correção de uma perda geral tem erro dessa ordem, e perdas de 30\% numa só semana quase não são corrigidas (nos quatro estados de replicação, o erro fica em cerca de 20\% com ou sem correção).
+  \item A regra das 12 semanas é arbitrária. Ela foi criada para a pandemia depois de ver o que a camada 3 fazia com ela.
+  \item A falha que atinge metade dos municípios ao mesmo tempo está no ponto de ruptura do painel; nela, a simples imputação pela regra de cobertura erra menos no total da semana.
+  \item A série corrigida não tem intervalo de incerteza. Os erros medidos na injeção dão a ordem de grandeza, mas não um intervalo por semana.
+  \item O desenho mudou durante o desenvolvimento em SP (de um painel de municípios para três camadas), e uma regra foi ajustada depois do congelamento, antes de ver a replicação. Está tudo registrado, mas os commits das etapas 6 e 7 foram feitos depois dos resultados e não atestam a ordem.
+  \item 2025 já tinha sido usado na etapa de álcool; como amostra intocada para a série corrigida ele vale menos que as unidades de replicação.
+  \item A detecção de eventos pela composição de álcool continua sem confirmação fora da amostra (H1 e H3 não replicaram pelo critério; 2025 não confirmou).
+\end{itemize}
+
+\subsection*{Limitações}
+\begin{itemize}
+  \item As séries contam notificações de serviços de saúde, não a violência. ``Registro'', aqui, é tudo o que atinge do mesmo jeito as outras datas, os outros municípios e as outras fichas. Uma queda real de toda a violência contra mulheres adultas, com até 12 semanas, seria corrigida como falha.
+  \item A injeção apaga o recorte e o controle na mesma proporção. Esse é o pressuposto da camada 3, e a avaliação o embute. Ele tem apoio nas falhas reais de SP (o controle caiu como o recorte em 2019 e em 2020), mas não foi testado fora delas.
+  \item As falhas injetadas são dos tipos que imaginamos. Uma falha de outro tipo, por exemplo num só tipo de serviço dentro dos municípios, não é vista por nenhuma camada.
+  \item Tudo o que depende do atraso só existe de 2016 em diante. As análises das etapas anteriores que usam 2011--2015 tratam a data de notificação como se fosse de ocorrência; a H1 não foi refeita só com 2016--2024.
+  \item Não sabemos a causa das lacunas de 2022. Elas estão nos arquivos do DATASUS e poupam só o Espírito Santo, o que aponta para o sistema nacional; mas não sabemos onde a perda ocorreu, nem se os registros ainda existem nos municípios.
+  \item Um município em baixa por meses é imputado por até cerca de 18 semanas antes de sair do painel. Se a baixa for real (um serviço que fechou), a correção está errada nesse intervalo.
+  \item O álcool é uma suspeita anotada por quem atende, e de 20\% a 30\% dos casos são ``ignorado''.
+  \item O calendário é o de SP. Os dados de 2025 são preliminares e de uma versão anterior à que o DATASUS publica hoje, que tem 8\% mais registros.
+\end{itemize}
+
+\subsection*{Trabalhos futuros}
+\begin{itemize}
+  \item \textbf{Intervalo para a série corrigida}, por reamostragem paramétrica das três camadas, com a cobertura medida na própria injeção.
+  \item \textbf{Completude como estado latente.} Um modelo de espaço de estados para $c_w$, que suavize a completude no tempo e combine o controle de adultas com o de menores de 18 anos (que precisa de sazonalidade própria), reduziria o ruído da camada 3.
+  \item \textbf{Evidência acumulada por município}, para quedas moderadas e persistentes que o teste de uma semana não vê.
+  \item \textbf{Usar a data de digitação}, que os arquivos originais do DATASUS trazem e a base consolidada não. É um terceiro eixo de tempo, e pode mostrar se os registros das lacunas de 2022 nunca foram digitados ou se perderam depois. Vale também procurar as mesmas lacunas em outras fichas do SINAN.
+  \item \textbf{Refazer a H1 e a análise de eventos sobre a série corrigida, de 2016 em diante.}
+  \item \textbf{Nova confirmação do escore de álcool}, com eventos fortes (Natal de 2025, Copa de 2026), limiar fixo e critério por evento, com o poder calculado antes pela injeção.
+\end{itemize}
+
+% =====================================================================
+\section{Disponibilidade de código e dados}
+
+O código, as tabelas de resultados e o registro das hipóteses estão no repositório do trabalho: \pendente{link do repositório}.
+\begin{itemize}
+  \item \texttt{HIPOTESES.md}: hipóteses, critérios, tentativas e resultados, com a data de cada etapa.
+  \item \texttt{scripts/painel.py}: o método (três camadas). Os scripts \texttt{painel\_desenvolvimento}, \texttt{painel\_injecao}, \texttt{painel\_criterios} e \texttt{painel\_real} são a etapa 7, e \texttt{figuras\_painel} faz as Figuras~\ref{fig:corrigida}, \ref{fig:erro} e~\ref{fig:copa}.
+  \item \texttt{resultados/painel/}: tabelas e logs da etapa 7, e a série corrigida de cada unidade, em arquivos \texttt{serie\_corrigida\_*.csv}.
+  \item \texttt{notebooks/01} a \texttt{05}: etapa 1. Os scripts \texttt{replicacao\_alcool}, \texttt{exploratoria\_zscore} e \texttt{confirmacao\_2025} são as etapas 3 a 5 e não foram alterados depois de rodados. Os scripts \texttt{injecao}, \texttt{escore\_corrigido} e \texttt{revisao\_copa\_pandemia} são a etapa 6.
+\end{itemize}
+Os scripts rodam com \texttt{python scripts/<nome>.py <raiz> <pasta de saída>}. Os microdados não estão no repositório; vêm do projeto Flor de Aço, também disponível no Kaggle (\texttt{rafatrindade/feminicidio-br}).
+
+
+% =====================================================================
+\appendix
+\section{Etapas anteriores: detectores de volume e série-controle de álcool}
+\label{sec:apendice}
+
+Este apêndice reproduz, quase sem mudanças, os métodos e os resultados das etapas 1 a 6. Duas ressalvas, descobertas na etapa 7, valem para tudo o que segue. Primeiro, as ``semanas de falha'' daqui são as da regra de cobertura (Seção~\ref{sec:dados}), que em SP marca 13 das 34 semanas de 2018--2024 em que a série corrigida estima completude abaixo de 90\%. Segundo, até 2015 a data de ocorrência da base é a de notificação. A avaliação dos alertas usa 2017--2024 e 2025 e não é afetada; os modelos de efeito (H1 e Copa) usam 2011--2024, e 7 dos 17 jogos são de 2014.
+
+\subsection{Detectores de volume}
+
+Todos operam sobre o log da contagem diária e devolvem um escore por dia; quanto maior, mais anômalo.
+
+\begin{itemize}
+  \item \textbf{Baseline sazonal causal.} Desvio do log em relação à mediana dos mesmos dias da semana nas 4 semanas anteriores:
+  \begin{equation}
+    s_t = \Bigl| \log y_t - \operatorname{mediana}_{k \in \{7,14,21,28\}} \log y_{t-k} \Bigr| .
+  \end{equation}
+  A versão \textbf{centrada} usa também as 4 semanas posteriores e é retrospectiva.
+  \item \textbf{STL robusta} \cite{cleveland1990}, período 7. Escore $= |r_t - \operatorname{mediana}(r)| / \operatorname{MAD}(r)$, com $r_t$ o resíduo. Retrospectiva.
+  \item \textbf{Matrix Profile} \cite{yeh2016}, janela de 7 dias, com e sem z-normalização (\texttt{stumpy.stump} e \texttt{stumpy.aamp}). O escore de cada janela vai para o dia central. Retrospectivo.
+  \item \textbf{Redes neurais causais: MLP, LSTM e TCN.} Preveem o dia $t$ a partir dos 28 dias anteriores (log menos a mediana da janela) e do dia da semana do dia previsto. A MLP tem uma camada oculta de 64 unidades; a LSTM, 32 unidades; a TCN, quatro camadas convolucionais causais com dilatação 1, 2, 4 e 8 e 32 canais. Treino com erro quadrático, Adam (taxa $10^{-3}$), lotes de 128 e parada antecipada após 15 épocas sem melhora. Treino em 2011--2015, validação em 2016, avaliação em 2017--2024, três sementes por arquitetura. O escore é o erro de previsão padronizado pela mediana e pela MAD do erro no treino.
+\end{itemize}
+
+\subsection{Modelos de efeito de eventos}
+
+Para medir se um evento muda a composição, ajustamos um modelo binomial para a fração de casos com álcool entre os classificados:
+\begin{equation}
+  A_t \sim \operatorname{Binomial}(A_t + N_t,\, p_t), \qquad
+  \operatorname{logit} p_t = \alpha_{d(t)} + \gamma_{m(t)} + \sum_e \beta_e \, \mathbf{1}[t \in e],
+\end{equation}
+com $d(t)$ o dia da semana e $m(t)$ o par ano-mês do dia $t$. A razão de chances do evento $e$ é $\exp(\beta_e)$. Os eventos são Natal, Ano Novo, Carnaval, dia de jogo do Brasil na Copa, dia seguinte ao jogo e demais feriados. Com os mesmos termos, um modelo de Poisson para cada série ($A$, $N$ e $I$) dá o efeito percentual do evento em cada uma. Os dias em semanas de falha ficam fora. Os erros-padrão são HAC \cite{newey1987}, com 14 defasagens.
+
+\subsection{Escore de composição: versão original e correções}
+Diferente da log-odds crua, $\log\bigl((A_t + 0{,}5)/(N_t + 0{,}5)\bigr)$, o escore pesa cada dia pelo número de casos classificados: um dia com poucos casos precisa de um desvio grande para gerar alerta. O fator $(1 + n_t/m_t)$ inclui a incerteza da proporção de referência. O escore principal é $|z_t|$; o secundário, $z_t$ com sinal ($z^+$), que só alerta para aumentos da proporção com álcool.
+
+\paragraph{Versão original (pré-registrada para 2025).} $R_t$ são os mesmos dias da semana nas 4 semanas anteriores ($t-7$, $t-14$, $t-21$, $t-28$). A versão retrospectiva inclui também as 4 semanas posteriores.
+
+\paragraph{Correções (pós-hoc).} A confirmação em 2025 mostrou que um evento forte dentro de $R_t$ desloca $\hat p_t$ e faz dias normais parecerem anômalos (Seção~\ref{sec:conf}). Testamos duas correções, sozinhas e juntas:
+\begin{itemize}
+  \item \textbf{Referência limpa} ($z$ limpo). Define-se de antemão um conjunto $C$ de dias contaminados: dias em semana de falha; as datas do calendário e o 2 de janeiro, com $\pm 1$ dia; os dias de jogo e o dia seguinte. $R_t$ passa a ser os 4 mesmos dias da semana mais recentes fora de $C$, procurando até 12 semanas atrás. Serve para datas conhecidas.
+  \item \textbf{Mediana.} $\hat p_t$ passa a ser a mediana das proporções diárias $A_j / n_j$ dos dias de referência, no lugar da proporção da soma. Resiste a um dia contaminado em $R_t$ mesmo quando a data não é conhecida.
+\end{itemize}
+
+\subsection{Hipóteses}
+
+A Tabela~\ref{tab:hipoteses} lista as hipóteses e os critérios de replicação. No conjunto, a H1 usa as somas de $A$ e $N$ dos estados incluídos, retirando de cada dia os estados em semana de falha. Na H2, somam-se os casos de todos os episódios de falha (estado $\times$ semana) e das semanas em volta.
+
+\begin{table}[ht]
+\centering
+\caption{Hipóteses pré-registradas e critérios de replicação.}
+\label{tab:hipoteses}
+\small
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{3.4cm}YY}
+\toprule
+Hipótese & Previsão & Replica se \\
+\midrule
+H1. Os eventos se concentram nos casos com álcool & Natal e dia de jogo da Copa têm razão de chances $> 1$ no modelo binomial & No conjunto, o IC 95\% exclui 1 para Natal e para jogo, separadamente; e a razão é $> 1$ em pelo menos 3 dos 4 estados \\
+\addlinespace
+H2. Falhas de registro mudam pouco a composição & Nas semanas de falha, contra as 5 semanas em volta, $|\Delta\,\text{log-odds}| < 0{,}5 \times |\Delta \log \text{volume}|$ & Vale no conjunto e em pelo menos 3 dos 4 estados \\
+\addlinespace
+H3. A log-odds separa os tipos de anomalia & Sobre a log-odds, e não sobre o volume, menos alertas caem em falhas (e não mais que o acaso) e mais caem em eventos & Vale numa unidade (SP ou conjunto) se as duas previsões valem para os dois detectores (baseline causal e STL) \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Avaliação dos alertas nos dados reais}
+\label{sec:aval-real}
+
+Nos dados reais não há rótulo de anomalia verdadeira. Avaliamos o que cada detector marca, pela categoria dos dias escolhidos.
+\begin{itemize}
+  \item \textbf{Seleção:} os $k$ dias de maior escore, escolhidos um a um, com exclusão de $\pm 3$ dias em volta de cada escolhido. $k = 30$ em 2017--2024 e $k = 10$ em 2025, que tem 271 dias.
+  \item \textbf{Categorias, nesta ordem:} \emph{falha} (semana de falha); \emph{atraso} (setembro de 2025, ainda incompleto); \emph{Ano Novo} (1.º e 2 de janeiro, por causa do preenchimento aproximado da data); \emph{comportamento} (até $\pm 1$ dia de uma data do calendário ou de um jogo); \emph{outro}.
+  \item \textbf{Acaso:} a mesma seleção sobre 500 vetores de escores aleatórios; usamos o percentil 95 de cada categoria.
+  \item \textbf{Detectores de volume em SP (etapa 1):} fração dos 30 primeiros alertas a até $\pm 1$ dia de uma data do calendário, com um nulo de permutação dos escores dentro de cada combinação de dia da semana e mês (200 permutações).
+\end{itemize}
+
+\paragraph{Critérios da confirmação em 2025,} para cada par de escores (causal $\times$ causal e retrospectivo $\times$ retrospectivo):
+\begin{itemize}
+  \item \textbf{C1:} a fração de alertas em falha + atraso é menor na composição que no volume.
+  \item \textbf{C2:} a fração em comportamento é maior na composição que no volume e maior que o percentil 95 do acaso.
+  \item Confirma numa unidade se C2 vale nos dois pares e C1 vale (ou não é testável) nos dois. O resultado é \emph{confirmado} se confirmar em SP e no conjunto, e \emph{parcial} se em só um.
+\end{itemize}
+
+\subsection{Avaliação com anomalias injetadas}
+\label{sec:injecao-alcool}
+
+A avaliação por categoria tem dois limites: ``outro'' pode ser um evento real, e com $k = 10$ a decisão depende de um ou dois alertas. Para ter verdade conhecida, injetamos anomalias de dois tipos na série real de cada unidade e medimos o que cada escore marca, como se faz na avaliação de algoritmos de vigilância \cite{tokars2009,enki2016}. As anomalias reais continuam na série; as injetadas se somam a elas.
+
+\paragraph{Desenho.} Em cada réplica, a janela de 2017--2024 é dividida em blocos de 63 dias. Sorteiam-se 18 blocos, e cada um recebe uma anomalia nos seus primeiros 28 dias, em dia ou semana fora do conjunto $C$. O espaçamento impede que uma anomalia injetada entre na referência de outra. São 50 réplicas por unidade, isto é, 150 eventos de cada intensidade e 150 semanas de cada tipo de falha.
+\begin{itemize}
+  \item \textbf{Evento ligado ao álcool} (12 por réplica): $A_t$ recebe $\operatorname{Poisson}(\delta \bar A_t)$ casos a mais, com $\bar A_t$ a média de $A$ nos mesmos dias da semana das 4 semanas anteriores e $\delta \in \{0{,}25;\ 0{,}5;\ 1;\ 2\}$. $N$ e $I$ não mudam. Para comparação, o efeito estimado sobre $A$ nos dados reais é de $+15\%$ a $+28\%$ nos feriados comuns, $+19\%$ a $+43\%$ nos jogos, $+61\%$ a $+133\%$ no Natal e $+111\%$ a $+216\%$ no Ano Novo.
+  \item \textbf{Falha de registro} (6 por réplica), feita nos microdados: apagam-se as notificações de um conjunto de municípios numa semana (pela data de notificação) e as séries são recontadas pela data de ocorrência. Na \emph{falha espalhada}, cada município notificante sai com probabilidade 0,5. Na \emph{falha concentrada}, sai só a maior fonte de notificações das 13 semanas anteriores (o maior município; no conjunto, a maior UF). A segunda é o caso difícil para a hipótese, porque muda a mistura de municípios.
+\end{itemize}
+As anomalias injetadas não são informadas aos escores: não entram em $C$.
+
+\paragraph{Medidas.} Os \emph{dias normais} são os dias da janela fora de $C$, sem anomalia injetada e fora dos 28 dias seguintes a uma injeção. Para cada escore, o limiar é o percentil 99 nos dias normais da réplica, o que fixa o falso alarme em 1\%. Medimos:
+\begin{enumerate}
+  \item \textbf{recall de eventos}, por intensidade: fração dos dias de evento acima do limiar;
+  \item \textbf{alerta em falhas}: fração dos dias de falha injetada acima do limiar. Para um detector de comportamento, o ideal é 1\%, isto é, falha indistinguível de dia normal;
+  \item \textbf{eco}: fração dos dias $t+7$, $t+14$, $t+21$ e $t+28$ acima do limiar, depois de um evento com $\delta = 2$. Para o $z$ limpo, o eco também é medido com as datas injetadas incluídas em $C$, que é o caso de uma data conhecida como o Natal;
+  \item \textbf{tipagem}: distribuição dos tipos da Seção~\ref{sec:tipagem} nos dias de evento, de falha e normais.
+\end{enumerate}
+
+\subsection{Ponto de partida: detectores de volume em SP}
+\label{sec:res-volume}
+
+As redes neurais não superaram o baseline sazonal causal. Entre os 30 primeiros alertas de 2017--2024, os dois puseram cerca de 14 a até $\pm 1$ dia de uma data do calendário (Tabela~\ref{tab:detectores}).
+
+\begin{table}[ht]
+\centering
+\caption{Alertas dos detectores de volume (SP, 2017--2024) a até $\pm 1$ dia de uma data do calendário, entre os 30 primeiros de cada detector.}
+\label{tab:detectores}
+\small
+\begin{tabular}{llrr}
+\toprule
+Detector & Protocolo & Alertas no calendário (de 30) & $p$ da permutação \\
+\midrule
+STL robusta & retrospectivo & 15 & 0,005 \\
+Baseline sazonal centrado & retrospectivo & 12 & 0,005 \\
+Matrix Profile sem normalização & retrospectivo & 8 & 0,035 \\
+Matrix Profile z-normalizado & retrospectivo & 7 & 0,119 \\
+\addlinespace
+LSTM (média de 3 sementes) & causal & 14,7 & 0,005 \\
+MLP (média de 3 sementes) & causal & 14 & 0,005 \\
+Baseline sazonal causal & causal & 14 & 0,005 \\
+TCN (média de 3 sementes) & causal & 13,3 & 0,005 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+O nulo de permutação põe de 4 a 5 alertas no calendário, em média. O $p$ das redes vem da semente 0, e 0,005 é o menor valor possível com 200 permutações. O Matrix Profile z-normalizado não se distingue do acaso: datas que se repetem todo ano têm uma ``gêmea'' em outro ano e não viram discord.
+
+Fora do calendário, 17 semanas foram marcadas por pelo menos três detectores. Delas, 6 são semanas de falha de registro em SP (novembro de 2019, outubro e novembro de 2020, setembro e novembro de 2022) e outras 3 são vizinhas de uma falha. A única data ``forte'' definida em 2011--2016 foi o 1.º de janeiro, cujo excesso é em boa parte um artefato do preenchimento da data.
+
+\paragraph{Dois estudos de caso mostram o custo de não separar os tipos.} No modelo de Poisson para o total de SP, o dia de jogo do Brasil na Copa tinha $+33\%$ de notificações (IC 95\% $+16\%$ a $+53\%$). A falha de registro de novembro de 2022 entrava nos efeitos fixos de ano-mês da Copa do Catar e inflava essa estimativa: sem as 13 semanas de falha, o efeito cai para $+25\%$ ($+14\%$ a $+38\%$). Os $p$-valores HAC também são otimistas: de 11 conjuntos de datas placebo, 2 ou 3 têm $p < 0{,}05$, e pela posição do efeito real entre os placebos $p = 0{,}083$, o menor valor possível com 11. Na pandemia, de 16/03 a 31/05/2020, SP teve 4.145 notificações, contra cerca de 5.600 projetadas por ETS ($-26\%$; intervalo de 80\%: $-32\%$ a $-16\%$). No mesmo período, os municípios notificantes por semana caíram de 134 para 118 ($-12\%$), de modo que parte da queda pode ser de cobertura.
+
+\subsection{H1: o Natal se concentra nos casos com álcool; os jogos, só em parte}
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\textwidth]{fig2_razao_chances.pdf}
+\caption{O Natal mais que dobra a chance de álcool em todas as unidades; o efeito do jogo varia por estado. Razão de chances de o caso ter suspeita de álcool, com IC 95\% (modelo binomial, erros HAC, dias de falha excluídos), 2011--2024. SP é a amostra de descoberta; o losango azul é o conjunto Brasil sem SP.}
+\label{fig:h1}
+\end{figure}
+
+O Natal aumentou a chance de álcool em todos os estados, com intervalos que excluem 1 (Figura~\ref{fig:h1}). No conjunto, os casos com álcool sobem 105\% no Natal (IC 95\% $+72\%$ a $+145\%$), e os sem álcool não mudam ($-5\%$; $-18\%$ a $+10\%$).
+
+No dia de jogo, a razão de chances do conjunto é 1,18 (1,05 a 1,31), mas fica abaixo de 1 no PR e no RS. Como o critério exigia 3 de 4 estados, \textbf{a H1 não replicou.}
+
+Três observações fora do critério:
+\begin{itemize}
+  \item \textbf{Ano Novo:} como previsto, sobe também a série sem álcool, de $+41\%$ (RS) a $+71\%$ (SP). Isso confirma que o excesso do dia 1.º vem em parte do registro.
+  \item \textbf{Carnaval:} a razão de chances vai de 1,43 a 1,70 em SP, MG, RJ e PR, com intervalos que excluem 1, e é 1,09 no RS, sem significância. Parte do aumento da composição vem da queda dos casos sem álcool.
+  \item \textbf{Dia seguinte ao jogo:} em SP, as duas séries sobem (com álcool $+14\%$, sem álcool $+18\%$), e a composição não muda (razão de chances 0,97; IC 95\% 0,84 a 1,12). O excesso do dia seguinte não parece ligado ao álcool.
+\end{itemize}
+
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.92\textwidth]{fig1_series.pdf}
+\caption{As falhas de registro derrubam o volume e quase não mexem na composição; o Natal e o Ano Novo mexem nos dois. Notificações diárias em SP (acima) e proporção de casos com suspeita de álcool entre os classificados (abaixo), de agosto de 2022 a janeiro de 2023. Linha cinza: valor diário; linha azul: média de 7 dias; faixas vermelhas: semanas de falha de registro pela regra de cobertura; pontos laranja: jogos do Brasil na Copa.}
+\label{fig:series}
+\end{figure}
+
+\subsection{H2: as falhas de registro quase não mudam a composição}
+
+Nas semanas de falha, o volume caiu de 37\% a 57\%, e a fração de casos com álcool mudou de 0,4 a 5,5 pontos percentuais (Tabela~\ref{tab:h2}). \textbf{A H2 replicou} no conjunto e nos quatro estados.
+
+\begin{table}[ht]
+\centering
+\caption{Volume e composição nas semanas de falha, contra as 5 semanas em volta.}
+\label{tab:h2}
+\small
+\begin{tabular}{lrcccrr}
+\toprule
+Unidade & \celula{Semanas\\de falha} & \celula{Casos por dia\\falha / em volta} & \celula{\% com álcool\\falha / em volta} & \celula{$\Delta$ log\\volume} & \celula{$\Delta$\\log-odds} & \celula{Razão\\(limite 0,5)} \\
+\midrule
+SP (descoberta) & 13 & 31,3 / 72,4 & 45,4 / 50,9 & $-0{,}84$ & $-0{,}22$ & 0,26 \\
+MG & 3 & 13,7 / 29,0 & 61,6 / 57,3 & $-0{,}75$ & $+0{,}18$ & 0,24 \\
+RJ & 14 & 8,2 / 15,3 & 50,2 / 49,8 & $-0{,}63$ & $+0{,}02$ & 0,03 \\
+PR & 6 & 6,1 / 11,7 & 52,9 / 56,1 & $-0{,}65$ & $-0{,}13$ & 0,20 \\
+RS & 8 & 10,1 / 15,9 & 47,0 / 48,5 & $-0{,}46$ & $-0{,}06$ & 0,13 \\
+Brasil sem SP & 2.045\textsuperscript{a} & 1,1 / 2,3 & 54,7 / 55,6 & $-0{,}76$ & $-0{,}04$ & 0,05 \\
+\bottomrule
+\multicolumn{7}{l}{\footnotesize \textsuperscript{a} Estado-semanas; no conjunto, os casos por dia são por episódio (estado $\times$ semana), por isso são baixos.}
+\end{tabular}
+\end{table}
+
+\subsection{H3 e análise exploratória: a composição separa as anomalias quando há volume}
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.88\textwidth]{fig3_alertas.pdf}
+\caption{O escore de composição original zera os alertas em falhas e põe metade ou mais em datas festivas. Categoria dos 30 primeiros alertas de cada escore, 2017--2024, com exclusão de $\pm 3$ dias entre alertas. A linha tracejada é o percentil 95 do acaso para datas festivas.}
+\label{fig:alertas}
+\end{figure}
+
+\textbf{A H3 não valeu pelo critério}, nem em SP nem no conjunto, embora a direção tenha sido a prevista em 6 das 8 comparações (Figura~\ref{fig:alertas}). Em SP, o baseline causal sobre a log-odds ainda pôs 4 alertas em falhas (o acaso põe até 3). A STL sobre a log-odds marcou sobretudo dias sem evento nem falha (20 de 30): eram dias com poucos casos, em que a log-odds oscila por acaso.
+
+O escore binomial de composição corrige isso, pois pesa cada dia pelo número de casos. Em SP e no conjunto, ele não pôs nenhum alerta em falhas, contra 3 a 8 dos detectores de volume. A fração em eventos de comportamento foi de 50\% a 73\%, contra 20\% a 37\% do volume.
+
+Nos quatro estados, com 14 a 24 casos classificados por dia, as falhas também quase somem dos alertas (0\% a 7\%). Mas a maioria dos alertas cai em dias sem evento conhecido (43\% a 77\%), e a fração em eventos fica entre 17\% e 50\%.
+
+\subsection{Confirmação em 2025: não confirmado}
+\label{sec:conf}
+
+O escore de composição não superou o acaso em 2025 (Tabela~\ref{tab:conf}). O critério C2 falhou nas duas unidades; o C1 valeu onde pôde ser testado (não houve semana de falha em 2025).
+
+\begin{table}[H]
+\centering
+\caption{Categoria dos 10 primeiros alertas de 01/01 a 28/09/2025, com o escore original. O percentil 95 do acaso em comportamento é 3 em SP e 2 no conjunto.}
+\label{tab:conf}
+\small
+\begin{tabular}{lllrrrr}
+\toprule
+Unidade & Par & Escore & \celula{Falha ou\\atraso} & Ano Novo & \celula{Compor-\\tamento} & Outro \\
+\midrule
+SP & causal & volume & 1 & 1 & 0 & 8 \\
+SP & causal & composição & 0 & 0 & 2 & 8 \\
+SP & retrospectivo & volume & 1 & 1 & 2 & 6 \\
+SP & retrospectivo & composição & 0 & 0 & 3 & 7 \\
+\addlinespace
+Brasil sem SP & causal & volume & 0 & 1 & 2 & 7 \\
+Brasil sem SP & causal & composição & 1 & 1 & 2 & 6 \\
+Brasil sem SP & retrospectivo & volume & 1 & 1 & 1 & 7 \\
+Brasil sem SP & retrospectivo & composição & 0 & 1 & 2 & 7 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Diagnóstico (feito depois do teste).} Os primeiros lugares foram dias normais de janeiro com $z$ muito negativo (8, 15, 22 e 29/01, até $-6{,}1$). A referência desses dias soma os quatro mesmos dias da semana anteriores. Ela inclui o Natal e o Ano Novo, que em 2024--25 caíram ambos numa quarta-feira e têm muito mais casos com álcool. Com a referência inflada, um dia normal parece uma queda forte. Os detectores de volume usam a mediana, que resiste a isso; o escore usava a soma. As duas seções seguintes testam se esse diagnóstico basta para explicar o resultado.
+
+\subsection{Anomalias injetadas: o que cada escore enxerga}
+\label{sec:res-injecao}
+
+\paragraph{A composição não enxerga as falhas.} O $z$ limpo alertou em 0,5\% a 1,4\% dos dias de falha injetada, espalhada ou concentrada, o mesmo que em dias normais (Figura~\ref{fig:falhas-eco}, à esquerda). Os detectores de volume alertaram em 5\% a 37\% dos dias de falha espalhada. A log-odds crua alertou em cerca de 3\%, o triplo do nominal: com menos casos no dia, ela oscila mais, e o escore binomial desconta isso. O resultado vale também quando sai só o maior município, que era o caso mais desfavorável.
+
+As falhas injetadas são mais brandas que as reais. A espalhada tirou de 27\% a 36\% do volume da semana, e não 50\%, porque parte dos casos da semana é notificada depois. Nas falhas reais de SP, a queda foi de 57\%. Por isso os detectores de volume alertam aqui em menos dias do que alertariam numa falha real.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\textwidth]{fig5_falhas_eco.pdf}
+\caption{O escore de composição trata dias de falha como dias normais (esquerda); o eco de um evento forte some com a mediana ou com a data conhecida (direita). Fração de dias acima do limiar de 1\% de falso alarme: nos dias de falha espalhada injetada, e nos mesmos dias da semana das 4 semanas seguintes a um evento de $+200\%$. Unidades em ordem crescente de volume.}
+\label{fig:falhas-eco}
+\end{figure}
+
+\paragraph{A composição detecta melhor os eventos, mas só os fortes.} Com $+100\%$ de casos com álcool, que é a ordem de grandeza do Natal, o $z$ limpo detectou 46\% dos eventos em SP e 85\% no conjunto, contra 3\% e 32\% do baseline de volume (Figura~\ref{fig:recall}). Com $+25\%$, que é a ordem dos feriados comuns, detectou 3\% e 9\%. O recall cresce com o volume da unidade: nos estados com 14 a 24 casos classificados por dia, o $z$ limpo detectou de 7\% a 20\% dos eventos de $+100\%$ e de 19\% a 52\% dos de $+200\%$. O escore com sinal ($z^+$), que só olha aumentos, detectou mais: 56\% e 89\% dos eventos de $+100\%$ em SP e no conjunto.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\textwidth]{fig4_recall_injecao.pdf}
+\caption{O recall de eventos cresce com a intensidade do evento e com o volume da unidade, e a composição supera o volume em todas as unidades. Fração dos eventos injetados acima do limiar de 1\% de falso alarme, por unidade (em ordem crescente de casos classificados por dia) e por intensidade. Faixas: $\pm 1{,}96$ erro-padrão entre 50 réplicas.}
+\label{fig:recall}
+\end{figure}
+
+\paragraph{O eco reproduz a falha de 2025.} Depois de um evento de $+200\%$ não informado, o $z$ original alertou em 12\% (SP) e 26\% (conjunto) dos mesmos dias da semana das 4 semanas seguintes (Figura~\ref{fig:falhas-eco}, à direita). São falsos alertas de queda, como os de janeiro de 2025. Com a mediana no lugar da soma, o eco caiu para 2\% a 4\%, sem perda de recall. Com a data incluída em $C$, caiu para 1\% a 3\%. O $z^+$ não tem eco, porque o eco é sempre uma queda. As duas correções são complementares: a referência limpa cobre as datas conhecidas, e a mediana, as desconhecidas.
+
+\paragraph{Tipagem.} Com o limiar fixo $\tau = 3$, de 98,7\% a 99,3\% dos dias normais foram tipados como normais (Tabela~\ref{tab:tipagem}). Os eventos de $+200\%$ foram tipados como alta da composição em 83\% (SP) e 100\% (conjunto) dos casos. Só 25\% e 40\% dos dias de falha espalhada passaram o limiar de queda de volume, mas quase nenhum foi tipado como mudança de composição. A regra erra por omissão, não por troca de tipo.
+
+\begin{table}[ht]
+\centering
+\caption{Tipagem volume $\times$ composição com limiar fixo $\tau = 3$: porcentagem dos dias de cada grupo tipados como alta da composição e como queda de volume com composição estável. O restante foi tipado como normal, salvo indicação.}
+\label{tab:tipagem}
+\small
+\begin{tabular}{l*{4}{>{\raggedleft\arraybackslash}p{1.9cm}}}
+\toprule
+ & \multicolumn{2}{c}{SP} & \multicolumn{2}{c}{Brasil sem SP} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Grupo de dias & Alta da composição & Queda de volume & Alta da composição & Queda de volume \\
+\midrule
+\multicolumn{5}{l}{\emph{Anomalias injetadas}} \\
+Evento de $+100\%$ & 30 & 0 & 63 & 0 \\
+Evento de $+200\%$ & 83 & 0 & 100 & 0 \\
+Falha espalhada & 0 & 25 & 0 & 40 \\
+Falha concentrada & 0 & 4 & 0 & 2 \\
+Dia normal & 0,1 & 0,6 & 0,1 & 0,7 \\
+\addlinespace
+\multicolumn{5}{l}{\emph{Dias reais de 2017--2024}} \\
+Semana de falha (91 e 21 dias) & 0 & 41 & 0 & 71 \\
+Natal (8 dias) & 38 & 0 & 75 & 0 \\
+1.º de janeiro (8 dias)\textsuperscript{a} & 50 & 0 & 50 & 0 \\
+Carnaval (16 dias) & 0 & 0 & 13 & 0 \\
+Jogo do Brasil na Copa (10 dias) & 10 & 0 & 20 & 0 \\
+Dia seguinte ao jogo (10 dias) & 0 & 0 & 0 & 0 \\
+Demais datas do calendário & 5 & 0 & 8 & 2 \\
+Demais dias & 0,1 & 0,5 & 0,1 & 0,7 \\
+\bottomrule
+\multicolumn{5}{l}{\footnotesize \textsuperscript{a} Outros 25\% (SP) e 50\% (conjunto) dos dias foram tipados como alta de volume com composição estável.}
+\end{tabular}
+\end{table}
+
+Nos dias reais, o quadro é o mesmo: nenhum dia de falha foi tipado como mudança de composição, e o Natal e o 1.º de janeiro são as datas que mais aparecem como alta da composição. O 1.º de janeiro divide-se entre alta da composição e alta de volume com composição estável, o que combina com a leitura de que seu excesso mistura comportamento e preenchimento aproximado da data.
+
+\subsection{Escore corrigido nos dados reais}
+\label{sec:res-corrigido}
+
+\paragraph{A correção elimina o eco de janeiro.} Nos dias 8, 15, 22 e 29 de janeiro de 2017 a 2025, o $z$ original teve média de $-1{,}5$ em SP e $-2{,}3$ no conjunto, com 31\% e 53\% dos dias abaixo de $-2$. O defeito, portanto, não era de 2025: ocorria todo ano e passou despercebido em 2017--2024. Com o $z$ limpo, a média foi $0{,}0$ e $-0{,}1$, com 0\% e 3\% dos dias abaixo de $-2$ (Tabela~\ref{tab:corrigido}).
+
+\begin{table}[ht]
+\centering
+\caption{Escore original e corrigido nos dados reais (par causal). Número de alertas em datas festivas e em registro (falha em 2017--2024; falha ou atraso em 2025), e eco de janeiro. O percentil 95 do acaso para datas festivas é 7 de 30 em 2017--2024; em 2025, 3 de 10 em SP e 2 de 10 no conjunto.}
+\label{tab:corrigido}
+\small
+\begin{tabular}{llrrrrrr}
+\toprule
+ & & \multicolumn{2}{c}{\celula{2017--2024\\(30 alertas)}} & \multicolumn{2}{c}{\celula{2025\\(10 alertas)}} & \multicolumn{2}{c}{\celula{Eco de janeiro\\(36 dias)}} \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}\cmidrule(lr){7-8}
+Unidade & Escore & Festivas & Registro & Festivas & Registro & $z$ médio & $z < -2$ \\
+\midrule
+SP & volume (baseline) & 6 & 8 & 0 & 1 & -- & -- \\
+SP & $|z|$ original & 16 & 0 & 2 & 0 & $-1{,}5$ & 31\% \\
+SP & $|z|$ limpo & 14 & 0 & 2 & 0 & $0{,}0$ & 0\% \\
+\addlinespace
+Brasil sem SP & volume (baseline) & 7 & 3 & 2 & 0 & -- & -- \\
+Brasil sem SP & $|z|$ original & 18 & 0 & 2 & 1 & $-2{,}3$ & 53\% \\
+Brasil sem SP & $|z|$ limpo & 24 & 0 & 2 & 2 & $-0{,}1$ & 3\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{A correção não mudaria o veredito de 2025.} Com o $z$ limpo, os alertas em datas festivas continuam sendo 2 de 10 no par causal, em SP e no conjunto, e o critério C2 continuaria sem valer. O diagnóstico da Seção~\ref{sec:conf} explicava os falsos alertas de janeiro, mas não bastava para fazer o critério valer. Sem o eco, só dois dos 10 primeiros lugares do conjunto têm valores altos: o 1.º de janeiro ($z = +8{,}8$) e o Carnaval ($+3{,}8$). Os outros oito, entre eles Tiradentes ($+2{,}7$), têm $|z|$ entre 2,4 e 2,9, que é o que o acaso produz em 271 dias, e dois deles caem em setembro, no período de atraso.
+
+A injeção explica por quê. De janeiro a setembro de 2025 não há Natal nem jogo do Brasil. Os eventos são o Carnaval e os feriados comuns, com efeito de $+15\%$ a $+28\%$ nos casos com álcool. Nessa faixa, o recall medido foi de 3\% a 9\% por evento. Uma lista de 10 alertas só teria 3 ou 4 datas festivas, como o critério pedia, se o escore detectasse eventos dessa intensidade. O critério C2 exigia do escore o que ele não faz nem quando funciona.
+
+\paragraph{Com limiar fixo, os alertas são poucos e quase todos em datas conhecidas.} Uma lista de tamanho fixo obriga a completar os lugares com ruído. A leitura com o limiar da tipagem, sem ajuste, é outra. Em 2017--2024, dos dias tipados como alta da composição, 14 de 17 em SP e 24 de 26 no conjunto estão em datas festivas ou no Ano Novo, e nenhum em semana de falha. Em 2025, o conjunto teve três dias (o 1.º de janeiro e os dois de Carnaval) e SP não teve nenhum. Essa leitura foi feita depois de ver os dados e não substitui a confirmação.
+
+\bibliography{referencias}
+
+\end{document}

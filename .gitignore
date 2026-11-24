@@ -6,3 +6,8 @@ data/processed/*
 __pycache__/
 .venv/
 .DS_Store
+artigo/*.aux
+artigo/*.bbl
+artigo/*.blg
+artigo/*.log
+artigo/*.out
