@@ -1,0 +1,244 @@
+unidade,metodo,medida,nivel,valor,erroPadrao,n
+SP,sem correção,distorção em semanas normais,todas,0.005614736267207966,0.000239274054040568,50
+SP,sem correção,viés em semanas normais,todas,-0.005614736267207966,0.000239274054040568,50
+SP,sem correção,erro do total da janela,evento,0.0025045993263088247,0.00047010145424326844,105
+SP,sem correção,erro diário,evento,0.0025045993263088247,0.00047010145424326844,105
+SP,sem correção,viés do total da janela,evento,-0.0025045993263088247,0.00047010145424326844,105
+SP,sem correção,erro do total da janela,geral de 4 semanas,0.42051811698292335,0.0020816116572337055,88
+SP,sem correção,erro diário,geral de 4 semanas,0.42051811698292335,0.0020816116572337055,88
+SP,sem correção,viés do total da janela,geral de 4 semanas,-0.42051811698292335,0.0020816116572337055,88
+SP,sem correção,erro do total da janela,lacuna de datas,0.7725976076018997,0.0025568949421917553,115
+SP,sem correção,erro diário,lacuna de datas,0.7725976076018997,0.0025568949421917553,115
+SP,sem correção,viés do total da janela,lacuna de datas,-0.7725976076018997,0.0025568949421917553,115
+SP,sem correção,erro do total da janela,concentrada,0.2118417673660966,0.002525367193212981,115
+SP,sem correção,erro diário,concentrada,0.2118417673660966,0.002525367193212981,115
+SP,sem correção,viés do total da janela,concentrada,-0.2118417673660966,0.002525367193212981,115
+SP,sem correção,erro do total da janela,parcial,0.17402093055978446,0.005558279564353473,105
+SP,sem correção,erro diário,parcial,0.17402093055978446,0.005558279564353473,105
+SP,sem correção,viés do total da janela,parcial,-0.17402093055978446,0.005558279564353473,105
+SP,sem correção,erro do total da janela,geral,0.21026993891297888,0.0016937294556591171,111
+SP,sem correção,erro diário,geral,0.21026993891297888,0.0016937294556591171,111
+SP,sem correção,viés do total da janela,geral,-0.21026993891297888,0.0016937294556591171,111
+SP,sem correção,erro do total da janela,espalhada,0.3501198503087578,0.0099039749329768,114
+SP,sem correção,erro diário,espalhada,0.3501198503087578,0.0099039749329768,114
+SP,sem correção,viés do total da janela,espalhada,-0.3501198503087578,0.0099039749329768,114
+SP,sem correção,erro do total da janela,espalhada de 4 semanas,0.4098294908229933,0.013704765352933173,101
+SP,sem correção,erro diário,espalhada de 4 semanas,0.4098294908229933,0.013704765352933173,101
+SP,sem correção,viés do total da janela,espalhada de 4 semanas,-0.4098294908229933,0.013704765352933173,101
+SP,casos por município notificante,distorção em semanas normais,todas,0.09012804727552423,0.0006102635758139324,50
+SP,casos por município notificante,viés em semanas normais,todas,-0.04140337909737545,0.0012364413771145432,50
+SP,casos por município notificante,erro do total da janela,evento,0.07991324363534794,0.005381025744584033,105
+SP,casos por município notificante,erro diário,evento,0.07991324363534794,0.005381025744584033,105
+SP,casos por município notificante,viés do total da janela,evento,-0.03571329911480711,0.008837231300072435,105
+SP,casos por município notificante,erro do total da janela,geral de 4 semanas,0.21004036135492948,0.008022799135639833,88
+SP,casos por município notificante,erro diário,geral de 4 semanas,0.21805199380048246,0.006947841801226317,88
+SP,casos por município notificante,viés do total da janela,geral de 4 semanas,-0.21004036135492948,0.008022799135639833,88
+SP,casos por município notificante,erro do total da janela,lacuna de datas,0.6508631744610028,0.013773010720926848,115
+SP,casos por município notificante,erro diário,lacuna de datas,0.6622944288526081,0.011826512221468468,115
+SP,casos por município notificante,viés do total da janela,lacuna de datas,-0.6508631744610028,0.013773010720926848,115
+SP,casos por município notificante,erro do total da janela,concentrada,0.22188230269914222,0.008505797912108985,115
+SP,casos por município notificante,erro diário,concentrada,0.2251913177131267,0.007985466606545377,115
+SP,casos por município notificante,viés do total da janela,concentrada,-0.2210429610634274,0.008695383833447921,115
+SP,casos por município notificante,erro do total da janela,parcial,0.09986052868917289,0.007266652327889685,105
+SP,casos por município notificante,erro diário,parcial,0.10866547935244189,0.006486742965568322,105
+SP,casos por município notificante,viés do total da janela,parcial,-0.05698949982707769,0.010837950881935125,105
+SP,casos por município notificante,erro do total da janela,geral,0.09699266098672893,0.005964941691250621,111
+SP,casos por município notificante,erro diário,geral,0.10833748427729381,0.004967195391616791,111
+SP,casos por município notificante,viés do total da janela,geral,-0.07455884895077818,0.008400439685583431,111
+SP,casos por município notificante,erro do total da janela,espalhada,0.3193512331893048,0.02402341622549439,114
+SP,casos por município notificante,erro diário,espalhada,0.3542977584599574,0.02109273757102669,114
+SP,casos por município notificante,viés do total da janela,espalhada,0.2958192946902246,0.026556206313540148,114
+SP,casos por município notificante,erro do total da janela,espalhada de 4 semanas,0.23542752077208381,0.014140999654596075,101
+SP,casos por município notificante,erro diário,espalhada de 4 semanas,0.2663201728267724,0.011255732350014317,101
+SP,casos por município notificante,viés do total da janela,espalhada de 4 semanas,0.07799719526291593,0.026332364533238783,101
+SP,regra de cobertura + imputação,distorção em semanas normais,todas,0.005614736267207966,0.000239274054040568,50
+SP,regra de cobertura + imputação,viés em semanas normais,todas,-0.005614736267207966,0.000239274054040568,50
+SP,regra de cobertura + imputação,erro do total da janela,evento,0.0025045993263088247,0.00047010145424326844,105
+SP,regra de cobertura + imputação,erro diário,evento,0.0025045993263088247,0.00047010145424326844,105
+SP,regra de cobertura + imputação,viés do total da janela,evento,-0.0025045993263088247,0.00047010145424326844,105
+SP,regra de cobertura + imputação,erro do total da janela,geral de 4 semanas,0.3779329490242707,0.009293622418762705,88
+SP,regra de cobertura + imputação,erro diário,geral de 4 semanas,0.3917937807548171,0.005852467000254481,88
+SP,regra de cobertura + imputação,viés do total da janela,geral de 4 semanas,-0.37230970628762594,0.01161306730242349,88
+SP,regra de cobertura + imputação,erro do total da janela,lacuna de datas,0.23884263203439485,0.010882710077061729,115
+SP,regra de cobertura + imputação,erro diário,lacuna de datas,0.29387934222736395,0.009940004670475134,115
+SP,regra de cobertura + imputação,viés do total da janela,lacuna de datas,-0.2197042249650253,0.013979076335621232,115
+SP,regra de cobertura + imputação,erro do total da janela,concentrada,0.2118417673660966,0.002525367193212981,115
+SP,regra de cobertura + imputação,erro diário,concentrada,0.2118417673660966,0.002525367193212981,115
+SP,regra de cobertura + imputação,viés do total da janela,concentrada,-0.2118417673660966,0.002525367193212981,115
+SP,regra de cobertura + imputação,erro do total da janela,parcial,0.17402093055978446,0.005558279564353473,105
+SP,regra de cobertura + imputação,erro diário,parcial,0.17402093055978446,0.005558279564353473,105
+SP,regra de cobertura + imputação,viés do total da janela,parcial,-0.17402093055978446,0.005558279564353473,105
+SP,regra de cobertura + imputação,erro do total da janela,geral,0.21026993891297888,0.0016937294556591171,111
+SP,regra de cobertura + imputação,erro diário,geral,0.21026993891297888,0.0016937294556591171,111
+SP,regra de cobertura + imputação,viés do total da janela,geral,-0.21026993891297888,0.0016937294556591171,111
+SP,regra de cobertura + imputação,erro do total da janela,espalhada,0.09245952901482753,0.006736155360967169,114
+SP,regra de cobertura + imputação,erro diário,espalhada,0.15051836423723103,0.005935950008067554,114
+SP,regra de cobertura + imputação,viés do total da janela,espalhada,-0.03718920583340638,0.010430211240720992,114
+SP,regra de cobertura + imputação,erro do total da janela,espalhada de 4 semanas,0.11186015395573976,0.009431257162980275,101
+SP,regra de cobertura + imputação,erro diário,espalhada de 4 semanas,0.1871032174568681,0.006625169772254253,101
+SP,regra de cobertura + imputação,viés do total da janela,espalhada de 4 semanas,-0.0990949428095525,0.010764640040428658,101
+SP,três camadas,distorção em semanas normais,todas,0.018126629796171766,0.0002963263791399699,50
+SP,três camadas,viés em semanas normais,todas,0.016166774621237497,0.00031554240184445835,50
+SP,três camadas,erro do total da janela,evento,0.01612216081758334,0.0016051675212989357,105
+SP,três camadas,erro diário,evento,0.01612216081758334,0.0016051675212989357,105
+SP,três camadas,viés do total da janela,evento,0.014631833357425154,0.0017370289905511876,105
+SP,três camadas,erro do total da janela,geral de 4 semanas,0.08073954290955239,0.008717511406026246,88
+SP,três camadas,erro diário,geral de 4 semanas,0.12576543461410633,0.006884358140512308,88
+SP,três camadas,viés do total da janela,geral de 4 semanas,-0.007965816984355655,0.012255416346070087,88
+SP,três camadas,erro do total da janela,lacuna de datas,0.06457514600568796,0.005188042493469468,115
+SP,três camadas,erro diário,lacuna de datas,0.12104005503105338,0.004491294464805253,115
+SP,três camadas,viés do total da janela,lacuna de datas,0.014651076004421143,0.00784929035443048,115
+SP,três camadas,erro do total da janela,concentrada,0.0658350173272896,0.008559975130727458,115
+SP,três camadas,erro diário,concentrada,0.1036178753410344,0.007628013677062125,115
+SP,três camadas,viés do total da janela,concentrada,0.06067939640022076,0.008887899433222159,115
+SP,três camadas,erro do total da janela,parcial,0.1189666785908589,0.006846127427201773,105
+SP,três camadas,erro diário,parcial,0.12333115431833704,0.006373580219275032,105
+SP,três camadas,viés do total da janela,parcial,-0.08432336914842595,0.01070453891344578,105
+SP,três camadas,erro do total da janela,geral,0.17087452861863414,0.005810843503674109,111
+SP,três camadas,erro diário,geral,0.1747688773898274,0.005164319693142636,111
+SP,três camadas,viés do total da janela,geral,-0.08926583947635343,0.015058662163770603,111
+SP,três camadas,erro do total da janela,espalhada,0.1353217353510362,0.013448448184393521,114
+SP,três camadas,erro diário,espalhada,0.16981680465339255,0.012414664511425767,114
+SP,três camadas,viés do total da janela,espalhada,0.05152171789208146,0.01787239686152837,114
+SP,três camadas,erro do total da janela,espalhada de 4 semanas,0.103248599080295,0.009615801186520202,101
+SP,três camadas,erro diário,espalhada de 4 semanas,0.1569772327338198,0.008639620121090073,101
+SP,três camadas,viés do total da janela,espalhada de 4 semanas,0.04004990903000545,0.013528725455341355,101
+SP,só lacunas,distorção em semanas normais,todas,0.005486634323302505,0.0002198653845056737,50
+SP,só lacunas,viés em semanas normais,todas,-0.004778100732973135,0.00023242963051750527,50
+SP,só lacunas,erro do total da janela,evento,0.0025045993263088247,0.00047010145424326844,105
+SP,só lacunas,erro diário,evento,0.0025045993263088247,0.00047010145424326844,105
+SP,só lacunas,viés do total da janela,evento,-0.0025045993263088247,0.00047010145424326844,105
+SP,só lacunas,erro do total da janela,geral de 4 semanas,0.42047046730033427,0.002079510118041389,88
+SP,só lacunas,erro diário,geral de 4 semanas,0.42047046730033427,0.002079510118041389,88
+SP,só lacunas,viés do total da janela,geral de 4 semanas,-0.42047046730033427,0.002079510118041389,88
+SP,só lacunas,erro do total da janela,lacuna de datas,0.060314206481230204,0.00478303546869527,115
+SP,só lacunas,erro diário,lacuna de datas,0.12019690237097189,0.004182494497072561,115
+SP,só lacunas,viés do total da janela,lacuna de datas,-0.014329009398233597,0.007279212061377043,115
+SP,só lacunas,erro do total da janela,concentrada,0.2118417673660966,0.002525367193212981,115
+SP,só lacunas,erro diário,concentrada,0.2118417673660966,0.002525367193212981,115
+SP,só lacunas,viés do total da janela,concentrada,-0.2118417673660966,0.002525367193212981,115
+SP,só lacunas,erro do total da janela,parcial,0.17402093055978446,0.005558279564353473,105
+SP,só lacunas,erro diário,parcial,0.17402093055978446,0.005558279564353473,105
+SP,só lacunas,viés do total da janela,parcial,-0.17402093055978446,0.005558279564353473,105
+SP,só lacunas,erro do total da janela,geral,0.21026993891297888,0.0016937294556591171,111
+SP,só lacunas,erro diário,geral,0.21026993891297888,0.0016937294556591171,111
+SP,só lacunas,viés do total da janela,geral,-0.21026993891297888,0.0016937294556591171,111
+SP,só lacunas,erro do total da janela,espalhada,0.34842266844991737,0.009713370283133682,114
+SP,só lacunas,erro diário,espalhada,0.34846003076530796,0.009718057037009805,114
+SP,só lacunas,viés do total da janela,espalhada,-0.34842266844991737,0.009713370283133682,114
+SP,só lacunas,erro do total da janela,espalhada de 4 semanas,0.4080619041229342,0.013483522305280311,101
+SP,só lacunas,erro diário,espalhada de 4 semanas,0.4082067816080092,0.013498674908508184,101
+SP,só lacunas,viés do total da janela,espalhada de 4 semanas,-0.4080619041229342,0.013483522305280311,101
+SP,lacunas + municípios,distorção em semanas normais,todas,0.01566012072842408,0.0002782144498813513,50
+SP,lacunas + municípios,viés em semanas normais,todas,0.011443892179450273,0.00028798327549084987,50
+SP,lacunas + municípios,erro do total da janela,evento,0.014558252429581378,0.001483805012664939,105
+SP,lacunas + municípios,erro diário,evento,0.014558252429581378,0.001483805012664939,105
+SP,lacunas + municípios,viés do total da janela,evento,0.012692673511931945,0.0016402778661952127,105
+SP,lacunas + municípios,erro do total da janela,geral de 4 semanas,0.4160569420906206,0.002215385958542235,88
+SP,lacunas + municípios,erro diário,geral de 4 semanas,0.4160569420906206,0.0022153859585422337,88
+SP,lacunas + municípios,viés do total da janela,geral de 4 semanas,-0.4160569420906206,0.002215385958542235,88
+SP,lacunas + municípios,erro do total da janela,lacuna de datas,0.06501298319501468,0.004757548260702748,115
+SP,lacunas + municípios,erro diário,lacuna de datas,0.12147100782954896,0.00417417438077061,115
+SP,lacunas + municípios,viés do total da janela,lacuna de datas,0.0007647662538423113,0.007726923412467991,115
+SP,lacunas + municípios,erro do total da janela,concentrada,0.04785523379150668,0.0032051862239109107,115
+SP,lacunas + municípios,erro diário,concentrada,0.08690836148514183,0.0025440159786409696,115
+SP,lacunas + municípios,viés do total da janela,concentrada,0.0422329725830707,0.0038361694656092148,115
+SP,lacunas + municípios,erro do total da janela,parcial,0.13107311151832643,0.0067942327218037816,105
+SP,lacunas + municípios,erro diário,parcial,0.1336811286843432,0.006417998803228888,105
+SP,lacunas + municípios,viés do total da janela,parcial,-0.12906315025524343,0.007154658266178713,105
+SP,lacunas + municípios,erro do total da janela,geral,0.20212045616292404,0.0019478418786552636,111
+SP,lacunas + municípios,erro diário,geral,0.20212045616292404,0.0019478418786552643,111
+SP,lacunas + municípios,viés do total da janela,geral,-0.20212045616292404,0.0019478418786552636,111
+SP,lacunas + municípios,erro do total da janela,espalhada,0.1701356645895785,0.011105109974218406,114
+SP,lacunas + municípios,erro diário,espalhada,0.1862233274861372,0.009531585364783454,114
+SP,lacunas + municípios,viés do total da janela,espalhada,-0.15677754030069554,0.012726704922405283,114
+SP,lacunas + municípios,erro do total da janela,espalhada de 4 semanas,0.20314036378674624,0.015170981225299496,101
+SP,lacunas + municípios,erro diário,espalhada de 4 semanas,0.22476029990246857,0.012971541358118288,101
+SP,lacunas + municípios,viés do total da janela,espalhada de 4 semanas,-0.1978088603881421,0.015859864212910236,101
+SP,lacunas + controle,distorção em semanas normais,todas,0.006107630746116661,0.00015708347677182157,50
+SP,lacunas + controle,viés em semanas normais,todas,0.0011708278754408142,0.0002062669766637755,50
+SP,lacunas + controle,erro do total da janela,evento,0.0042520980819805146,0.0009018910521093749,105
+SP,lacunas + controle,erro diário,evento,0.0042520980819805146,0.0009018910521093749,105
+SP,lacunas + controle,viés do total da janela,evento,0.0001114222546261317,0.0009935479356585966,105
+SP,lacunas + controle,erro do total da janela,geral de 4 semanas,0.07768549479786141,0.008041920038316162,88
+SP,lacunas + controle,erro diário,geral de 4 semanas,0.1222467383459628,0.006244475412800816,88
+SP,lacunas + controle,viés do total da janela,geral de 4 semanas,-0.02267620259330658,0.011319463207424314,88
+SP,lacunas + controle,erro do total da janela,lacuna de datas,0.059552490565096206,0.005102320655936196,115
+SP,lacunas + controle,erro diário,lacuna de datas,0.11927905803283671,0.004385265204657251,115
+SP,lacunas + controle,viés do total da janela,lacuna de datas,0.0005822114774903756,0.007559123240585241,115
+SP,lacunas + controle,erro do total da janela,concentrada,0.16467211364583775,0.009007712775473778,115
+SP,lacunas + controle,erro diário,concentrada,0.1761993900543284,0.008020949435180667,115
+SP,lacunas + controle,viés do total da janela,concentrada,0.04393116588199622,0.01738036578098514,115
+SP,lacunas + controle,erro do total da janela,parcial,0.1370670118028322,0.006506336364244453,105
+SP,lacunas + controle,erro diário,parcial,0.14129198489716704,0.0059291003321940506,105
+SP,lacunas + controle,viés do total da janela,parcial,-0.10317967837431564,0.010982455692156263,105
+SP,lacunas + controle,erro do total da janela,geral,0.175444211059379,0.006009283089078402,111
+SP,lacunas + controle,erro diário,geral,0.17911465633272147,0.005391579207110849,111
+SP,lacunas + controle,viés do total da janela,geral,-0.11706582393724103,0.01383294066450804,111
+SP,lacunas + controle,erro do total da janela,espalhada,0.18239034966065995,0.01340457760957986,114
+SP,lacunas + controle,erro diário,espalhada,0.2087584849196737,0.01199082446959564,114
+SP,lacunas + controle,viés do total da janela,espalhada,-0.003274659582460994,0.02177106577337376,114
+SP,lacunas + controle,erro do total da janela,espalhada de 4 semanas,0.16173329269711384,0.0109473932819104,101
+SP,lacunas + controle,erro diário,espalhada de 4 semanas,0.2024957927032955,0.008738241549143875,101
+SP,lacunas + controle,viés do total da janela,espalhada de 4 semanas,-0.025762077108970216,0.019359368614849885,101
+SP,"três camadas, sem combinação",distorção em semanas normais,todas,0.018126629796171766,0.0002963263791399699,50
+SP,"três camadas, sem combinação",viés em semanas normais,todas,0.016166774621237497,0.00031554240184445835,50
+SP,"três camadas, sem combinação",erro do total da janela,evento,0.01612216081758334,0.0016051675212989357,105
+SP,"três camadas, sem combinação",erro diário,evento,0.01612216081758334,0.0016051675212989357,105
+SP,"três camadas, sem combinação",viés do total da janela,evento,0.014631833357425154,0.0017370289905511876,105
+SP,"três camadas, sem combinação",erro do total da janela,geral de 4 semanas,0.08073954290955239,0.008717511406026246,88
+SP,"três camadas, sem combinação",erro diário,geral de 4 semanas,0.12576543461410633,0.006884358140512308,88
+SP,"três camadas, sem combinação",viés do total da janela,geral de 4 semanas,-0.007965816984355655,0.012255416346070087,88
+SP,"três camadas, sem combinação",erro do total da janela,lacuna de datas,0.12105842901816515,0.00834181781138917,115
+SP,"três camadas, sem combinação",erro diário,lacuna de datas,0.26382362560102635,0.007383274435486341,115
+SP,"três camadas, sem combinação",viés do total da janela,lacuna de datas,0.03872025255471445,0.013601045064292371,115
+SP,"três camadas, sem combinação",erro do total da janela,concentrada,0.0658350173272896,0.008559975130727458,115
+SP,"três camadas, sem combinação",erro diário,concentrada,0.1036178753410344,0.007628013677062125,115
+SP,"três camadas, sem combinação",viés do total da janela,concentrada,0.06067939640022076,0.008887899433222159,115
+SP,"três camadas, sem combinação",erro do total da janela,parcial,0.1189666785908589,0.006846127427201773,105
+SP,"três camadas, sem combinação",erro diário,parcial,0.12333115431833704,0.006373580219275032,105
+SP,"três camadas, sem combinação",viés do total da janela,parcial,-0.08432336914842595,0.01070453891344578,105
+SP,"três camadas, sem combinação",erro do total da janela,geral,0.17087452861863414,0.005810843503674109,111
+SP,"três camadas, sem combinação",erro diário,geral,0.1747688773898274,0.005164319693142636,111
+SP,"três camadas, sem combinação",viés do total da janela,geral,-0.08926583947635343,0.015058662163770603,111
+SP,"três camadas, sem combinação",erro do total da janela,espalhada,0.13547049856634058,0.013484397248545719,114
+SP,"três camadas, sem combinação",erro diário,espalhada,0.16995940209461324,0.012435626078203775,114
+SP,"três camadas, sem combinação",viés do total da janela,espalhada,0.05137295467677707,0.017913200013626444,114
+SP,"três camadas, sem combinação",erro do total da janela,espalhada de 4 semanas,0.1036602424946715,0.009704081263947426,101
+SP,"três camadas, sem combinação",erro diário,espalhada de 4 semanas,0.1577016052664691,0.008819799035375529,101
+SP,"três camadas, sem combinação",viés do total da janela,espalhada de 4 semanas,0.03965012586700229,0.013634600364702485,101
+SP,três camadas,semana detectada,geral de 4 semanas,0.9772727272727273,0.01597798190530097,88
+SP,regra de cobertura + imputação,semana detectada,geral de 4 semanas,0.125,0.02356098824729414,88
+SP,sem correção,perda injetada,geral de 4 semanas,0.42051811698292346,0.002081611657233705,88
+SP,três camadas,semana detectada,lacuna de datas,1.0,0.0,115
+SP,regra de cobertura + imputação,semana detectada,lacuna de datas,0.6565217391304348,0.021716235083054102,115
+SP,sem correção,perda injetada,lacuna de datas,0.7725976076018997,0.0025568949421917553,115
+SP,três camadas,semana detectada,concentrada,1.0,0.0,115
+SP,regra de cobertura + imputação,semana detectada,concentrada,0.0,0.0,115
+SP,sem correção,perda injetada,concentrada,0.2118417673660966,0.002525367193212981,115
+SP,três camadas,semana detectada,parcial,0.3333333333333333,0.04622501635210243,105
+SP,regra de cobertura + imputação,semana detectada,parcial,0.0,0.0,105
+SP,sem correção,perda injetada,parcial,0.17402093055978446,0.005558279564353473,105
+SP,três camadas,semana detectada,geral,0.35135135135135137,0.045517586936253206,111
+SP,regra de cobertura + imputação,semana detectada,geral,0.0,0.0,111
+SP,sem correção,perda injetada,geral,0.21026993891297893,0.0016937294556591178,111
+SP,três camadas,semana detectada,espalhada,0.9649122807017544,0.01730941000735132,114
+SP,regra de cobertura + imputação,semana detectada,espalhada,0.9824561403508771,0.012350369073964505,114
+SP,sem correção,perda injetada,espalhada,0.35011985030875786,0.009903974932976798,114
+SP,três camadas,semana detectada,espalhada de 4 semanas,0.9900990099009901,0.004875672179106982,101
+SP,regra de cobertura + imputação,semana detectada,espalhada de 4 semanas,0.9084158415841584,0.019814352570484656,101
+SP,sem correção,perda injetada,espalhada de 4 semanas,0.4098294908229933,0.013704765352933173,101
+SP,três camadas,semana detectada,normal,0.0045100354930572295,0.0008138591256973915,50
+SP,regra de cobertura + imputação,semana detectada,normal,0.0,0.0,50
+SP,sem correção,evento: corrigido / verdadeiro,total,0.9974954006736912,0.00047010145424326833,105
+SP,sem correção,evento: corrigido / verdadeiro,com álcool,0.9985923010799815,0.00048793363172385554,105
+SP,três camadas,evento: corrigido / verdadeiro,total,1.0146318333574251,0.0017370289905511874,105
+SP,três camadas,evento: corrigido / verdadeiro,com álcool,1.0153597108777284,0.002122387531502782,105
+SP,sem correção,erro do total da janela,falhas visíveis,0.36466585427537457,0.007619357815926377,749
+SP,casos por município notificante,erro do total da janela,falhas visíveis,0.2674032613299088,0.008280304277864732,749
+SP,regra de cobertura + imputação,erro do total da janela,falhas visíveis,0.19831405638255067,0.004076906407614601,749
+SP,três camadas,erro do total da janela,falhas visíveis,0.1060288502338712,0.0035613346559750883,749
+SP,só lacunas,erro do total da janela,falhas visíveis,0.2548009820596755,0.005190679375090336,749
+SP,lacunas + municípios,erro do total da janela,falhas visíveis,0.16782849894072993,0.004931443300217415,749
+SP,lacunas + controle,erro do total da janela,falhas visíveis,0.13833919775311268,0.003749223689145484,749
+SP,"três camadas, sem combinação",erro do total da janela,falhas visíveis,0.11477933426301884,0.0036506532650414985,749

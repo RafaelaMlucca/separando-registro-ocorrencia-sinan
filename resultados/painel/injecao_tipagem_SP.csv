@@ -1,0 +1,68 @@
+unidade,serie,grupo,tipo,dias,fracao
+SP,sem correção,normal,alta da composição,72,0.0015824871422919688
+SP,sem correção,normal,alta de volume,380,0.008352015473207613
+SP,sem correção,normal,normal,44855,0.9858675106598093
+SP,sem correção,normal,queda da composição,105,0.002307793749175788
+SP,sem correção,normal,queda de volume,86,0.0018901929755154073
+SP,sem correção,evento,alta da composição,22,0.20952380952380953
+SP,sem correção,evento,normal,80,0.7619047619047619
+SP,sem correção,geral de 4 semanas,normal,1939,0.8777727478497057
+SP,sem correção,geral de 4 semanas,queda de volume,267,0.12086917157084653
+SP,sem correção,lacuna de datas,normal,77,0.07526881720430108
+SP,sem correção,lacuna de datas,queda de volume,943,0.9217986314760508
+SP,sem correção,concentrada,normal,682,0.9459084604715673
+SP,sem correção,concentrada,queda de volume,38,0.052704576976421634
+SP,sem correção,parcial,normal,652,0.9863842662632375
+SP,sem correção,geral,normal,671,0.9696531791907514
+SP,sem correção,geral,queda de volume,20,0.028901734104046242
+SP,sem correção,espalhada,normal,536,0.7712230215827338
+SP,sem correção,espalhada,queda de volume,157,0.22589928057553957
+SP,sem correção,espalhada de 4 semanas,normal,1983,0.8123719786972552
+SP,sem correção,espalhada de 4 semanas,queda de volume,450,0.1843506759524785
+SP,três camadas,normal,alta da composição,32,0.0007033276187964307
+SP,três camadas,normal,alta de volume,92,0.002022066904039738
+SP,três camadas,normal,normal,45017,0.9894281067299662
+SP,três camadas,normal,queda da composição,97,0.0021319618444766803
+SP,três camadas,normal,queda de volume,260,0.005714536902720999
+SP,três camadas,evento,alta da composição,21,0.2
+SP,três camadas,evento,normal,81,0.7714285714285715
+SP,três camadas,geral de 4 semanas,normal,2128,0.9633318243549117
+SP,três camadas,geral de 4 semanas,queda da composição,15,0.006790402897238569
+SP,três camadas,lacuna de datas,normal,1023,1.0
+SP,três camadas,concentrada,normal,712,0.9875173370319001
+SP,três camadas,concentrada,queda da composição,6,0.008321775312066574
+SP,três camadas,parcial,normal,647,0.9788199697428139
+SP,três camadas,geral,normal,670,0.9682080924855492
+SP,três camadas,geral,queda de volume,17,0.024566473988439308
+SP,três camadas,espalhada,normal,650,0.935251798561151
+SP,três camadas,espalhada,queda de volume,23,0.033093525179856115
+SP,três camadas,espalhada de 4 semanas,normal,2318,0.9496108152396558
+SP,três camadas,espalhada de 4 semanas,queda de volume,39,0.015977058582548137
+SP,três camadas,espalhada de 4 semanas,alta da composição,25,0.010241704219582138
+SP,três camadas,espalhada de 4 semanas,alta de volume,31,0.012699713232281851
+SP,três camadas,espalhada de 4 semanas,queda da composição,28,0.011470708725931995
+SP,três camadas,geral de 4 semanas,alta da composição,14,0.006337709370755998
+SP,sem correção,espalhada,queda da composição,2,0.0028776978417266188
+SP,sem correção,parcial,queda de volume,8,0.012102874432677761
+SP,três camadas,parcial,queda de volume,11,0.01664145234493192
+SP,três camadas,espalhada,queda da composição,8,0.011510791366906475
+SP,três camadas,espalhada,alta da composição,4,0.0057553956834532375
+SP,três camadas,espalhada,alta de volume,10,0.014388489208633094
+SP,três camadas,geral de 4 semanas,queda de volume,40,0.01810774105930285
+SP,três camadas,geral de 4 semanas,alta de volume,12,0.005432322317790856
+SP,sem correção,evento,alta de volume,3,0.02857142857142857
+SP,sem correção,parcial,alta da composição,1,0.0015128593040847202
+SP,três camadas,parcial,alta da composição,1,0.0015128593040847202
+SP,três camadas,concentrada,queda de volume,3,0.004160887656033287
+SP,sem correção,concentrada,queda da composição,1,0.0013869625520110957
+SP,três camadas,geral,alta de volume,2,0.002890173410404624
+SP,sem correção,lacuna de datas,queda da composição,3,0.002932551319648094
+SP,três camadas,geral,queda da composição,3,0.004335260115606936
+SP,três camadas,evento,alta de volume,3,0.02857142857142857
+SP,sem correção,geral de 4 semanas,alta da composição,1,0.0004526935264825713
+SP,sem correção,espalhada de 4 semanas,alta da composição,3,0.0012290045063498567
+SP,sem correção,espalhada de 4 semanas,queda da composição,2,0.0008193363375665711
+SP,sem correção,espalhada de 4 semanas,alta de volume,3,0.0012290045063498567
+SP,três camadas,parcial,alta de volume,2,0.0030257186081694403
+SP,sem correção,geral,queda da composição,1,0.001445086705202312
+SP,sem correção,geral de 4 semanas,queda da composição,2,0.0009053870529651426

@@ -265,6 +265,48 @@ Scripts: `scripts/painel.py` (método), `scripts/painel_desenvolvimento.py` (SP)
 
 **Consequência para a avaliação.** Entra um sétimo tipo de anomalia injetada, **lacuna de datas** (todas as notificações com data num intervalo de dias consecutivos somem), e cada réplica passa a ter 21 blocos. O erro passa a ser medido na série por **data de ocorrência** (total da semana e dia a dia), que é a série de interesse, para todos os tipos. Os critérios P1 a P3 incluem a lacuna entre as falhas que o método pode ver. A falha geral (perda de 30% espalhada pela semana) continua sendo o caso cego, a cargo da composição.
 
+### Desenvolvimento em SP e congelamento (24/11/2026, antes de rodar nas outras unidades)
+
+O desenvolvimento em SP mudou o desenho. Fica registrado o que os dados mostraram, o que foi tentado e o que ficou. Log: `resultados/painel/desenvolvimento_sp.log`.
+
+**O que os dados de SP mostraram.**
+
+1. **As falhas reais de SP quase não são de municípios.** As de 2022 são lacunas de datas (acima). As de novembro de 2019 e de outubro–novembro de 2020 são **perdas gerais**: a capital, os municípios grandes e os pequenos caem juntos, cerca de 40% a 65%, por 4 a 7 semanas. A regra de cobertura dispara nelas porque, com metade das notificações, os municípios pequenos ficam sem nenhuma por acaso. Falhas de município isolado existem, mas somam cerca de 1,3% do volume de 2018–2024.
+2. **Antes de 2016 a base não tem data de ocorrência própria.** Nos arquivos de 2011 a 2015 a data de ocorrência é igual à de notificação em 100% dos registros; de 2016 em diante, em 47%. Tudo o que depende do atraso entre ocorrência e notificação só existe a partir de 2016. Vale também para as análises anteriores deste documento: de 2011 a 2015 as séries "por data de ocorrência" são, na prática, por data de notificação (isso inclui os jogos da Copa de 2014).
+3. **As fichas fora do recorte acompanham as falhas gerais.** As notificações de mulheres adultas com agressor não doméstico ou ignorado caíram na mesma proporção que as do recorte nas falhas de 2019 e 2020 (razão à mediana das 13 semanas anteriores: 0,44–0,62 contra 0,45–0,59 em 2019). São do mesmo sistema e da mesma ficha, e servem de série-controle do registro.
+
+**O que foi tentado e abandonado.**
+
+- *Painel que parte do nível das semanas anteriores.* Tratava uma queda comum como falha: "corrigia" a primeira semana da pandemia de 325 para 503 casos. Trocado por um ponto de partida que não depende do nível (quantil ponderado das razões observado ÷ participação).
+- *Completude pelas notificações atrasadas* (modelo n(o, s) = λ(o) × p(s − o) × c(s), com c estimada pela repartição das notificações de cada dia de ocorrência entre as datas de notificação). É imune ao comportamento por construção, mas quase não tem informação numa perda de várias semanas: nas semanas de falha de 2019 e 2020 a estatística ficou entre −2,8 e +0,3 desvios. Abandonada. A distribuição do atraso ficou só na correção das lacunas.
+- *Fichas de menores de 18 anos no controle.* Em dezembro de 2023 e janeiro de 2024, único período olhado, caíram a 0,76–0,84 do nível das 13 semanas anteriores sem haver falha, o que inflaria o Natal e o Ano Novo na série corrigida. O controle ficou só com adultas.
+- *Episódio do controle sem duração máxima.* Marcava a pandemia inteira (23 semanas seguidas) como falha. Entrou a regra de duração máxima.
+
+**Método congelado: três camadas de correção, e a composição de álcool no que sobra.** As três são estimadas pela data de notificação, com todas as notificações de mulheres adultas da unidade (recorte + controle), e aplicadas à série do recorte por data de ocorrência.
+
+1. **Lacunas de datas.** Dia com total ≤ 15% da mediana dos 8 mesmos dias da semana anteriores (sem lacuna) e p < 10⁻⁴ na binomial negativa. As notificações desses dias são descartadas. Para cada dia de ocorrência, as notificações feitas fora de lacuna com atraso de até 28 dias são divididas pela fração esperada dessas notificações (perfil do atraso dos 26 mesmos dias da semana anteriores). Se a fração é menor que 0,5, a estimativa é combinada com o nível dos 4 mesmos dias da semana anteriores (média a posteriori gama–Poisson, com o coeficiente de variação da calibração).
+2. **Painel de municípios.** Participação de cada município nas 26 semanas anteriores em que não foi marcado em baixa (mínimo 8). Total comum da semana: começa no quantil ponderado 0,65 das razões observado ÷ participação e é refeito com os municípios sãos até estabilizar. Município com esperado ≥ 5 é testado sozinho (binomial negativa, α = 10⁻³ em cada cauda); os menores são testados em grupo (um grupo por UF). O déficit dos marcados em baixa vira peso nas notificações dos municípios sãos da semana. Se menos de 20% da participação fica sã, a semana não é corrigida.
+3. **Controle (fichas de adultas fora do recorte).** Completude da semana = controle ÷ mediana das 8 semanas anteriores completas e não marcadas. Um episódio começa com razão ≤ 0,85 e p < 10⁻³, e continua enquanto a razão ficar ≤ 0,85. Episódio com mais de 12 semanas é tratado como mudança de nível e desfeito. As notificações da semana recebem peso 1 ÷ completude.
+4. **Composição de álcool.** Tipagem volume × composição (z limpo, τ = 3) na série corrigida, como definida em 23/11.
+
+Sobredispersões e coeficiente de variação: estimados em cada unidade de 01/07/2016 a 31/12/2017. **Janela de avaliação: 2018–2024** (e não 2017–2024, por causa do item 2 acima).
+
+**Variantes testadas em SP** (20 réplicas, mesma semente; erro médio do total da janela nas falhas visíveis): base 0,118; quantil inicial 0,65: 0,099; quantil 0,75: 0,107; α do painel 10⁻⁴: 0,108 e 10⁻²: 0,133; esperado mínimo 10: 0,119; janela de 13 semanas: 0,132 e de 52: 0,130; α do controle 10⁻²: 0,100; completude máxima 0,75: 0,117; 13 semanas de referência no controle: 0,122; combinação abaixo de 0,3 ou de 0,7: 0,118. Ficou só a troca do quantil inicial. O α do controle a 10⁻² reduzia o erro na falha geral de uma semana (0,18 para 0,09), mas abre episódio com evidência mais fraca; ficou em 10⁻³.
+
+**Anomalias injetadas: mudanças em relação ao plano.** As falhas são aplicadas ao recorte e ao controle. Entra um oitavo tipo, **geral de 4 semanas** (toda notificação some com probabilidade 0,5 por 4 semanas, o padrão de 2019 e 2020); cada réplica tem 24 blocos. Com o controle, a falha geral deixa de ser cega e entra nas **falhas visíveis** (os sete tipos de falha). O comparador (1) conta municípios notificantes em todas as notificações de adultas.
+
+**Resultado em SP** (50 réplicas, 2018–2024; é a amostra de desenvolvimento, não conta como evidência): erro médio do total da janela nas falhas visíveis de 36,5% sem correção, 26,7% com casos por município notificante, 19,8% com regra de cobertura + imputação e 10,5% com as três camadas. Distorção nas semanas normais: 1,8%. Evento: corrigido ÷ verdadeiro = 1,015.
+
+**Ajuste depois do congelamento e antes de ver a replicação.** Com a replicação em andamento, a figura da série corrigida de SP mostrou um buraco: a semana terminada em 08/11/2020, no meio da falha, ficou sem correção pelo controle porque tinha um dia de lacuna e a regra não testava semanas incompletas. Interrompi a replicação sem abrir nenhuma saída (o único conteúdo visto do log foram as linhas de calibração de MG, RJ, PR e RS), apaguei o que tinha sido gravado e mudei a regra: semana com 4 a 6 dias fora de lacuna passa a ser testada, com o nível do controle reduzido na proporção dos dias que sobraram. O resultado de SP foi refeito com a regra nova e quase não mudou: 36,5%, 26,7%, 19,8% e 10,6% (antes, 10,5%); distorção de 1,8%; evento 1,015.
+
+**Critérios congelados para a replicação** (MG, RJ, PR, RS e Brasil sem SP; 50 réplicas; cada critério vale se valer em pelo menos 3 dos 4 estados e também no conjunto):
+
+- **P1.** Erro médio do total da janela nas falhas visíveis, com as três camadas, ≤ metade do erro sem correção.
+- **P2.** Distorção média nas semanas normais, com as três camadas, ≤ 3%.
+- **P3.** Erro médio das três camadas nas falhas visíveis menor que o do comparador (1) e que o do comparador (2).
+- Sem critério (previsão registrada): no dia do evento, corrigido ÷ verdadeiro entre 0,95 e 1,05; a falha geral de uma semana (perda de 30%) é pouco corrigida nos estados menores; depois da correção, os dias de lacuna deixam de ser tipados como queda de volume.
+- **2025** (janeiro a agosto, SP e Brasil sem SP): os mesmos P1 a P3.
+
 ## Compromisso
 
 Os resultados da replicação serão reportados qualquer que seja o resultado. Qualquer mudança nestas regras depois de olhar os dados de replicação será registrada aqui, com data e motivo.
