@@ -204,6 +204,56 @@ Tabelas e saídas completas em `resultados/pos_hoc/`.
 
 **Leitura.** A parte do método que trata do registro tem agora duas evidências independentes: a H2 replicada e a injeção com verdade conhecida. A parte do comportamento continua sem confirmação fora da amostra. A injeção mostra por quê: a confirmação de 2025 pedia que eventos fracos dominassem uma lista de tamanho fixo, o que o escore não consegue fazer nem quando funciona. Uma nova confirmação precisa de eventos fortes (Natal de 2025, Copa de 2026) e de um critério com limiar fixo.
 
+## Série corrigida pelo painel de municípios, com o álcool no desvio comum (24/11/2026, antes de rodar)
+
+**Motivo.** O trabalho até aqui usa a composição de álcool sozinha, e o que ela entrega é um alerta por dia, com pouco poder. A ideia desta etapa é mudar a entrega: uma **série corrigida** das falhas de registro, obtida do painel município notificante × semana, com a composição de álcool no papel que o painel não cobre (o desvio que atinge todos os municípios ao mesmo tempo).
+
+**O que já foi visto antes de escrever isto.** Todas as análises anteriores deste documento, inclusive 2025 para a composição. Para esta etapa, só duas tabelas de SP: casos e municípios notificantes por semana, em média anual (2011–2024) e semana a semana de outubro a dezembro de 2022. A coluna de unidade notificadora está vazia na base, e não há data de digitação. Nenhum modelo por município foi ajustado até aqui.
+
+### Método
+
+Unidade: residentes de uma UF (ou do conjunto), como antes. Painel: O(m, w) = notificações do recorte feitas no município notificante m na semana w (segunda a domingo, pela data de notificação), somando as três classes de álcool.
+
+1. **Participação.** π(m, w) = participação do município no total corrigido da unidade nas suas semanas de referência: as semanas mais recentes, antes de w, em que m não foi marcado como anômalo, dentro de uma janela fixa. Só usa o passado. Município sem o mínimo de semanas de referência fica fora do painel (suas notificações contam como estão).
+2. **Total comum.** Na semana w, o total esperado da unidade é T(w) = Σ O(m, w) ÷ Σ π(m, w), com as somas sobre os municípios **sãos** (não marcados). T(w) vem dos dados da própria semana: tendência, sazonalidade e eventos que atingem todos os municípios entram nele, sem modelo de previsão.
+3. **Município anômalo.** m é marcado na semana w quando O(m, w) é improvável dado π(m, w) × T(w), numa binomial negativa (cauda inferior ou superior, nível α). Os municípios pequenos demais para o teste individual são testados em grupo. Os passos 2 e 3 se repetem até o conjunto de sãos não mudar.
+4. **Série corrigida.** O déficit da semana é a soma, nos municípios marcados na cauda inferior, de π(m, w) × T(w) − O(m, w). O déficit é distribuído como peso sobre as notificações dos municípios sãos da mesma semana. Somando os pesos por data de ocorrência e por classe de álcool, sai a série diária corrigida (A, N, I), sem modelo de atraso. Completude estimada da semana: c(w) = observado ÷ corrigido.
+5. **Desvio comum e álcool.** O painel é cego, por construção, para o que atinge todos os municípios na mesma proporção. Nesse caso decide a composição: a tipagem volume × composição já definida (z limpo, τ = 3) é aplicada à série corrigida, por dia e por semana. Queda de volume com composição estável = compatível com perda geral de registro ou de acesso ao serviço; alta da composição = compatível com evento ligado ao álcool.
+
+O método corrige falhas de curta duração. A expansão da cobertura ao longo dos anos (entrada de municípios) não é corrigida e continua na série.
+
+### Avaliação com anomalias injetadas (verdade conhecida)
+
+Mesma lógica de 23/11, agora com a série corrigida como objeto. Janela de avaliação: semanas de 2017–2024. Blocos de 9 semanas; 18 blocos por réplica, 3 de cada tipo, anomalia em semana não marcada como falha nos dados reais:
+
+- **espalhada:** cada município notificante da semana sai com probabilidade 0,5;
+- **concentrada:** sai o maior município notificante das 13 semanas anteriores (no conjunto, a maior UF);
+- **parcial:** metade dos municípios (sorteados) perde cada notificação com probabilidade 0,5; nenhum município some por desenho;
+- **espalhada de 4 semanas:** os mesmos municípios, sorteados com probabilidade 0,5, ficam fora por 4 semanas seguidas;
+- **geral:** toda notificação da semana some com probabilidade 0,3 (o caso em que o painel é cego);
+- **evento ligado ao álcool:** num dia, casos a mais na série A (δ = 1), distribuídos entre os municípios na proporção dos casos A do dia.
+
+A verdade é a série real antes da injeção. **Comparadores:** (0) série sem correção; (1) casos por município notificante (observado × mediana do nº de municípios notificantes das 13 semanas anteriores ÷ nº da semana); (2) regra de cobertura + imputação (nas semanas abaixo de 65%, o total é trocado pela mediana das 4 semanas anteriores não marcadas); (3) painel.
+
+**Medidas:** erro relativo absoluto do total semanal nas semanas de falha, por tipo; distorção nas semanas normais (|corrigido − observado| ÷ observado); razão corrigido ÷ verdadeiro no dia do evento; detecção de semana de falha por 1 − c(w), contra a razão de cobertura; erro da série diária por data de ocorrência; tipagem (por dia e por semana) das falhas gerais e dos eventos.
+
+### Protocolo
+
+- **Desenvolvimento em SP** (dados reais e injeção, 2011–2024): escolha de α, do tamanho mínimo para teste individual, da janela de referência, da sobredispersão e dos limiares numéricos dos critérios abaixo. Tudo o que for tentado em SP fica no log.
+- **Congelamento:** os parâmetros e os limiares são escritos neste documento antes de rodar em qualquer outra unidade.
+- **Replicação** em MG, RJ, PR, RS e Brasil sem SP, com os parâmetros congelados. Critérios (vale se valer em pelo menos 3 dos 4 estados e também no conjunto):
+  - **P1. O painel corrige.** Nas falhas que ele pode ver (espalhada, concentrada, parcial, espalhada de 4 semanas, somadas), o erro médio da série corrigida é menor que uma fração fixada do erro da série sem correção.
+  - **P2. O painel não estraga as semanas normais.** A distorção média nas semanas normais fica abaixo de um limite fixado.
+  - **P3. O painel ganha dos comparadores** (1) e (2) no erro médio de P1.
+  - Sem critério (previsão registrada): na falha geral o painel não corrige; a tipagem semanal marca queda de volume com composição estável; o evento não é apagado nem inflado pela correção.
+- **2025** (janeiro a agosto): mesma injeção, parâmetros congelados, mesmos critérios, para SP e Brasil sem SP. 2025 já foi usado na análise da composição, mas não para o painel.
+
+### Usos nos dados reais (descritivo)
+
+Semanas com c(w) baixo e comparação com as semanas de falha da regra de cobertura; novembro de 2022 em SP; efeito da Copa (SP) com a série corrigida, contra a série crua e contra a retirada das semanas de falha; decomposição da queda de 16/03 a 31/05/2020 em parte concentrada e parte comum, com a composição do período; previsão semanal (1 a 4 semanas à frente, origem móvel) com histórico cru e corrigido, avaliada em semanas-alvo sem falha; setembro de 2025 (dados incompletos), como caso real de perda geral.
+
+Scripts: `scripts/painel.py` (método), `scripts/painel_desenvolvimento.py` (SP), `scripts/painel_injecao.py`, `scripts/painel_real.py`. Saídas em `resultados/painel/`.
+
 ## Compromisso
 
 Os resultados da replicação serão reportados qualquer que seja o resultado. Qualquer mudança nestas regras depois de olhar os dados de replicação será registrada aqui, com data e motivo.
