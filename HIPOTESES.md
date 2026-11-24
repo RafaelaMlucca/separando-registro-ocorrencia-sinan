@@ -117,6 +117,64 @@ O período de 1º/01 a 28/09/2025 (dados preliminares) nunca foi usado em análi
 - **Diagnóstico (descritivo, feito depois do teste).** O efeito das datas festivas existe em 2025: z médio de +0,68 em SP e +1,05 no conjunto, contra cerca de −0,1 nos demais dias; o Carnaval ficou no percentil 97–98 de |z|. O que tomou os primeiros lugares foram dias normais de janeiro com z muito negativo (8, 15, 22 e 29/01, até −6,1). A referência desses dias soma os 4 mesmos dias da semana anteriores, e isso inclui o Natal e o Ano Novo, que caem sempre no mesmo dia da semana (em 2024–25, quarta-feira) e têm proporção de álcool muito alta. Com a referência inflada, um dia normal parece uma queda forte. Os detectores de volume usam a mediana, que resiste a isso; o escore de composição usa a soma, que não resiste. A escolha estava errada.
 - **Consequência:** não resta amostra intocada nesta base. Qualquer correção do escore (por exemplo, tirar datas do calendário da referência) será exploratória.
 
+## Correção do escore e avaliação com anomalias injetadas (23/11/2026, antes de rodar)
+
+Tudo nesta seção é **exploratório e pós-hoc**: a causa da falha de 2025 já é conhecida e não resta amostra intocada. Nenhum resultado daqui substitui a confirmação. As definições abaixo foram escritas antes de rodar qualquer uma destas análises. Scripts: `scripts/comum.py`, `scripts/injecao.py`, `scripts/escore_corrigido.py`.
+
+**Motivo.** (i) O diagnóstico de 2025 aponta a referência contaminada como causa da falha, mas a correção nunca foi testada. (ii) A avaliação por categoria dos primeiros alertas não tem verdade conhecida: "outro" pode ser evento real, e com k = 10 a decisão depende de 1 ou 2 alertas. Injetar anomalias de tipo conhecido na série real dá rótulos por construção e não depende de amostra intocada.
+
+### Escores
+
+Conjunto de dias contaminados **C** (conhecido de antemão): dias em semana de falha (regra de cobertura); todas as datas de `calendario.csv` e o 2 de janeiro, com ±1 dia; dias de jogo do Brasil na Copa e o dia seguinte.
+
+- **z original:** como definido acima (soma dos mesmos dias da semana nas 4 semanas anteriores).
+- **z limpo (escore corrigido principal):** a referência são os 4 mesmos dias da semana mais recentes que não estão em C, procurando até 12 semanas atrás (mínimo de 2 dias; senão, sem escore). O resto da fórmula não muda. Versão retrospectiva: 4 dias limpos antes e 4 depois, até 12 semanas para cada lado.
+- **Ablação (estimador):** em vez da proporção da soma, p̂ = mediana das proporções diárias dos dias de referência, com e sem referência limpa. São quatro variantes: {referência original, limpa} × {soma, mediana}.
+- **Volume com referência limpa (para a tipagem):** v_t = log(y_t + 0,5) − mediana do log nos mesmos 4 dias de referência limpos.
+- **Padronização robusta (só para limiares fixos):** s*_t = (s_t − mediana) ÷ (1,4826 × MAD), com mediana e MAD dos 364 dias anteriores (mínimo de 180).
+- Comparações: volume baseline causal e STL (como na H3) e log-odds crua com baseline causal.
+
+### Anomalias injetadas
+
+Unidades: SP, MG, RJ, PR, RS e Brasil sem SP. Janela: 2017–2024. Em cada réplica, a janela é dividida em blocos de 63 dias; sorteiam-se 18 blocos, e cada um recebe uma anomalia nos seus primeiros 28 dias, em dia (ou semana) fora de C. 50 réplicas por unidade, semente fixa.
+
+- **Evento ligado ao álcool** (12 por réplica, 3 de cada intensidade δ ∈ {0,25; 0,5; 1; 2}): A_t recebe Poisson(δ × Ā_t) casos a mais, com Ā_t = média de A nos mesmos dias da semana das 4 semanas anteriores. N e I não mudam. Para referência, as estimativas reais são: demais feriados +15% a +28%, dia de jogo +19% a +43%, Natal +61% a +133%, Ano Novo +111% a +216%.
+- **Falha de registro** (6 por réplica), feita nos microdados: apagam-se as notificações de um conjunto de municípios notificantes numa semana (segunda a domingo, pela data de notificação) e as séries são recontadas.
+  - *Falha espalhada* (3): cada município notificante da semana sai com probabilidade 0,5.
+  - *Falha concentrada* (3): sai só a maior fonte de notificações das 13 semanas anteriores (o maior município notificante; no conjunto, a maior UF).
+  - Os 7 dias da semana ficam rotulados como falha.
+- As anomalias injetadas **não** são informadas aos escores (não entram em C), salvo na medida de eco indicada abaixo.
+
+**Dias normais** (negativos): dias de 2017–2024 fora de C, sem anomalia injetada e fora dos 28 dias seguintes a uma injeção.
+
+**Medidas**, por unidade e escore, com o limiar no percentil 99 do escore nos dias normais da réplica (1% de falso alarme):
+1. **Recall de eventos**, por δ, e AUC (evento injetado × dia normal).
+2. **Alerta em falhas**: fração dos dias de falha injetada acima do limiar, por tipo de falha. O ideal para um detector de comportamento é 1% (falha indistinguível de dia normal).
+3. **Eco**: fração dos dias t+7, t+14, t+21 e t+28 acima do limiar, depois de evento com δ = 2 e depois de falha. Para o z limpo, o eco também é medido com as datas injetadas informadas em C (caso de data conhecida, como o Natal).
+
+Não há critério de sucesso. Leitura planejada: o z de composição deve ter recall de eventos crescente com δ e com o volume da unidade, alerta em falhas perto de 1% na falha espalhada, e pode subir na concentrada (efeito de mistura entre municípios); os detectores de volume devem alertar nas falhas.
+
+### Tipagem (volume × composição)
+
+Com os escores padronizados z*_C (z limpo, com sinal) e z*_V (volume limpo, com sinal) e limiar fixo τ = 3, nesta ordem:
+- z*_C ≥ τ: **alta da composição** (compatível com evento ligado ao álcool);
+- z*_C ≤ −τ: **queda da composição**;
+- z*_V ≤ −τ: **queda de volume com composição estável** (compatível com falha de registro);
+- z*_V ≥ τ: **alta de volume com composição estável** (compatível com artefato de data ou evento sem relação com álcool);
+- senão: normal.
+
+Avaliação: distribuição dos tipos atribuídos aos dias de evento injetado (por δ), de falha injetada (por tipo) e normais; e, nos dados reais de 2017–2024, aos dias de falha, Natal, 1º de janeiro, Carnaval, jogo, dia seguinte ao jogo, demais datas do calendário e demais dias. Descritivo.
+
+### Dados reais com o escore corrigido
+
+- 2017–2024: mesma seleção de 30 alertas, mesmas categorias e mesmo acaso da análise exploratória, para as quatro variantes causais e o z limpo retrospectivo.
+- 2025: mesma seleção de 10 alertas e mesmos critérios C1 e C2, reportados como "o que teria acontecido". **Não é confirmação.**
+- Eco real: z médio nos 4 mesmos dias da semana seguintes ao Natal e ao Ano Novo (2017–2025), z original × z limpo.
+
+### Conferência de números do artigo que estavam fora do repositório
+
+`scripts/revisao_copa_pandemia.py` refaz o modelo da Copa do notebook 05 sem os dias de falha e a posição do efeito entre os placebos, e conta os municípios notificantes de SP antes e durante 16/03–31/05/2020. Se os números diferirem dos que estão no rascunho do artigo, valem os do script.
+
 ## Compromisso
 
 Os resultados da replicação serão reportados qualquer que seja o resultado. Qualquer mudança nestas regras depois de olhar os dados de replicação será registrada aqui, com data e motivo.
