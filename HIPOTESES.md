@@ -254,6 +254,17 @@ Semanas com c(w) baixo e comparação com as semanas de falha da regra de cobert
 
 Scripts: `scripts/painel.py` (método), `scripts/painel_desenvolvimento.py` (SP), `scripts/painel_injecao.py`, `scripts/painel_real.py`. Saídas em `resultados/painel/`.
 
+### Acréscimo de 24/11/2026, no início do desenvolvimento em SP: lacunas de datas
+
+**O que foi visto.** Antes de programar o painel, olhei as falhas reais de SP por dia e por município. As duas falhas de 2022 não são municípios que somem: são **datas de notificação ausentes**. Não há nenhuma notificação com data de 1 a 10/09/2022 nem de 1 a 10/11/2022. As falhas de 2019 e 2020 têm o padrão esperado (alguns municípios grandes a zero, a capital a 55%–60%, outros normais). Para saber se a lacuna era só de SP, contei as notificações por data em MG, RJ, PR e RS: os mesmos 20 dias estão vazios nos quatro. **Isso é um olhar sobre os estados de replicação**, limitado à contagem diária por data de notificação (dias com menos de 40% do esperado). Não ajustei nem avaliei nada neles.
+
+**Consequência para o método.** Uma lacuna de datas atinge todos os municípios ao mesmo tempo, e o painel por município não a vê. Mas ela atua no eixo da data de notificação, e o comportamento atua no eixo da data de ocorrência: 64% das notificações de SP são feitas no dia da ocorrência e 85% em até 6 dias, de modo que parte dos casos ocorridos numa lacuna é notificada depois dela. Acrescenta-se uma camada:
+
+- **Dia de lacuna:** dia em que o total de notificações da unidade, pela data de notificação, é improvável (binomial negativa, cauda inferior, nível bem menor que o do painel) dado o mesmo dia da semana das semanas anteriores.
+- **Correção:** para cada dia de ocorrência, a contagem das notificações feitas fora de lacuna é dividida pela fração esperada dessas notificações, tirada da distribuição do atraso em dias de referência. Os pesos do painel de municípios entram antes dessa divisão.
+
+**Consequência para a avaliação.** Entra um sétimo tipo de anomalia injetada, **lacuna de datas** (todas as notificações com data num intervalo de dias consecutivos somem), e cada réplica passa a ter 21 blocos. O erro passa a ser medido na série por **data de ocorrência** (total da semana e dia a dia), que é a série de interesse, para todos os tipos. Os critérios P1 a P3 incluem a lacuna entre as falhas que o método pode ver. A falha geral (perda de 30% espalhada pela semana) continua sendo o caso cego, a cargo da composição.
+
 ## Compromisso
 
 Os resultados da replicação serão reportados qualquer que seja o resultado. Qualquer mudança nestas regras depois de olhar os dados de replicação será registrada aqui, com data e motivo.
