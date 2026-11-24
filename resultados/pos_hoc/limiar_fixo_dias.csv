@@ -1,0 +1,360 @@
+periodo,unidade,dia,categoria,tipo,zPadronizado
+2017-2024,SP,2017-03-19,outro,queda da composição,-3.27
+2017-2024,SP,2017-10-12,comportamento,alta de volume,1.9
+2017-2024,SP,2017-12-25,comportamento,alta da composição,3.49
+2017-2024,SP,2018-01-01,anoNovo,alta da composição,4.55
+2017-2024,SP,2018-02-16,outro,queda da composição,-3.3
+2017-2024,SP,2018-06-17,comportamento,alta da composição,3.13
+2017-2024,SP,2018-09-01,outro,alta de volume,1.05
+2017-2024,SP,2018-09-25,outro,alta de volume,0.42
+2017-2024,SP,2018-10-02,outro,alta de volume,-1.21
+2017-2024,SP,2018-12-25,comportamento,alta de volume,2.9
+2017-2024,SP,2018-12-29,outro,queda da composição,-3.2
+2017-2024,SP,2019-01-01,anoNovo,alta da composição,3.34
+2017-2024,SP,2019-05-16,outro,queda de volume,-0.92
+2017-2024,SP,2019-11-14,falha,queda de volume,-0.75
+2017-2024,SP,2019-11-16,falha,queda de volume,-1.08
+2017-2024,SP,2019-11-17,falha,queda de volume,1.0
+2017-2024,SP,2019-11-18,falha,queda de volume,-1.13
+2017-2024,SP,2019-11-19,falha,queda de volume,-0.21
+2017-2024,SP,2019-11-20,falha,queda de volume,0.58
+2017-2024,SP,2019-11-22,falha,queda de volume,-1.16
+2017-2024,SP,2019-11-23,falha,queda de volume,-1.06
+2017-2024,SP,2019-11-24,falha,queda de volume,-0.43
+2017-2024,SP,2019-11-25,falha,queda de volume,-0.98
+2017-2024,SP,2019-11-26,falha,queda de volume,-0.58
+2017-2024,SP,2019-11-27,falha,queda de volume,-0.7
+2017-2024,SP,2019-11-28,falha,queda de volume,-0.56
+2017-2024,SP,2019-11-30,falha,queda de volume,0.32
+2017-2024,SP,2019-12-07,falha,queda de volume,0.32
+2017-2024,SP,2019-12-25,comportamento,alta da composição,5.41
+2017-2024,SP,2020-01-01,anoNovo,alta da composição,5.58
+2017-2024,SP,2020-01-09,outro,alta de volume,0.8
+2017-2024,SP,2020-03-23,outro,queda de volume,0.6
+2017-2024,SP,2020-03-24,outro,queda de volume,1.42
+2017-2024,SP,2020-06-27,outro,queda da composição,-3.13
+2017-2024,SP,2020-08-11,outro,alta da composição,3.1
+2017-2024,SP,2020-10-16,outro,queda de volume,-1.19
+2017-2024,SP,2020-10-17,outro,queda de volume,-0.48
+2017-2024,SP,2020-10-25,falha,queda de volume,0.4
+2017-2024,SP,2020-10-26,falha,queda de volume,-1.46
+2017-2024,SP,2020-10-30,falha,queda de volume,0.11
+2017-2024,SP,2020-10-31,falha,queda de volume,-1.36
+2017-2024,SP,2020-11-02,falha,queda de volume,-1.13
+2017-2024,SP,2020-11-04,falha,queda de volume,-0.49
+2017-2024,SP,2020-11-22,falha,queda de volume,-0.93
+2017-2024,SP,2020-12-24,comportamento,alta da composição,3.28
+2017-2024,SP,2021-01-01,anoNovo,alta de volume,2.67
+2017-2024,SP,2021-11-02,comportamento,alta da composição,3.25
+2017-2024,SP,2021-12-01,outro,alta da composição,3.08
+2017-2024,SP,2021-12-24,comportamento,alta da composição,3.03
+2017-2024,SP,2021-12-26,comportamento,queda de volume,-1.34
+2017-2024,SP,2022-01-08,outro,queda de volume,-1.21
+2017-2024,SP,2022-04-04,outro,alta da composição,3.17
+2017-2024,SP,2022-05-19,outro,queda de volume,-1.05
+2017-2024,SP,2022-09-01,falha,queda de volume,-0.77
+2017-2024,SP,2022-09-02,falha,queda de volume,1.45
+2017-2024,SP,2022-09-03,falha,queda de volume,-0.0
+2017-2024,SP,2022-09-04,falha,queda de volume,-0.4
+2017-2024,SP,2022-09-05,falha,queda de volume,0.93
+2017-2024,SP,2022-09-06,falha,queda de volume,0.59
+2017-2024,SP,2022-09-07,falha,queda de volume,-0.51
+2017-2024,SP,2022-09-08,falha,queda de volume,0.07
+2017-2024,SP,2022-09-09,falha,queda de volume,0.43
+2017-2024,SP,2022-11-01,falha,queda de volume,0.65
+2017-2024,SP,2022-11-02,falha,queda de volume,-0.83
+2017-2024,SP,2022-11-03,falha,queda de volume,-0.54
+2017-2024,SP,2022-11-04,falha,queda de volume,0.63
+2017-2024,SP,2022-11-05,falha,queda de volume,-0.58
+2017-2024,SP,2022-11-06,falha,queda de volume,-0.39
+2017-2024,SP,2022-11-07,outro,queda de volume,-1.05
+2017-2024,SP,2022-11-08,outro,queda de volume,1.19
+2017-2024,SP,2022-11-09,outro,queda de volume,-0.24
+2017-2024,SP,2022-11-10,outro,queda de volume,0.58
+2017-2024,SP,2023-01-01,anoNovo,alta de volume,1.11
+2017-2024,SP,2023-04-07,comportamento,alta da composição,3.31
+2017-2024,SP,2023-04-21,comportamento,alta da composição,3.91
+2017-2024,SP,2023-11-15,comportamento,alta de volume,-1.32
+2017-2024,SP,2023-11-25,outro,queda de volume,0.88
+2017-2024,SP,2023-12-25,comportamento,alta de volume,2.66
+2017-2024,SP,2024-01-01,anoNovo,alta da composição,3.17
+2017-2024,SP,2024-01-20,outro,queda da composição,-3.13
+2017-2024,SP,2024-03-27,outro,queda de volume,-0.49
+2017-2024,SP,2024-05-01,comportamento,alta de volume,1.89
+2017-2024,SP,2024-11-20,outro,alta de volume,0.85
+2017-2024,SP,2024-12-24,comportamento,alta da composição,3.46
+2017-2024,SP,2024-12-25,comportamento,alta da composição,4.15
+2017-2024,MG,2017-01-13,outro,queda de volume,1.14
+2017-2024,MG,2017-01-31,outro,alta de volume,-1.88
+2017-2024,MG,2017-04-30,comportamento,queda da composição,-3.05
+2017-2024,MG,2017-06-14,comportamento,queda de volume,0.99
+2017-2024,MG,2018-01-01,anoNovo,alta de volume,0.44
+2017-2024,MG,2018-05-21,outro,queda de volume,-1.36
+2017-2024,MG,2018-05-22,outro,alta da composição,3.08
+2017-2024,MG,2018-08-14,outro,queda da composição,-3.73
+2017-2024,MG,2018-09-03,outro,queda da composição,-3.46
+2017-2024,MG,2018-09-17,outro,alta da composição,3.39
+2017-2024,MG,2018-10-17,outro,alta da composição,3.59
+2017-2024,MG,2018-12-25,comportamento,alta da composição,3.62
+2017-2024,MG,2019-01-01,anoNovo,alta da composição,3.88
+2017-2024,MG,2019-03-05,comportamento,alta da composição,3.53
+2017-2024,MG,2019-04-29,outro,queda da composição,-3.64
+2017-2024,MG,2019-07-05,outro,alta de volume,0.27
+2017-2024,MG,2019-09-05,outro,alta de volume,-1.81
+2017-2024,MG,2019-12-24,comportamento,alta da composição,3.28
+2017-2024,MG,2019-12-25,comportamento,alta da composição,3.42
+2017-2024,MG,2019-12-30,comportamento,queda de volume,2.67
+2017-2024,MG,2020-01-01,anoNovo,alta da composição,3.74
+2017-2024,MG,2020-02-25,comportamento,alta de volume,0.38
+2017-2024,MG,2020-03-22,outro,queda de volume,1.04
+2017-2024,MG,2020-03-24,outro,queda de volume,0.81
+2017-2024,MG,2020-04-10,comportamento,alta de volume,0.24
+2017-2024,MG,2020-12-25,comportamento,alta da composição,3.2
+2017-2024,MG,2021-01-01,anoNovo,alta de volume,2.45
+2017-2024,MG,2021-02-03,outro,alta de volume,-1.46
+2017-2024,MG,2021-02-22,outro,alta da composição,3.27
+2017-2024,MG,2021-06-19,outro,queda da composição,-3.33
+2017-2024,MG,2021-10-07,outro,queda de volume,-0.32
+2017-2024,MG,2022-01-07,outro,queda de volume,-0.05
+2017-2024,MG,2022-01-09,outro,queda de volume,1.4
+2017-2024,MG,2022-03-23,outro,queda de volume,-1.04
+2017-2024,MG,2022-03-28,outro,alta de volume,-0.55
+2017-2024,MG,2022-06-22,outro,queda de volume,0.75
+2017-2024,MG,2022-07-14,outro,queda de volume,-0.13
+2017-2024,MG,2022-09-01,outro,queda de volume,-0.54
+2017-2024,MG,2022-09-02,outro,queda de volume,-0.14
+2017-2024,MG,2022-09-03,outro,queda de volume,-1.56
+2017-2024,MG,2022-09-04,outro,queda de volume,-0.61
+2017-2024,MG,2022-09-05,falha,queda de volume,-1.66
+2017-2024,MG,2022-09-06,falha,queda de volume,0.6
+2017-2024,MG,2022-09-07,falha,queda de volume,0.18
+2017-2024,MG,2022-09-14,outro,queda da composição,-3.04
+2017-2024,MG,2022-11-01,falha,queda de volume,-1.41
+2017-2024,MG,2022-11-02,falha,queda de volume,1.29
+2017-2024,MG,2022-11-03,falha,queda de volume,-0.02
+2017-2024,MG,2022-11-04,falha,queda de volume,-1.02
+2017-2024,MG,2022-11-05,falha,queda de volume,-1.25
+2017-2024,MG,2022-11-06,falha,queda de volume,-0.52
+2017-2024,MG,2022-11-07,falha,queda de volume,1.7
+2017-2024,MG,2022-11-08,falha,queda de volume,-0.59
+2017-2024,MG,2022-11-09,falha,queda de volume,1.6
+2017-2024,MG,2022-11-10,falha,queda de volume,-0.02
+2017-2024,MG,2022-12-19,outro,queda de volume,1.34
+2017-2024,MG,2023-02-13,outro,queda da composição,-3.01
+2017-2024,MG,2023-04-25,outro,queda de volume,-0.39
+2017-2024,MG,2023-05-26,outro,queda de volume,0.38
+2017-2024,MG,2023-12-11,outro,queda de volume,1.12
+2017-2024,MG,2024-05-29,comportamento,queda de volume,-0.71
+2017-2024,MG,2024-08-14,outro,queda de volume,-0.34
+2017-2024,MG,2024-12-25,comportamento,alta de volume,1.87
+2017-2024,RJ,2017-03-20,outro,queda de volume,1.39
+2017-2024,RJ,2017-12-25,comportamento,alta da composição,3.49
+2017-2024,RJ,2017-12-26,comportamento,alta de volume,0.47
+2017-2024,RJ,2018-02-07,outro,queda de volume,-0.81
+2017-2024,RJ,2018-02-08,outro,queda de volume,-0.83
+2017-2024,RJ,2018-05-01,comportamento,alta da composição,3.24
+2017-2024,RJ,2019-01-01,anoNovo,alta da composição,3.26
+2017-2024,RJ,2019-03-04,comportamento,alta da composição,3.25
+2017-2024,RJ,2019-03-05,comportamento,alta da composição,3.49
+2017-2024,RJ,2019-05-17,outro,queda de volume,0.49
+2017-2024,RJ,2019-12-24,comportamento,alta da composição,3.01
+2017-2024,RJ,2020-01-01,anoNovo,alta da composição,3.31
+2017-2024,RJ,2020-03-05,outro,queda de volume,-1.13
+2017-2024,RJ,2020-03-21,outro,queda de volume,1.04
+2017-2024,RJ,2020-03-22,outro,queda de volume,-0.72
+2017-2024,RJ,2020-05-04,outro,queda de volume,-0.29
+2017-2024,RJ,2020-06-20,outro,alta de volume,0.39
+2017-2024,RJ,2020-06-23,outro,alta de volume,-0.1
+2017-2024,RJ,2021-09-23,outro,queda de volume,-0.29
+2017-2024,RJ,2022-01-01,anoNovo,alta de volume,-0.52
+2017-2024,RJ,2022-03-02,comportamento,alta de volume,1.36
+2017-2024,RJ,2022-05-19,outro,queda de volume,0.77
+2017-2024,RJ,2022-07-11,outro,alta da composição,3.47
+2017-2024,RJ,2022-08-05,outro,alta da composição,3.09
+2017-2024,RJ,2022-09-01,outro,queda de volume,0.77
+2017-2024,RJ,2022-09-02,outro,queda de volume,-2.67
+2017-2024,RJ,2022-09-03,outro,queda de volume,0.92
+2017-2024,RJ,2022-09-04,outro,queda de volume,-0.76
+2017-2024,RJ,2022-09-05,falha,queda de volume,-1.45
+2017-2024,RJ,2022-09-06,falha,queda de volume,1.49
+2017-2024,RJ,2022-09-07,falha,queda de volume,2.03
+2017-2024,RJ,2022-11-01,falha,queda de volume,0.59
+2017-2024,RJ,2022-11-02,falha,queda de volume,1.75
+2017-2024,RJ,2022-11-03,falha,queda de volume,0.79
+2017-2024,RJ,2022-11-04,falha,queda de volume,0.87
+2017-2024,RJ,2022-11-05,falha,queda de volume,-0.89
+2017-2024,RJ,2022-11-06,falha,queda de volume,-0.9
+2017-2024,RJ,2022-11-07,outro,queda de volume,-1.33
+2017-2024,RJ,2022-11-08,outro,queda de volume,0.9
+2017-2024,RJ,2022-11-09,outro,queda de volume,-0.25
+2017-2024,RJ,2022-11-10,outro,queda de volume,-0.59
+2017-2024,RJ,2023-10-12,comportamento,alta de volume,1.5
+2017-2024,RJ,2024-01-01,anoNovo,alta da composição,4.18
+2017-2024,RJ,2024-04-23,outro,alta da composição,4.09
+2017-2024,RJ,2024-05-08,outro,queda da composição,-3.03
+2017-2024,RJ,2024-12-25,comportamento,alta da composição,4.77
+2017-2024,PR,2017-08-31,outro,queda de volume,1.65
+2017-2024,PR,2017-09-21,outro,alta da composição,3.46
+2017-2024,PR,2017-09-29,outro,queda de volume,-0.66
+2017-2024,PR,2018-04-03,outro,queda da composição,-3.16
+2017-2024,PR,2018-04-15,outro,queda da composição,-3.85
+2017-2024,PR,2018-05-23,outro,queda de volume,-0.45
+2017-2024,PR,2018-07-31,outro,alta de volume,-0.25
+2017-2024,PR,2019-01-01,anoNovo,alta de volume,0.51
+2017-2024,PR,2019-06-13,comportamento,queda de volume,-0.83
+2017-2024,PR,2019-09-06,comportamento,queda de volume,-0.34
+2017-2024,PR,2019-10-12,comportamento,alta de volume,2.31
+2017-2024,PR,2019-12-21,outro,queda da composição,-3.8
+2017-2024,PR,2019-12-23,comportamento,queda de volume,1.11
+2017-2024,PR,2020-01-01,anoNovo,alta de volume,-0.65
+2017-2024,PR,2020-03-21,outro,queda de volume,-0.78
+2017-2024,PR,2020-03-22,outro,queda de volume,-0.3
+2017-2024,PR,2020-03-26,outro,queda de volume,-0.75
+2017-2024,PR,2020-08-21,outro,queda de volume,-0.71
+2017-2024,PR,2021-01-01,anoNovo,alta de volume,1.49
+2017-2024,PR,2021-04-16,outro,queda de volume,-0.87
+2017-2024,PR,2021-05-23,outro,queda de volume,0.08
+2017-2024,PR,2021-12-02,outro,queda da composição,-3.89
+2017-2024,PR,2022-08-31,outro,queda de volume,0.62
+2017-2024,PR,2022-09-02,outro,queda de volume,0.64
+2017-2024,PR,2022-09-03,outro,queda de volume,-0.26
+2017-2024,PR,2022-09-04,outro,queda de volume,-1.65
+2017-2024,PR,2022-09-05,falha,queda de volume,-0.06
+2017-2024,PR,2022-09-06,falha,queda de volume,1.17
+2017-2024,PR,2022-09-08,falha,queda de volume,0.27
+2017-2024,PR,2022-09-13,outro,queda de volume,1.56
+2017-2024,PR,2022-11-01,falha,queda de volume,0.93
+2017-2024,PR,2022-11-02,falha,queda de volume,-2.32
+2017-2024,PR,2022-11-03,falha,queda de volume,0.18
+2017-2024,PR,2022-11-04,falha,queda de volume,-0.07
+2017-2024,PR,2022-11-05,falha,queda de volume,-2.54
+2017-2024,PR,2022-11-06,falha,queda de volume,-1.18
+2017-2024,PR,2022-11-08,falha,queda de volume,0.19
+2017-2024,PR,2022-11-09,falha,queda de volume,-0.57
+2017-2024,PR,2023-04-07,comportamento,queda de volume,1.17
+2017-2024,PR,2023-06-06,outro,alta da composição,3.58
+2017-2024,PR,2023-06-14,outro,queda de volume,0.52
+2017-2024,PR,2024-02-27,outro,queda da composição,-3.52
+2017-2024,PR,2024-03-10,outro,queda da composição,-3.19
+2017-2024,PR,2024-11-03,comportamento,queda da composição,-3.58
+2017-2024,RS,2017-01-30,outro,queda de volume,-0.99
+2017-2024,RS,2017-06-22,outro,queda de volume,-0.39
+2017-2024,RS,2017-07-20,outro,queda de volume,0.04
+2017-2024,RS,2017-11-02,comportamento,alta da composição,3.35
+2017-2024,RS,2018-05-19,outro,queda da composição,-3.92
+2017-2024,RS,2018-06-17,comportamento,queda de volume,0.42
+2017-2024,RS,2019-04-28,outro,queda de volume,-0.62
+2017-2024,RS,2019-12-29,outro,queda de volume,0.44
+2017-2024,RS,2020-03-22,outro,queda de volume,-0.81
+2017-2024,RS,2020-03-23,falha,queda de volume,-0.05
+2017-2024,RS,2020-04-06,falha,queda de volume,0.42
+2017-2024,RS,2020-04-08,falha,queda de volume,-2.17
+2017-2024,RS,2020-04-09,falha,queda de volume,-1.26
+2017-2024,RS,2020-04-11,falha,queda de volume,-0.39
+2017-2024,RS,2020-06-24,outro,queda de volume,-0.15
+2017-2024,RS,2020-07-08,comportamento,queda de volume,-1.28
+2017-2024,RS,2020-11-14,comportamento,queda da composição,-3.13
+2017-2024,RS,2020-11-28,outro,queda da composição,-3.15
+2017-2024,RS,2021-05-24,outro,queda de volume,1.19
+2017-2024,RS,2022-03-08,outro,queda de volume,0.95
+2017-2024,RS,2022-08-19,outro,queda de volume,-1.35
+2017-2024,RS,2022-08-23,outro,queda de volume,-0.73
+2017-2024,RS,2022-09-03,falha,queda de volume,-1.57
+2017-2024,RS,2022-09-04,falha,queda de volume,-2.0
+2017-2024,RS,2022-09-10,falha,queda de volume,0.48
+2017-2024,RS,2022-11-01,falha,queda de volume,-0.85
+2017-2024,RS,2022-11-02,falha,queda de volume,0.29
+2017-2024,RS,2022-11-04,falha,queda de volume,-0.89
+2017-2024,RS,2022-11-06,falha,queda de volume,-1.45
+2017-2024,RS,2022-11-08,falha,queda de volume,0.31
+2017-2024,RS,2023-03-07,outro,alta da composição,3.77
+2017-2024,RS,2023-12-19,outro,alta da composição,3.3
+2017-2024,RS,2023-12-25,comportamento,alta da composição,3.36
+2017-2024,RS,2024-03-25,outro,alta da composição,3.15
+2017-2024,RS,2024-04-01,outro,queda da composição,-3.72
+2017-2024,RS,2024-11-19,outro,queda de volume,-0.49
+2017-2024,RS,2024-12-25,comportamento,alta da composição,3.08
+2017-2024,Brasil sem SP,2017-01-01,anoNovo,alta de volume,2.18
+2017-2024,Brasil sem SP,2017-04-14,comportamento,alta da composição,4.13
+2017-2024,Brasil sem SP,2017-09-07,comportamento,alta da composição,3.71
+2017-2024,Brasil sem SP,2017-10-25,outro,alta da composição,3.32
+2017-2024,Brasil sem SP,2017-11-15,comportamento,alta da composição,3.93
+2017-2024,Brasil sem SP,2017-12-25,comportamento,alta da composição,6.21
+2017-2024,Brasil sem SP,2017-12-31,comportamento,queda de volume,0.19
+2017-2024,Brasil sem SP,2018-01-01,anoNovo,alta da composição,3.45
+2017-2024,Brasil sem SP,2018-06-27,comportamento,alta da composição,3.07
+2017-2024,Brasil sem SP,2018-07-06,comportamento,alta da composição,3.08
+2017-2024,Brasil sem SP,2018-10-12,comportamento,alta da composição,3.08
+2017-2024,Brasil sem SP,2018-12-25,comportamento,alta da composição,6.46
+2017-2024,Brasil sem SP,2019-01-01,anoNovo,alta da composição,6.31
+2017-2024,Brasil sem SP,2019-03-04,comportamento,alta da composição,3.14
+2017-2024,Brasil sem SP,2019-03-05,comportamento,alta da composição,4.83
+2017-2024,Brasil sem SP,2019-03-27,outro,queda de volume,-1.32
+2017-2024,Brasil sem SP,2019-09-07,comportamento,alta de volume,0.87
+2017-2024,Brasil sem SP,2019-09-20,outro,alta da composição,3.19
+2017-2024,Brasil sem SP,2019-12-24,comportamento,alta da composição,4.44
+2017-2024,Brasil sem SP,2019-12-25,comportamento,alta da composição,6.5
+2017-2024,Brasil sem SP,2019-12-30,comportamento,queda de volume,1.86
+2017-2024,Brasil sem SP,2020-01-01,anoNovo,alta da composição,6.07
+2017-2024,Brasil sem SP,2020-03-21,outro,queda de volume,0.39
+2017-2024,Brasil sem SP,2020-03-22,outro,queda de volume,0.49
+2017-2024,Brasil sem SP,2020-03-23,outro,queda de volume,1.74
+2017-2024,Brasil sem SP,2020-03-24,outro,queda de volume,0.68
+2017-2024,Brasil sem SP,2020-03-25,outro,queda de volume,-0.66
+2017-2024,Brasil sem SP,2020-03-26,outro,queda de volume,1.12
+2017-2024,Brasil sem SP,2020-03-29,outro,queda de volume,1.32
+2017-2024,Brasil sem SP,2020-03-31,outro,queda de volume,0.59
+2017-2024,Brasil sem SP,2020-12-25,comportamento,alta da composição,3.84
+2017-2024,Brasil sem SP,2021-01-01,anoNovo,alta de volume,2.64
+2017-2024,Brasil sem SP,2021-06-03,comportamento,alta da composição,3.66
+2017-2024,Brasil sem SP,2021-09-07,comportamento,alta da composição,3.39
+2017-2024,Brasil sem SP,2021-12-26,comportamento,queda de volume,-1.58
+2017-2024,Brasil sem SP,2022-01-01,anoNovo,alta de volume,-1.51
+2017-2024,Brasil sem SP,2022-01-07,outro,queda de volume,0.56
+2017-2024,Brasil sem SP,2022-08-31,outro,queda de volume,-0.75
+2017-2024,Brasil sem SP,2022-09-01,outro,queda de volume,-0.71
+2017-2024,Brasil sem SP,2022-09-02,outro,queda de volume,-0.45
+2017-2024,Brasil sem SP,2022-09-03,outro,queda de volume,-1.47
+2017-2024,Brasil sem SP,2022-09-04,outro,queda de volume,-1.69
+2017-2024,Brasil sem SP,2022-09-05,falha,queda de volume,-1.14
+2017-2024,Brasil sem SP,2022-09-06,falha,queda de volume,1.06
+2017-2024,Brasil sem SP,2022-09-07,falha,queda de volume,1.55
+2017-2024,Brasil sem SP,2022-09-08,falha,queda de volume,0.74
+2017-2024,Brasil sem SP,2022-09-09,falha,queda de volume,0.65
+2017-2024,Brasil sem SP,2022-11-01,falha,queda de volume,0.57
+2017-2024,Brasil sem SP,2022-11-02,falha,queda de volume,0.31
+2017-2024,Brasil sem SP,2022-11-03,falha,queda de volume,-1.74
+2017-2024,Brasil sem SP,2022-11-04,falha,queda de volume,0.03
+2017-2024,Brasil sem SP,2022-11-05,falha,queda de volume,-2.08
+2017-2024,Brasil sem SP,2022-11-06,falha,queda de volume,-1.44
+2017-2024,Brasil sem SP,2022-11-07,falha,queda de volume,-0.65
+2017-2024,Brasil sem SP,2022-11-08,falha,queda de volume,0.63
+2017-2024,Brasil sem SP,2022-11-09,falha,queda de volume,0.35
+2017-2024,Brasil sem SP,2022-11-10,falha,queda de volume,-0.59
+2017-2024,Brasil sem SP,2023-01-01,anoNovo,alta de volume,-1.5
+2017-2024,Brasil sem SP,2023-09-07,comportamento,alta da composição,3.63
+2017-2024,Brasil sem SP,2023-10-12,comportamento,alta da composição,3.97
+2017-2024,Brasil sem SP,2023-12-25,comportamento,alta da composição,5.23
+2017-2024,Brasil sem SP,2023-12-31,comportamento,queda de volume,-0.28
+2017-2024,Brasil sem SP,2024-01-01,anoNovo,alta da composição,6.31
+2017-2024,Brasil sem SP,2024-03-28,comportamento,queda de volume,0.33
+2017-2024,Brasil sem SP,2024-05-29,comportamento,queda de volume,1.44
+2017-2024,Brasil sem SP,2024-08-01,outro,alta de volume,0.71
+2017-2024,Brasil sem SP,2024-12-24,comportamento,alta da composição,3.92
+2017-2024,Brasil sem SP,2024-12-25,comportamento,alta da composição,8.45
+2017-2024,Brasil sem SP,2024-12-30,comportamento,queda de volume,0.23
+2025,SP,2025-01-01,anoNovo,alta de volume,2.89
+2025,MG,2025-01-01,anoNovo,alta da composição,3.03
+2025,MG,2025-01-23,outro,alta da composição,3.94
+2025,MG,2025-07-10,comportamento,queda da composição,-3.07
+2025,RJ,2025-01-01,anoNovo,alta da composição,5.39
+2025,PR,2025-01-01,anoNovo,alta de volume,2.52
+2025,PR,2025-01-04,outro,queda da composição,-4.25
+2025,PR,2025-09-28,atraso,alta da composição,3.01
+2025,RS,2025-01-01,anoNovo,alta de volume,2.34
+2025,RS,2025-02-06,outro,alta da composição,3.7
+2025,RS,2025-04-26,outro,queda da composição,-3.18
+2025,RS,2025-07-27,outro,queda da composição,-4.04
+2025,Brasil sem SP,2025-01-01,anoNovo,alta da composição,7.9
+2025,Brasil sem SP,2025-03-03,comportamento,alta da composição,3.42
+2025,Brasil sem SP,2025-03-04,comportamento,alta da composição,3.45

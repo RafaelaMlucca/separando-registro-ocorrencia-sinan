@@ -1,0 +1,30 @@
+Semanas de falha em SP pela cobertura: 13 (91 dias); pela queda de casos: 18
+Semanas só na regra de casos: ['2016-05-01', '2020-03-29', '2020-04-12', '2020-04-19', '2020-10-18', '2022-11-13']
+Semanas só na regra de cobertura: ['2020-11-29']
+
+=== Copa (SP): efeito sobre o total de notificações, Poisson com HAC 14 ===
+                                     amostra  dias       termo  efeitoPct  icInf  icSup     p
+                               todos os dias  5114 copaVespera     24.297  5.684 46.189 0.009
+                               todos os dias  5114        copa     33.367 16.362 52.858 0.000
+                               todos os dias  5114       copa1     28.521  7.880 53.111 0.005
+                               todos os dias  5114 periodoCopa     13.989 -1.228 31.551 0.073
+            sem semanas de falha (cobertura)  5023 copaVespera     16.716  5.235 29.450 0.003
+            sem semanas de falha (cobertura)  5023        copa     25.448 14.249 37.745 0.000
+            sem semanas de falha (cobertura)  5023       copa1     21.099  7.792 36.049 0.001
+            sem semanas de falha (cobertura)  5023 periodoCopa      7.431 -0.918 16.482 0.082
+sem semanas de queda de casos (regra antiga)  4988 copaVespera     11.784  3.097 21.204 0.007
+sem semanas de queda de casos (regra antiga)  4988        copa     20.244 10.285 31.102 0.000
+sem semanas de queda de casos (regra antiga)  4988       copa1     16.291  5.902 27.700 0.002
+sem semanas de queda de casos (regra antiga)  4988 periodoCopa      3.171 -1.996  8.611 0.234
+
+=== placebos ===
+todos os dias: efeito real +33.4%; placebos com efeito >= real: 0 de 11 (p por posição = 0.083); placebos com p < 0,05: 3 de 11; maior |placebo| = 20.8%
+sem semanas de falha (cobertura): efeito real +25.4%; placebos com efeito >= real: 0 de 11 (p por posição = 0.083); placebos com p < 0,05: 2 de 11; maior |placebo| = 20.8%
+sem semanas de queda de casos (regra antiga): efeito real +20.2%; placebos com efeito >= real: 0 de 11 (p por posição = 0.083); placebos com p < 0,05: 2 de 11; maior |placebo| = 20.8%
+
+=== Pandemia (SP): municípios notificantes por semana ===
+                           periodo  semanas  municipiosNotificantesMedia  casosPorSemana
+semanas de 30/12/2019 a 15/03/2020       11                        134.3           578.7
+     semanas de 16/03 a 31/05/2020       11                        117.6           376.8
+variação dos municípios notificantes: -12.4%
+observado de 16/03 a 31/05/2020: 4145 notificações

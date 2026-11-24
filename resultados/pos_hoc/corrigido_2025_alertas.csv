@@ -1,0 +1,361 @@
+unidade,escore,ordem,dia,categoria,z
+SP,z original,1,2025-01-15,outro,-4.23
+SP,z original,2,2025-01-08,outro,-4.23
+SP,z original,3,2025-04-01,outro,-3.06
+SP,z original,4,2025-03-10,outro,-2.82
+SP,z original,5,2025-06-19,comportamento,2.82
+SP,z original,6,2025-01-22,outro,-2.58
+SP,z original,7,2025-03-04,comportamento,2.48
+SP,z original,8,2025-02-06,outro,-2.38
+SP,z original,9,2025-01-04,outro,-2.36
+SP,z original,10,2025-01-31,outro,2.29
+SP,z limpo,1,2025-01-01,anoNovo,3.28
+SP,z limpo,2,2025-01-17,outro,-2.9
+SP,z limpo,3,2025-03-10,outro,-2.58
+SP,z limpo,4,2025-03-04,comportamento,2.48
+SP,z limpo,5,2025-01-31,outro,2.41
+SP,z limpo,6,2025-02-06,outro,-2.38
+SP,z limpo,7,2025-04-04,outro,-2.34
+SP,z limpo,8,2025-04-13,outro,-2.28
+SP,z limpo,9,2025-05-11,comportamento,2.23
+SP,z limpo,10,2025-06-30,outro,2.16
+SP,z original (mediana),1,2025-01-15,outro,-3.52
+SP,z original (mediana),2,2025-06-19,comportamento,3.35
+SP,z original (mediana),3,2025-01-08,outro,-3.28
+SP,z original (mediana),4,2025-04-01,outro,-2.76
+SP,z original (mediana),5,2025-03-10,outro,-2.72
+SP,z original (mediana),6,2025-01-01,anoNovo,2.46
+SP,z original (mediana),7,2025-03-04,comportamento,2.39
+SP,z original (mediana),8,2025-02-06,outro,-2.36
+SP,z original (mediana),9,2025-05-12,comportamento,-2.35
+SP,z original (mediana),10,2025-09-21,atraso,2.34
+SP,z limpo (mediana),1,2025-01-01,anoNovo,2.86
+SP,z limpo (mediana),2,2025-01-17,outro,-2.76
+SP,z limpo (mediana),3,2025-03-10,outro,-2.67
+SP,z limpo (mediana),4,2025-01-31,outro,2.5
+SP,z limpo (mediana),5,2025-03-04,comportamento,2.39
+SP,z limpo (mediana),6,2025-02-06,outro,-2.36
+SP,z limpo (mediana),7,2025-04-04,outro,-2.27
+SP,z limpo (mediana),8,2025-06-30,outro,2.27
+SP,z limpo (mediana),9,2025-04-13,outro,-2.2
+SP,z limpo (mediana),10,2025-09-21,atraso,2.17
+SP,z original retrospectivo,1,2025-06-19,comportamento,2.99
+SP,z original retrospectivo,2,2025-01-04,outro,-2.98
+SP,z original retrospectivo,3,2025-01-15,outro,-2.9
+SP,z original retrospectivo,4,2025-04-01,outro,-2.79
+SP,z original retrospectivo,5,2025-01-08,outro,-2.78
+SP,z original retrospectivo,6,2025-03-04,comportamento,2.75
+SP,z original retrospectivo,7,2025-01-20,outro,2.73
+SP,z original retrospectivo,8,2025-03-10,outro,-2.37
+SP,z original retrospectivo,9,2025-04-13,outro,-2.3
+SP,z original retrospectivo,10,2025-04-18,comportamento,2.22
+SP,z limpo retrospectivo,1,2025-01-01,anoNovo,4.86
+SP,z limpo retrospectivo,2,2025-06-19,comportamento,2.86
+SP,z limpo retrospectivo,3,2025-01-17,outro,-2.8
+SP,z limpo retrospectivo,4,2025-03-04,comportamento,2.75
+SP,z limpo retrospectivo,5,2025-04-18,comportamento,2.37
+SP,z limpo retrospectivo,6,2025-04-13,outro,-2.34
+SP,z limpo retrospectivo,7,2025-04-01,outro,-2.3
+SP,z limpo retrospectivo,8,2025-05-25,outro,2.25
+SP,z limpo retrospectivo,9,2025-03-10,outro,-2.23
+SP,z limpo retrospectivo,10,2025-04-23,outro,2.12
+MG,z original,1,2025-07-11,outro,-3.11
+MG,z original,2,2025-04-05,outro,3.01
+MG,z original,3,2025-04-09,outro,-2.69
+MG,z original,4,2025-01-23,outro,2.66
+MG,z original,5,2025-03-03,comportamento,2.64
+MG,z original,6,2025-06-12,comportamento,-2.6
+MG,z original,7,2025-06-24,outro,2.52
+MG,z original,8,2025-04-26,outro,-2.48
+MG,z original,9,2025-09-17,atraso,-2.46
+MG,z original,10,2025-01-29,outro,-2.43
+MG,z limpo,1,2025-01-23,outro,3.77
+MG,z limpo,2,2025-07-10,comportamento,-3.26
+MG,z limpo,3,2025-04-05,outro,3.01
+MG,z limpo,4,2025-01-01,anoNovo,2.99
+MG,z limpo,5,2025-04-26,outro,-2.79
+MG,z limpo,6,2025-04-09,outro,-2.69
+MG,z limpo,7,2025-03-03,comportamento,2.64
+MG,z limpo,8,2025-06-12,comportamento,-2.6
+MG,z limpo,9,2025-06-24,outro,2.52
+MG,z limpo,10,2025-09-17,atraso,-2.46
+MG,z original (mediana),1,2025-07-11,outro,-3.17
+MG,z original (mediana),2,2025-04-09,outro,-3.08
+MG,z original (mediana),3,2025-08-20,outro,2.94
+MG,z original (mediana),4,2025-06-12,comportamento,-2.7
+MG,z original (mediana),5,2025-01-23,outro,2.66
+MG,z original (mediana),6,2025-09-17,atraso,-2.59
+MG,z original (mediana),7,2025-03-15,outro,-2.53
+MG,z original (mediana),8,2025-04-05,outro,2.5
+MG,z original (mediana),9,2025-03-03,comportamento,2.4
+MG,z original (mediana),10,2025-06-24,outro,2.39
+MG,z limpo (mediana),1,2025-01-23,outro,3.44
+MG,z limpo (mediana),2,2025-07-10,comportamento,-3.12
+MG,z limpo (mediana),3,2025-04-09,outro,-3.08
+MG,z limpo (mediana),4,2025-08-20,outro,2.94
+MG,z limpo (mediana),5,2025-01-01,anoNovo,2.72
+MG,z limpo (mediana),6,2025-06-12,comportamento,-2.7
+MG,z limpo (mediana),7,2025-04-26,outro,-2.63
+MG,z limpo (mediana),8,2025-09-17,atraso,-2.59
+MG,z limpo (mediana),9,2025-03-15,outro,-2.53
+MG,z limpo (mediana),10,2025-04-05,outro,2.5
+MG,z original retrospectivo,1,2025-03-15,outro,-3.25
+MG,z original retrospectivo,2,2025-04-05,outro,3.17
+MG,z original retrospectivo,3,2025-01-01,anoNovo,3.05
+MG,z original retrospectivo,4,2025-04-09,outro,-3.04
+MG,z original retrospectivo,5,2025-07-10,comportamento,-2.96
+MG,z original retrospectivo,6,2025-01-23,outro,2.8
+MG,z original retrospectivo,7,2025-03-03,comportamento,2.68
+MG,z original retrospectivo,8,2025-03-28,outro,-2.56
+MG,z original retrospectivo,9,2025-07-26,outro,2.4
+MG,z original retrospectivo,10,2025-06-12,comportamento,-2.3
+MG,z limpo retrospectivo,1,2025-01-01,anoNovo,3.77
+MG,z limpo retrospectivo,2,2025-07-10,comportamento,-3.37
+MG,z limpo retrospectivo,3,2025-01-23,outro,3.26
+MG,z limpo retrospectivo,4,2025-03-15,outro,-3.25
+MG,z limpo retrospectivo,5,2025-04-05,outro,3.14
+MG,z limpo retrospectivo,6,2025-04-09,outro,-2.89
+MG,z limpo retrospectivo,7,2025-06-12,comportamento,-2.72
+MG,z limpo retrospectivo,8,2025-03-03,comportamento,2.68
+MG,z limpo retrospectivo,9,2025-03-28,outro,-2.48
+MG,z limpo retrospectivo,10,2025-07-26,outro,2.44
+RJ,z original,1,2025-01-15,outro,-3.7
+RJ,z original,2,2025-01-22,outro,-3.28
+RJ,z original,3,2025-01-01,anoNovo,3.25
+RJ,z original,4,2025-08-12,outro,-2.67
+RJ,z original,5,2025-09-09,atraso,2.59
+RJ,z original,6,2025-08-24,outro,2.58
+RJ,z original,7,2025-01-09,outro,-2.46
+RJ,z original,8,2025-03-25,outro,-2.44
+RJ,z original,9,2025-08-20,outro,2.41
+RJ,z original,10,2025-03-18,outro,-2.38
+RJ,z limpo,1,2025-01-01,anoNovo,5.74
+RJ,z limpo,2,2025-08-24,outro,2.86
+RJ,z limpo,3,2025-08-12,outro,-2.67
+RJ,z limpo,4,2025-09-09,atraso,2.59
+RJ,z limpo,5,2025-03-26,outro,-2.57
+RJ,z limpo,6,2025-08-20,outro,2.41
+RJ,z limpo,7,2025-04-23,outro,2.21
+RJ,z limpo,8,2025-03-07,outro,-2.13
+RJ,z limpo,9,2025-09-24,atraso,2.09
+RJ,z limpo,10,2025-02-19,outro,2.05
+RJ,z original (mediana),1,2025-01-01,anoNovo,5.27
+RJ,z original (mediana),2,2025-01-15,outro,-2.83
+RJ,z original (mediana),3,2025-08-12,outro,-2.69
+RJ,z original (mediana),4,2025-09-09,atraso,2.62
+RJ,z original (mediana),5,2025-05-11,comportamento,2.52
+RJ,z original (mediana),6,2025-08-20,outro,2.52
+RJ,z original (mediana),7,2025-01-22,outro,-2.49
+RJ,z original (mediana),8,2025-01-06,outro,-2.48
+RJ,z original (mediana),9,2025-08-24,outro,2.46
+RJ,z original (mediana),10,2025-05-06,outro,2.29
+RJ,z limpo (mediana),1,2025-01-01,anoNovo,5.74
+RJ,z limpo (mediana),2,2025-08-24,outro,2.97
+RJ,z limpo (mediana),3,2025-08-12,outro,-2.69
+RJ,z limpo (mediana),4,2025-03-26,outro,-2.64
+RJ,z limpo (mediana),5,2025-09-09,atraso,2.62
+RJ,z limpo (mediana),6,2025-08-20,outro,2.52
+RJ,z limpo (mediana),7,2025-09-02,atraso,2.19
+RJ,z limpo (mediana),8,2025-09-24,atraso,2.12
+RJ,z limpo (mediana),9,2025-01-25,outro,2.11
+RJ,z limpo (mediana),10,2025-01-09,outro,-2.11
+RJ,z original retrospectivo,1,2025-01-01,anoNovo,4.68
+RJ,z original retrospectivo,2,2025-03-04,comportamento,2.85
+RJ,z original retrospectivo,3,2025-08-12,outro,-2.75
+RJ,z original retrospectivo,4,2025-08-24,outro,2.57
+RJ,z original retrospectivo,5,2025-08-20,outro,2.48
+RJ,z original retrospectivo,6,2025-01-15,outro,-2.45
+RJ,z original retrospectivo,7,2025-01-22,outro,-2.22
+RJ,z original retrospectivo,8,2025-03-16,outro,2.21
+RJ,z original retrospectivo,9,2025-07-31,outro,-2.19
+RJ,z original retrospectivo,10,2025-03-26,outro,-2.18
+RJ,z limpo retrospectivo,1,2025-01-01,anoNovo,6.3
+RJ,z limpo retrospectivo,2,2025-08-24,outro,2.87
+RJ,z limpo retrospectivo,3,2025-03-04,comportamento,2.85
+RJ,z limpo retrospectivo,4,2025-08-12,outro,-2.75
+RJ,z limpo retrospectivo,5,2025-09-11,atraso,2.63
+RJ,z limpo retrospectivo,6,2025-02-19,outro,2.51
+RJ,z limpo retrospectivo,7,2025-08-20,outro,2.48
+RJ,z limpo retrospectivo,8,2025-03-26,outro,-2.45
+RJ,z limpo retrospectivo,9,2025-06-25,outro,2.21
+RJ,z limpo retrospectivo,10,2025-03-16,outro,2.21
+PR,z original,1,2025-01-04,outro,-3.96
+PR,z original,2,2025-09-28,atraso,2.87
+PR,z original,3,2025-04-30,comportamento,2.74
+PR,z original,4,2025-03-19,outro,-2.73
+PR,z original,5,2025-02-10,outro,-2.67
+PR,z original,6,2025-07-03,outro,-2.62
+PR,z original,7,2025-05-16,outro,2.49
+PR,z original,8,2025-01-08,outro,-2.47
+PR,z original,9,2025-08-10,comportamento,2.44
+PR,z original,10,2025-08-18,outro,2.44
+PR,z limpo,1,2025-01-04,outro,-3.96
+PR,z limpo,2,2025-09-28,atraso,3.14
+PR,z limpo,3,2025-08-18,outro,2.74
+PR,z limpo,4,2025-04-30,comportamento,2.74
+PR,z limpo,5,2025-02-10,outro,-2.67
+PR,z limpo,6,2025-05-16,outro,2.49
+PR,z limpo,7,2025-08-10,comportamento,2.44
+PR,z limpo,8,2025-09-02,atraso,2.43
+PR,z limpo,9,2025-02-01,outro,2.43
+PR,z limpo,10,2025-07-21,outro,-2.41
+PR,z original (mediana),1,2025-01-04,outro,-3.96
+PR,z original (mediana),2,2025-09-02,atraso,3.13
+PR,z original (mediana),3,2025-08-10,comportamento,2.85
+PR,z original (mediana),4,2025-04-30,comportamento,2.84
+PR,z original (mediana),5,2025-09-28,atraso,2.77
+PR,z original (mediana),6,2025-08-18,outro,2.7
+PR,z original (mediana),7,2025-02-10,outro,-2.66
+PR,z original (mediana),8,2025-07-03,outro,-2.58
+PR,z original (mediana),9,2025-05-16,outro,2.48
+PR,z original (mediana),10,2025-03-19,outro,-2.42
+PR,z limpo (mediana),1,2025-01-04,outro,-3.96
+PR,z limpo (mediana),2,2025-09-28,atraso,3.22
+PR,z limpo (mediana),3,2025-09-02,atraso,3.13
+PR,z limpo (mediana),4,2025-08-10,comportamento,2.85
+PR,z limpo (mediana),5,2025-04-30,comportamento,2.84
+PR,z limpo (mediana),6,2025-08-18,outro,2.7
+PR,z limpo (mediana),7,2025-02-10,outro,-2.66
+PR,z limpo (mediana),8,2025-05-16,outro,2.47
+PR,z limpo (mediana),9,2025-02-01,outro,2.32
+PR,z limpo (mediana),10,2025-01-27,outro,-2.29
+PR,z original retrospectivo,1,2025-02-10,outro,-2.98
+PR,z original retrospectivo,2,2025-03-05,comportamento,2.77
+PR,z original retrospectivo,3,2025-01-01,anoNovo,2.68
+PR,z original retrospectivo,4,2025-03-19,outro,-2.58
+PR,z original retrospectivo,5,2025-06-23,outro,2.46
+PR,z original retrospectivo,6,2025-05-16,outro,2.46
+PR,z original retrospectivo,7,2025-07-03,outro,-2.41
+PR,z original retrospectivo,8,2025-04-30,comportamento,2.32
+PR,z original retrospectivo,9,2025-02-27,outro,2.31
+PR,z original retrospectivo,10,2025-07-21,outro,-2.22
+PR,z limpo retrospectivo,1,2025-09-28,atraso,3.14
+PR,z limpo retrospectivo,2,2025-02-10,outro,-3.09
+PR,z limpo retrospectivo,3,2025-01-01,anoNovo,2.93
+PR,z limpo retrospectivo,4,2025-03-05,comportamento,2.77
+PR,z limpo retrospectivo,5,2025-06-23,outro,2.46
+PR,z limpo retrospectivo,6,2025-05-16,outro,2.44
+PR,z limpo retrospectivo,7,2025-09-02,atraso,2.33
+PR,z limpo retrospectivo,8,2025-04-30,comportamento,2.32
+PR,z limpo retrospectivo,9,2025-02-27,outro,2.32
+PR,z limpo retrospectivo,10,2025-03-19,outro,-2.24
+RS,z original,1,2025-02-06,outro,3.56
+RS,z original,2,2025-07-27,outro,-3.41
+RS,z original,3,2025-08-17,outro,2.75
+RS,z original,4,2025-01-19,outro,-2.72
+RS,z original,5,2025-07-13,outro,2.46
+RS,z original,6,2025-08-03,outro,-2.35
+RS,z original,7,2025-04-26,outro,-2.32
+RS,z original,8,2025-08-30,outro,-2.28
+RS,z original,9,2025-03-30,outro,-2.12
+RS,z original,10,2025-05-12,comportamento,2.04
+RS,z limpo,1,2025-02-06,outro,3.56
+RS,z limpo,2,2025-07-27,outro,-3.41
+RS,z limpo,3,2025-01-19,outro,-2.72
+RS,z limpo,4,2025-04-26,outro,-2.68
+RS,z limpo,5,2025-08-15,outro,2.66
+RS,z limpo,6,2025-07-13,outro,2.46
+RS,z limpo,7,2025-08-03,outro,-2.35
+RS,z limpo,8,2025-01-01,anoNovo,2.23
+RS,z limpo,9,2025-08-30,outro,-2.11
+RS,z limpo,10,2025-04-15,outro,2.03
+RS,z original (mediana),1,2025-08-17,outro,3.46
+RS,z original (mediana),2,2025-02-06,outro,3.44
+RS,z original (mediana),3,2025-07-27,outro,-3.18
+RS,z original (mediana),4,2025-08-03,outro,-3.02
+RS,z original (mediana),5,2025-04-26,outro,-2.76
+RS,z original (mediana),6,2025-01-19,outro,-2.66
+RS,z original (mediana),7,2025-07-03,outro,2.31
+RS,z original (mediana),8,2025-04-15,outro,2.26
+RS,z original (mediana),9,2025-08-30,outro,-2.26
+RS,z original (mediana),10,2025-05-07,outro,-2.23
+RS,z limpo (mediana),1,2025-02-06,outro,3.44
+RS,z limpo (mediana),2,2025-07-27,outro,-3.18
+RS,z limpo (mediana),3,2025-08-03,outro,-3.02
+RS,z limpo (mediana),4,2025-04-26,outro,-3.0
+RS,z limpo (mediana),5,2025-01-19,outro,-2.66
+RS,z limpo (mediana),6,2025-08-15,outro,2.58
+RS,z limpo (mediana),7,2025-01-01,anoNovo,2.49
+RS,z limpo (mediana),8,2025-04-15,outro,2.26
+RS,z limpo (mediana),9,2025-08-30,outro,-2.25
+RS,z limpo (mediana),10,2025-07-13,outro,2.05
+RS,z original retrospectivo,1,2025-08-17,outro,3.24
+RS,z original retrospectivo,2,2025-02-06,outro,2.88
+RS,z original retrospectivo,3,2025-07-13,outro,2.85
+RS,z original retrospectivo,4,2025-01-19,outro,-2.52
+RS,z original retrospectivo,5,2025-06-05,outro,2.44
+RS,z original retrospectivo,6,2025-07-27,outro,-2.39
+RS,z original retrospectivo,7,2025-08-30,outro,-2.32
+RS,z original retrospectivo,8,2025-06-22,outro,-2.24
+RS,z original retrospectivo,9,2025-01-02,anoNovo,2.17
+RS,z original retrospectivo,10,2025-05-07,outro,-2.13
+RS,z limpo retrospectivo,1,2025-02-06,outro,3.3
+RS,z limpo retrospectivo,2,2025-08-15,outro,2.84
+RS,z limpo retrospectivo,3,2025-01-19,outro,-2.52
+RS,z limpo retrospectivo,4,2025-08-30,outro,-2.48
+RS,z limpo retrospectivo,5,2025-01-02,anoNovo,2.43
+RS,z limpo retrospectivo,6,2025-07-13,outro,2.42
+RS,z limpo retrospectivo,7,2025-04-26,outro,-2.25
+RS,z limpo retrospectivo,8,2025-06-22,outro,-2.24
+RS,z limpo retrospectivo,9,2025-08-07,outro,-2.15
+RS,z limpo retrospectivo,10,2025-05-30,outro,2.15
+Brasil sem SP,z original,1,2025-01-08,outro,-6.06
+Brasil sem SP,z original,2,2025-01-15,outro,-5.07
+Brasil sem SP,z original,3,2025-01-01,anoNovo,4.57
+Brasil sem SP,z original,4,2025-01-29,outro,-4.15
+Brasil sem SP,z original,5,2025-03-04,comportamento,3.8
+Brasil sem SP,z original,6,2025-01-22,outro,-3.51
+Brasil sem SP,z original,7,2025-08-12,outro,-2.87
+Brasil sem SP,z original,8,2025-03-31,outro,-2.84
+Brasil sem SP,z original,9,2025-04-21,comportamento,2.67
+Brasil sem SP,z original,10,2025-09-02,atraso,2.65
+Brasil sem SP,z limpo,1,2025-01-01,anoNovo,8.85
+Brasil sem SP,z limpo,2,2025-03-04,comportamento,3.8
+Brasil sem SP,z limpo,3,2025-08-12,outro,-2.87
+Brasil sem SP,z limpo,4,2025-04-21,comportamento,2.67
+Brasil sem SP,z limpo,5,2025-09-02,atraso,2.65
+Brasil sem SP,z limpo,6,2025-02-13,outro,-2.64
+Brasil sem SP,z limpo,7,2025-09-11,atraso,2.6
+Brasil sem SP,z limpo,8,2025-02-23,outro,2.48
+Brasil sem SP,z limpo,9,2025-06-02,outro,2.41
+Brasil sem SP,z limpo,10,2025-03-16,outro,2.41
+Brasil sem SP,z original (mediana),1,2025-01-01,anoNovo,8.52
+Brasil sem SP,z original (mediana),2,2025-01-08,outro,-4.28
+Brasil sem SP,z original (mediana),3,2025-03-04,comportamento,3.63
+Brasil sem SP,z original (mediana),4,2025-01-15,outro,-3.53
+Brasil sem SP,z original (mediana),5,2025-08-12,outro,-3.1
+Brasil sem SP,z original (mediana),6,2025-02-13,outro,-2.78
+Brasil sem SP,z original (mediana),7,2025-09-11,atraso,2.65
+Brasil sem SP,z original (mediana),8,2025-03-22,outro,2.55
+Brasil sem SP,z original (mediana),9,2025-02-23,outro,2.49
+Brasil sem SP,z original (mediana),10,2025-03-13,outro,-2.39
+Brasil sem SP,z limpo (mediana),1,2025-01-01,anoNovo,8.82
+Brasil sem SP,z limpo (mediana),2,2025-03-04,comportamento,3.63
+Brasil sem SP,z limpo (mediana),3,2025-08-12,outro,-3.1
+Brasil sem SP,z limpo (mediana),4,2025-02-13,outro,-2.78
+Brasil sem SP,z limpo (mediana),5,2025-03-16,outro,2.76
+Brasil sem SP,z limpo (mediana),6,2025-09-11,atraso,2.65
+Brasil sem SP,z limpo (mediana),7,2025-06-02,outro,2.59
+Brasil sem SP,z limpo (mediana),8,2025-03-22,outro,2.55
+Brasil sem SP,z limpo (mediana),9,2025-02-23,outro,2.49
+Brasil sem SP,z limpo (mediana),10,2025-09-02,atraso,2.33
+Brasil sem SP,z original retrospectivo,1,2025-01-01,anoNovo,7.46
+Brasil sem SP,z original retrospectivo,2,2025-03-04,comportamento,4.08
+Brasil sem SP,z original retrospectivo,3,2025-01-08,outro,-3.95
+Brasil sem SP,z original retrospectivo,4,2025-02-13,outro,-3.23
+Brasil sem SP,z original retrospectivo,5,2025-01-15,outro,-3.16
+Brasil sem SP,z original retrospectivo,6,2025-01-29,outro,-3.01
+Brasil sem SP,z original retrospectivo,7,2025-03-31,outro,-2.89
+Brasil sem SP,z original retrospectivo,8,2025-04-21,comportamento,2.83
+Brasil sem SP,z original retrospectivo,9,2025-08-12,outro,-2.7
+Brasil sem SP,z original retrospectivo,10,2025-06-27,outro,2.38
+Brasil sem SP,z limpo retrospectivo,1,2025-01-01,anoNovo,10.11
+Brasil sem SP,z limpo retrospectivo,2,2025-03-04,comportamento,4.08
+Brasil sem SP,z limpo retrospectivo,3,2025-02-13,outro,-3.27
+Brasil sem SP,z limpo retrospectivo,4,2025-09-11,atraso,3.14
+Brasil sem SP,z limpo retrospectivo,5,2025-04-21,comportamento,3.01
+Brasil sem SP,z limpo retrospectivo,6,2025-08-12,outro,-2.7
+Brasil sem SP,z limpo retrospectivo,7,2025-09-02,atraso,2.51
+Brasil sem SP,z limpo retrospectivo,8,2025-06-27,outro,2.38
+Brasil sem SP,z limpo retrospectivo,9,2025-03-16,outro,2.34
+Brasil sem SP,z limpo retrospectivo,10,2025-06-02,outro,2.33

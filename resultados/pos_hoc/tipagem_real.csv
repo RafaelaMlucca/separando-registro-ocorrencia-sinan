@@ -1,0 +1,233 @@
+unidade,grupo,tipo,dias,fracao
+SP,1º de janeiro,alta da composição,4,0.5
+SP,1º de janeiro,alta de volume,2,0.25
+SP,1º de janeiro,normal,2,0.25
+SP,1º de janeiro,queda da composição,0,0.0
+SP,1º de janeiro,queda de volume,0,0.0
+SP,Carnaval,alta da composição,0,0.0
+SP,Carnaval,alta de volume,0,0.0
+SP,Carnaval,normal,16,1.0
+SP,Carnaval,queda da composição,0,0.0
+SP,Carnaval,queda de volume,0,0.0
+SP,Natal,alta da composição,3,0.375
+SP,Natal,alta de volume,2,0.25
+SP,Natal,normal,3,0.375
+SP,Natal,queda da composição,0,0.0
+SP,Natal,queda de volume,0,0.0
+SP,demais datas do calendário,alta da composição,6,0.05217391304347826
+SP,demais datas do calendário,alta de volume,3,0.02608695652173913
+SP,demais datas do calendário,normal,106,0.9217391304347826
+SP,demais datas do calendário,queda da composição,0,0.0
+SP,demais datas do calendário,queda de volume,0,0.0
+SP,demais dias,alta da composição,3,0.0011261261261261261
+SP,demais dias,alta de volume,5,0.0018768768768768769
+SP,demais dias,normal,2637,0.9898648648648649
+SP,demais dias,queda da composição,5,0.0018768768768768769
+SP,demais dias,queda de volume,14,0.005255255255255256
+SP,dia seguinte ao jogo,alta da composição,0,0.0
+SP,dia seguinte ao jogo,alta de volume,0,0.0
+SP,dia seguinte ao jogo,normal,10,1.0
+SP,dia seguinte ao jogo,queda da composição,0,0.0
+SP,dia seguinte ao jogo,queda de volume,0,0.0
+SP,falha de registro,alta da composição,0,0.0
+SP,falha de registro,alta de volume,0,0.0
+SP,falha de registro,normal,54,0.5934065934065934
+SP,falha de registro,queda da composição,0,0.0
+SP,falha de registro,queda de volume,37,0.4065934065934066
+SP,jogo do Brasil,alta da composição,1,0.1
+SP,jogo do Brasil,alta de volume,0,0.0
+SP,jogo do Brasil,normal,9,0.9
+SP,jogo do Brasil,queda da composição,0,0.0
+SP,jogo do Brasil,queda de volume,0,0.0
+MG,1º de janeiro,alta da composição,2,0.25
+MG,1º de janeiro,alta de volume,2,0.25
+MG,1º de janeiro,normal,4,0.5
+MG,1º de janeiro,queda da composição,0,0.0
+MG,1º de janeiro,queda de volume,0,0.0
+MG,1º de janeiro,sem escore,0,0.0
+MG,Carnaval,alta da composição,1,0.0625
+MG,Carnaval,alta de volume,1,0.0625
+MG,Carnaval,normal,14,0.875
+MG,Carnaval,queda da composição,0,0.0
+MG,Carnaval,queda de volume,0,0.0
+MG,Carnaval,sem escore,0,0.0
+MG,Natal,alta da composição,3,0.375
+MG,Natal,alta de volume,1,0.125
+MG,Natal,normal,4,0.5
+MG,Natal,queda da composição,0,0.0
+MG,Natal,queda de volume,0,0.0
+MG,Natal,sem escore,0,0.0
+MG,demais datas do calendário,alta da composição,1,0.00847457627118644
+MG,demais datas do calendário,alta de volume,1,0.00847457627118644
+MG,demais datas do calendário,normal,116,0.9830508474576272
+MG,demais datas do calendário,queda da composição,0,0.0
+MG,demais datas do calendário,queda de volume,0,0.0
+MG,demais datas do calendário,sem escore,0,0.0
+MG,demais dias,alta da composição,4,0.0014646649578908824
+MG,demais dias,alta de volume,5,0.001830831197363603
+MG,demais dias,normal,2693,0.9860856829000366
+MG,demais dias,queda da composição,7,0.002563163676309044
+MG,demais dias,queda de volume,22,0.008055657268399853
+MG,demais dias,sem escore,0,0.0
+MG,dia seguinte ao jogo,alta da composição,0,0.0
+MG,dia seguinte ao jogo,alta de volume,0,0.0
+MG,dia seguinte ao jogo,normal,10,1.0
+MG,dia seguinte ao jogo,queda da composição,0,0.0
+MG,dia seguinte ao jogo,queda de volume,0,0.0
+MG,dia seguinte ao jogo,sem escore,0,0.0
+MG,falha de registro,alta da composição,0,0.0
+MG,falha de registro,alta de volume,0,0.0
+MG,falha de registro,normal,7,0.3333333333333333
+MG,falha de registro,queda da composição,0,0.0
+MG,falha de registro,queda de volume,13,0.6190476190476191
+MG,falha de registro,sem escore,1,0.047619047619047616
+MG,jogo do Brasil,alta da composição,0,0.0
+MG,jogo do Brasil,alta de volume,0,0.0
+MG,jogo do Brasil,normal,10,1.0
+MG,jogo do Brasil,queda da composição,0,0.0
+MG,jogo do Brasil,queda de volume,0,0.0
+MG,jogo do Brasil,sem escore,0,0.0
+RJ,1º de janeiro,alta da composição,3,0.375
+RJ,1º de janeiro,alta de volume,1,0.125
+RJ,1º de janeiro,normal,4,0.5
+RJ,1º de janeiro,queda da composição,0,0.0
+RJ,1º de janeiro,queda de volume,0,0.0
+RJ,Carnaval,alta da composição,2,0.125
+RJ,Carnaval,alta de volume,0,0.0
+RJ,Carnaval,normal,14,0.875
+RJ,Carnaval,queda da composição,0,0.0
+RJ,Carnaval,queda de volume,0,0.0
+RJ,Natal,alta da composição,2,0.25
+RJ,Natal,alta de volume,0,0.0
+RJ,Natal,normal,6,0.75
+RJ,Natal,queda da composição,0,0.0
+RJ,Natal,queda de volume,0,0.0
+RJ,demais datas do calendário,alta da composição,2,0.01694915254237288
+RJ,demais datas do calendário,alta de volume,2,0.01694915254237288
+RJ,demais datas do calendário,normal,114,0.9661016949152542
+RJ,demais datas do calendário,queda da composição,0,0.0
+RJ,demais datas do calendário,queda de volume,0,0.0
+RJ,demais dias,alta da composição,3,0.0010984987184181618
+RJ,demais dias,alta de volume,3,0.0010984987184181618
+RJ,demais dias,normal,2706,0.990845844013182
+RJ,demais dias,queda da composição,1,0.0003661662394727206
+RJ,demais dias,queda de volume,18,0.006590992310508971
+RJ,dia seguinte ao jogo,alta da composição,0,0.0
+RJ,dia seguinte ao jogo,alta de volume,0,0.0
+RJ,dia seguinte ao jogo,normal,10,1.0
+RJ,dia seguinte ao jogo,queda da composição,0,0.0
+RJ,dia seguinte ao jogo,queda de volume,0,0.0
+RJ,falha de registro,alta da composição,0,0.0
+RJ,falha de registro,alta de volume,0,0.0
+RJ,falha de registro,normal,12,0.5714285714285714
+RJ,falha de registro,queda da composição,0,0.0
+RJ,falha de registro,queda de volume,9,0.42857142857142855
+RJ,jogo do Brasil,alta da composição,0,0.0
+RJ,jogo do Brasil,alta de volume,0,0.0
+RJ,jogo do Brasil,normal,10,1.0
+RJ,jogo do Brasil,queda da composição,0,0.0
+RJ,jogo do Brasil,queda de volume,0,0.0
+PR,1º de janeiro,alta da composição,0,0.0
+PR,1º de janeiro,alta de volume,3,0.375
+PR,1º de janeiro,normal,5,0.625
+PR,1º de janeiro,queda da composição,0,0.0
+PR,1º de janeiro,queda de volume,0,0.0
+PR,Carnaval,alta da composição,0,0.0
+PR,Carnaval,alta de volume,0,0.0
+PR,Carnaval,normal,16,1.0
+PR,Carnaval,queda da composição,0,0.0
+PR,Carnaval,queda de volume,0,0.0
+PR,Natal,alta da composição,0,0.0
+PR,Natal,alta de volume,0,0.0
+PR,Natal,normal,8,1.0
+PR,Natal,queda da composição,0,0.0
+PR,Natal,queda de volume,0,0.0
+PR,demais datas do calendário,alta da composição,0,0.0
+PR,demais datas do calendário,alta de volume,1,0.00847457627118644
+PR,demais datas do calendário,normal,116,0.9830508474576272
+PR,demais datas do calendário,queda da composição,0,0.0
+PR,demais datas do calendário,queda de volume,1,0.00847457627118644
+PR,demais dias,alta da composição,2,0.0007323324789454412
+PR,demais dias,alta de volume,1,0.0003661662394727206
+PR,demais dias,normal,2703,0.9897473452947638
+PR,demais dias,queda da composição,7,0.002563163676309044
+PR,demais dias,queda de volume,18,0.006590992310508971
+PR,dia seguinte ao jogo,alta da composição,0,0.0
+PR,dia seguinte ao jogo,alta de volume,0,0.0
+PR,dia seguinte ao jogo,normal,10,1.0
+PR,dia seguinte ao jogo,queda da composição,0,0.0
+PR,dia seguinte ao jogo,queda de volume,0,0.0
+PR,falha de registro,alta da composição,0,0.0
+PR,falha de registro,alta de volume,0,0.0
+PR,falha de registro,normal,10,0.47619047619047616
+PR,falha de registro,queda da composição,0,0.0
+PR,falha de registro,queda de volume,11,0.5238095238095238
+PR,jogo do Brasil,alta da composição,0,0.0
+PR,jogo do Brasil,alta de volume,0,0.0
+PR,jogo do Brasil,normal,10,1.0
+PR,jogo do Brasil,queda da composição,0,0.0
+PR,jogo do Brasil,queda de volume,0,0.0
+RS,1º de janeiro,alta da composição,0,0.0
+RS,1º de janeiro,normal,8,1.0
+RS,1º de janeiro,queda da composição,0,0.0
+RS,1º de janeiro,queda de volume,0,0.0
+RS,Carnaval,alta da composição,0,0.0
+RS,Carnaval,normal,16,1.0
+RS,Carnaval,queda da composição,0,0.0
+RS,Carnaval,queda de volume,0,0.0
+RS,Natal,alta da composição,2,0.25
+RS,Natal,normal,6,0.75
+RS,Natal,queda da composição,0,0.0
+RS,Natal,queda de volume,0,0.0
+RS,demais datas do calendário,alta da composição,1,0.008620689655172414
+RS,demais datas do calendário,normal,115,0.9913793103448276
+RS,demais datas do calendário,queda da composição,0,0.0
+RS,demais datas do calendário,queda de volume,0,0.0
+RS,demais dias,alta da composição,3,0.0011090573012939
+RS,demais dias,normal,2685,0.9926062846580407
+RS,demais dias,queda da composição,4,0.0014787430683918669
+RS,demais dias,queda de volume,13,0.004805914972273568
+RS,dia seguinte ao jogo,alta da composição,0,0.0
+RS,dia seguinte ao jogo,normal,10,1.0
+RS,dia seguinte ao jogo,queda da composição,0,0.0
+RS,dia seguinte ao jogo,queda de volume,0,0.0
+RS,falha de registro,alta da composição,0,0.0
+RS,falha de registro,normal,36,0.7346938775510204
+RS,falha de registro,queda da composição,0,0.0
+RS,falha de registro,queda de volume,13,0.2653061224489796
+RS,jogo do Brasil,alta da composição,0,0.0
+RS,jogo do Brasil,normal,9,0.9
+RS,jogo do Brasil,queda da composição,0,0.0
+RS,jogo do Brasil,queda de volume,1,0.1
+Brasil sem SP,1º de janeiro,alta da composição,4,0.5
+Brasil sem SP,1º de janeiro,alta de volume,4,0.5
+Brasil sem SP,1º de janeiro,normal,0,0.0
+Brasil sem SP,1º de janeiro,queda de volume,0,0.0
+Brasil sem SP,Carnaval,alta da composição,2,0.125
+Brasil sem SP,Carnaval,alta de volume,0,0.0
+Brasil sem SP,Carnaval,normal,14,0.875
+Brasil sem SP,Carnaval,queda de volume,0,0.0
+Brasil sem SP,Natal,alta da composição,6,0.75
+Brasil sem SP,Natal,alta de volume,0,0.0
+Brasil sem SP,Natal,normal,2,0.25
+Brasil sem SP,Natal,queda de volume,0,0.0
+Brasil sem SP,demais datas do calendário,alta da composição,10,0.0847457627118644
+Brasil sem SP,demais datas do calendário,alta de volume,1,0.00847457627118644
+Brasil sem SP,demais datas do calendário,normal,105,0.8898305084745762
+Brasil sem SP,demais datas do calendário,queda de volume,2,0.01694915254237288
+Brasil sem SP,demais dias,alta da composição,2,0.0007323324789454412
+Brasil sem SP,demais dias,alta de volume,1,0.0003661662394727206
+Brasil sem SP,demais dias,normal,2708,0.9915781764921274
+Brasil sem SP,demais dias,queda de volume,20,0.007323324789454412
+Brasil sem SP,dia seguinte ao jogo,alta da composição,0,0.0
+Brasil sem SP,dia seguinte ao jogo,alta de volume,0,0.0
+Brasil sem SP,dia seguinte ao jogo,normal,10,1.0
+Brasil sem SP,dia seguinte ao jogo,queda de volume,0,0.0
+Brasil sem SP,falha de registro,alta da composição,0,0.0
+Brasil sem SP,falha de registro,alta de volume,0,0.0
+Brasil sem SP,falha de registro,normal,6,0.2857142857142857
+Brasil sem SP,falha de registro,queda de volume,15,0.7142857142857143
+Brasil sem SP,jogo do Brasil,alta da composição,2,0.2
+Brasil sem SP,jogo do Brasil,alta de volume,0,0.0
+Brasil sem SP,jogo do Brasil,normal,8,0.8
+Brasil sem SP,jogo do Brasil,queda de volume,0,0.0

@@ -1,0 +1,55 @@
+unidade,casosClassificadosDia,detector,falha,anoNovo,comportamento,outro,nuloP95falha,nuloP95comportamento
+SP,56.3,volume: baseline causal,0.267,0.2,0.2,0.333,0.1,0.233
+SP,56.3,volume: STL,0.2,0.167,0.3,0.333,0.1,0.233
+SP,56.3,z original |z|,0.0,0.033,0.533,0.433,0.1,0.233
+SP,56.3,z limpo |z|,0.0,0.167,0.467,0.367,0.1,0.233
+SP,56.3,z original (mediana) |z|,0.033,0.067,0.533,0.367,0.1,0.233
+SP,56.3,z limpo (mediana) |z|,0.0,0.133,0.5,0.367,0.1,0.233
+SP,56.3,z original retrospectivo |z|,0.0,0.133,0.5,0.367,0.1,0.233
+SP,56.3,z limpo retrospectivo |z|,0.0,0.167,0.633,0.2,0.1,0.233
+SP,56.3,z limpo z+,0.0,0.167,0.567,0.267,0.1,0.233
+MG,24.0,volume: baseline causal,0.133,0.133,0.2,0.533,0.033,0.233
+MG,24.0,volume: STL,0.133,0.067,0.133,0.667,0.033,0.233
+MG,24.0,z original |z|,0.0,0.0,0.233,0.767,0.033,0.233
+MG,24.0,z limpo |z|,0.033,0.067,0.2,0.7,0.033,0.233
+MG,24.0,z original (mediana) |z|,0.0,0.033,0.333,0.633,0.033,0.233
+MG,24.0,z limpo (mediana) |z|,0.0,0.067,0.267,0.667,0.033,0.233
+MG,24.0,z original retrospectivo |z|,0.0,0.067,0.3,0.633,0.033,0.233
+MG,24.0,z limpo retrospectivo |z|,0.0,0.067,0.3,0.633,0.033,0.233
+MG,24.0,z limpo z+,0.0,0.067,0.267,0.667,0.033,0.233
+RJ,21.0,volume: baseline causal,0.033,0.2,0.2,0.567,0.033,0.233
+RJ,21.0,volume: STL,0.033,0.2,0.133,0.633,0.033,0.233
+RJ,21.0,z original |z|,0.0,0.067,0.367,0.567,0.033,0.233
+RJ,21.0,z limpo |z|,0.0,0.133,0.4,0.467,0.033,0.233
+RJ,21.0,z original (mediana) |z|,0.0,0.067,0.367,0.567,0.033,0.233
+RJ,21.0,z limpo (mediana) |z|,0.0,0.133,0.367,0.5,0.033,0.233
+RJ,21.0,z original retrospectivo |z|,0.0,0.067,0.3,0.633,0.033,0.233
+RJ,21.0,z limpo retrospectivo |z|,0.0,0.1,0.4,0.5,0.033,0.233
+RJ,21.0,z limpo z+,0.0,0.133,0.467,0.4,0.033,0.233
+PR,16.8,volume: baseline causal,0.1,0.067,0.233,0.6,0.033,0.233
+PR,16.8,volume: STL,0.1,0.067,0.067,0.767,0.033,0.233
+PR,16.8,z original |z|,0.067,0.033,0.2,0.7,0.033,0.233
+PR,16.8,z limpo |z|,0.033,0.0,0.233,0.733,0.033,0.233
+PR,16.8,z original (mediana) |z|,0.033,0.033,0.167,0.767,0.033,0.233
+PR,16.8,z limpo (mediana) |z|,0.033,0.0,0.167,0.8,0.033,0.233
+PR,16.8,z original retrospectivo |z|,0.033,0.033,0.2,0.733,0.033,0.233
+PR,16.8,z limpo retrospectivo |z|,0.067,0.0,0.233,0.7,0.033,0.233
+PR,16.8,z limpo z+,0.0,0.0,0.3,0.7,0.033,0.233
+RS,13.6,volume: baseline causal,0.2,0.0,0.133,0.667,0.067,0.233
+RS,13.6,volume: STL,0.1,0.067,0.133,0.7,0.067,0.233
+RS,13.6,z original |z|,0.033,0.033,0.167,0.767,0.067,0.233
+RS,13.6,z limpo |z|,0.067,0.0,0.167,0.767,0.067,0.233
+RS,13.6,z original (mediana) |z|,0.033,0.0,0.167,0.8,0.067,0.233
+RS,13.6,z limpo (mediana) |z|,0.033,0.0,0.133,0.833,0.067,0.233
+RS,13.6,z original retrospectivo |z|,0.0,0.033,0.2,0.767,0.067,0.233
+RS,13.6,z limpo retrospectivo |z|,0.0,0.0,0.233,0.767,0.067,0.233
+RS,13.6,z limpo z+,0.067,0.0,0.2,0.733,0.067,0.233
+Brasil sem SP,142.0,volume: baseline causal,0.1,0.267,0.233,0.4,0.033,0.233
+Brasil sem SP,142.0,volume: STL,0.1,0.267,0.367,0.267,0.033,0.233
+Brasil sem SP,142.0,z original |z|,0.0,0.1,0.6,0.3,0.033,0.233
+Brasil sem SP,142.0,z limpo |z|,0.0,0.133,0.8,0.067,0.033,0.233
+Brasil sem SP,142.0,z original (mediana) |z|,0.0,0.167,0.667,0.167,0.033,0.233
+Brasil sem SP,142.0,z limpo (mediana) |z|,0.0,0.167,0.733,0.1,0.033,0.233
+Brasil sem SP,142.0,z original retrospectivo |z|,0.0,0.1,0.733,0.167,0.033,0.233
+Brasil sem SP,142.0,z limpo retrospectivo |z|,0.0,0.167,0.8,0.033,0.033,0.233
+Brasil sem SP,142.0,z limpo z+,0.0,0.133,0.8,0.067,0.033,0.233

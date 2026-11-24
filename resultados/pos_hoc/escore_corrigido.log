@@ -1,0 +1,208 @@
+=== 2017-2024: fração dos 30 primeiros alertas por categoria ===
+
+-- SP | 56.3 classificados/dia | acaso p95: falha 0.1, comportamento 0.233
+                    detector  falha  anoNovo  comportamento  outro
+     volume: baseline causal  0.267    0.200          0.200  0.333
+                 volume: STL  0.200    0.167          0.300  0.333
+              z original |z|  0.000    0.033          0.533  0.433
+                 z limpo |z|  0.000    0.167          0.467  0.367
+    z original (mediana) |z|  0.033    0.067          0.533  0.367
+       z limpo (mediana) |z|  0.000    0.133          0.500  0.367
+z original retrospectivo |z|  0.000    0.133          0.500  0.367
+   z limpo retrospectivo |z|  0.000    0.167          0.633  0.200
+                  z limpo z+  0.000    0.167          0.567  0.267
+
+-- MG | 24.0 classificados/dia | acaso p95: falha 0.033, comportamento 0.233
+                    detector  falha  anoNovo  comportamento  outro
+     volume: baseline causal  0.133    0.133          0.200  0.533
+                 volume: STL  0.133    0.067          0.133  0.667
+              z original |z|  0.000    0.000          0.233  0.767
+                 z limpo |z|  0.033    0.067          0.200  0.700
+    z original (mediana) |z|  0.000    0.033          0.333  0.633
+       z limpo (mediana) |z|  0.000    0.067          0.267  0.667
+z original retrospectivo |z|  0.000    0.067          0.300  0.633
+   z limpo retrospectivo |z|  0.000    0.067          0.300  0.633
+                  z limpo z+  0.000    0.067          0.267  0.667
+
+-- RJ | 21.0 classificados/dia | acaso p95: falha 0.033, comportamento 0.233
+                    detector  falha  anoNovo  comportamento  outro
+     volume: baseline causal  0.033    0.200          0.200  0.567
+                 volume: STL  0.033    0.200          0.133  0.633
+              z original |z|  0.000    0.067          0.367  0.567
+                 z limpo |z|  0.000    0.133          0.400  0.467
+    z original (mediana) |z|  0.000    0.067          0.367  0.567
+       z limpo (mediana) |z|  0.000    0.133          0.367  0.500
+z original retrospectivo |z|  0.000    0.067          0.300  0.633
+   z limpo retrospectivo |z|  0.000    0.100          0.400  0.500
+                  z limpo z+  0.000    0.133          0.467  0.400
+
+-- PR | 16.8 classificados/dia | acaso p95: falha 0.033, comportamento 0.233
+                    detector  falha  anoNovo  comportamento  outro
+     volume: baseline causal  0.100    0.067          0.233  0.600
+                 volume: STL  0.100    0.067          0.067  0.767
+              z original |z|  0.067    0.033          0.200  0.700
+                 z limpo |z|  0.033    0.000          0.233  0.733
+    z original (mediana) |z|  0.033    0.033          0.167  0.767
+       z limpo (mediana) |z|  0.033    0.000          0.167  0.800
+z original retrospectivo |z|  0.033    0.033          0.200  0.733
+   z limpo retrospectivo |z|  0.067    0.000          0.233  0.700
+                  z limpo z+  0.000    0.000          0.300  0.700
+
+-- RS | 13.6 classificados/dia | acaso p95: falha 0.067, comportamento 0.233
+                    detector  falha  anoNovo  comportamento  outro
+     volume: baseline causal  0.200    0.000          0.133  0.667
+                 volume: STL  0.100    0.067          0.133  0.700
+              z original |z|  0.033    0.033          0.167  0.767
+                 z limpo |z|  0.067    0.000          0.167  0.767
+    z original (mediana) |z|  0.033    0.000          0.167  0.800
+       z limpo (mediana) |z|  0.033    0.000          0.133  0.833
+z original retrospectivo |z|  0.000    0.033          0.200  0.767
+   z limpo retrospectivo |z|  0.000    0.000          0.233  0.767
+                  z limpo z+  0.067    0.000          0.200  0.733
+
+-- Brasil sem SP | 142.0 classificados/dia | acaso p95: falha 0.033, comportamento 0.233
+                    detector  falha  anoNovo  comportamento  outro
+     volume: baseline causal    0.1    0.267          0.233  0.400
+                 volume: STL    0.1    0.267          0.367  0.267
+              z original |z|    0.0    0.100          0.600  0.300
+                 z limpo |z|    0.0    0.133          0.800  0.067
+    z original (mediana) |z|    0.0    0.167          0.667  0.167
+       z limpo (mediana) |z|    0.0    0.167          0.733  0.100
+z original retrospectivo |z|    0.0    0.100          0.733  0.167
+   z limpo retrospectivo |z|    0.0    0.167          0.800  0.033
+                  z limpo z+    0.0    0.133          0.800  0.067
+
+=== tipagem dos dias reais de 2017-2024 (fração por tipo) ===
+
+-- SP
+tipo                        dias  alta da composição  alta de volume  normal  queda da composição  queda de volume
+grupo                                                                                                             
+falha de registro             91               0.000           0.000   0.593                0.000            0.407
+Natal                          8               0.375           0.250   0.375                0.000            0.000
+1º de janeiro                  8               0.500           0.250   0.250                0.000            0.000
+Carnaval                      16               0.000           0.000   1.000                0.000            0.000
+jogo do Brasil                10               0.100           0.000   0.900                0.000            0.000
+dia seguinte ao jogo          10               0.000           0.000   1.000                0.000            0.000
+demais datas do calendário   115               0.052           0.026   0.922                0.000            0.000
+demais dias                 2664               0.001           0.002   0.990                0.002            0.005
+
+-- Brasil sem SP
+tipo                        dias  alta da composição  alta de volume  normal  queda de volume
+grupo                                                                                        
+falha de registro             21               0.000           0.000   0.286            0.714
+Natal                          8               0.750           0.000   0.250            0.000
+1º de janeiro                  8               0.500           0.500   0.000            0.000
+Carnaval                      16               0.125           0.000   0.875            0.000
+jogo do Brasil                10               0.200           0.000   0.800            0.000
+dia seguinte ao jogo          10               0.000           0.000   1.000            0.000
+demais datas do calendário   118               0.085           0.008   0.890            0.017
+demais dias                 2731               0.001           0.000   0.992            0.007
+
+
+=== 2025 (pós-hoc, NÃO é confirmação): fração dos 10 primeiros alertas por categoria ===
+
+-- SP | acaso p95 comportamento 0.3
+          par                   escore  falha  atraso  anoNovo  comportamento  outro    C1    C2
+       causal  volume: baseline causal    0.0     0.1      0.1            0.0    0.8            
+       causal               z original    0.0     0.0      0.0            0.2    0.8  True False
+       causal                  z limpo    0.0     0.0      0.1            0.2    0.7  True False
+       causal     z original (mediana)    0.0     0.1      0.1            0.3    0.5 False False
+       causal        z limpo (mediana)    0.0     0.1      0.1            0.1    0.7 False False
+retrospectivo              volume: STL    0.0     0.1      0.1            0.2    0.6            
+retrospectivo z original retrospectivo    0.0     0.0      0.0            0.3    0.7  True False
+retrospectivo    z limpo retrospectivo    0.0     0.0      0.1            0.3    0.6  True False
+
+-- MG | acaso p95 comportamento 0.3
+          par                   escore  falha  atraso  anoNovo  comportamento  outro           C1    C2
+       causal  volume: baseline causal    0.0     0.2      0.1            0.0    0.7                   
+       causal               z original    0.0     0.1      0.0            0.2    0.7         True False
+       causal                  z limpo    0.0     0.1      0.1            0.3    0.5         True False
+       causal     z original (mediana)    0.0     0.1      0.0            0.2    0.7         True False
+       causal        z limpo (mediana)    0.0     0.1      0.1            0.2    0.6         True False
+retrospectivo              volume: STL    0.0     0.0      0.1            0.0    0.9                   
+retrospectivo z original retrospectivo    0.0     0.0      0.1            0.3    0.6 não testável False
+retrospectivo    z limpo retrospectivo    0.0     0.0      0.1            0.3    0.6 não testável False
+
+-- RJ | acaso p95 comportamento 0.3
+          par                   escore  falha  atraso  anoNovo  comportamento  outro           C1    C2
+       causal  volume: baseline causal    0.0     0.1      0.1            0.3    0.5                   
+       causal               z original    0.0     0.1      0.1            0.0    0.8        False False
+       causal                  z limpo    0.0     0.2      0.1            0.0    0.7        False False
+       causal     z original (mediana)    0.0     0.1      0.1            0.1    0.7        False False
+       causal        z limpo (mediana)    0.0     0.3      0.1            0.0    0.6        False False
+retrospectivo              volume: STL    0.0     0.0      0.1            0.4    0.5                   
+retrospectivo z original retrospectivo    0.0     0.0      0.1            0.1    0.8 não testável False
+retrospectivo    z limpo retrospectivo    0.0     0.1      0.1            0.1    0.7 não testável False
+
+-- PR | acaso p95 comportamento 0.3
+          par                   escore  falha  atraso  anoNovo  comportamento  outro           C1    C2
+       causal  volume: baseline causal    0.0     0.1      0.1            0.1    0.7                   
+       causal               z original    0.0     0.1      0.0            0.2    0.7        False False
+       causal                  z limpo    0.0     0.2      0.0            0.2    0.6        False False
+       causal     z original (mediana)    0.0     0.2      0.0            0.2    0.6        False False
+       causal        z limpo (mediana)    0.0     0.2      0.0            0.2    0.6        False False
+retrospectivo              volume: STL    0.0     0.0      0.1            0.1    0.8                   
+retrospectivo z original retrospectivo    0.0     0.0      0.1            0.2    0.7 não testável False
+retrospectivo    z limpo retrospectivo    0.0     0.2      0.1            0.2    0.5 não testável False
+
+-- RS | acaso p95 comportamento 0.3
+          par                   escore  falha  atraso  anoNovo  comportamento  outro           C1    C2
+       causal  volume: baseline causal    0.0     0.1      0.1            0.3    0.5                   
+       causal               z original    0.0     0.0      0.0            0.1    0.9         True False
+       causal                  z limpo    0.0     0.0      0.1            0.0    0.9         True False
+       causal     z original (mediana)    0.0     0.0      0.0            0.0    1.0         True False
+       causal        z limpo (mediana)    0.0     0.0      0.1            0.0    0.9         True False
+retrospectivo              volume: STL    0.0     0.0      0.1            0.3    0.6                   
+retrospectivo z original retrospectivo    0.0     0.0      0.1            0.0    0.9 não testável False
+retrospectivo    z limpo retrospectivo    0.0     0.0      0.1            0.0    0.9 não testável False
+
+-- Brasil sem SP | acaso p95 comportamento 0.2
+          par                   escore  falha  atraso  anoNovo  comportamento  outro           C1    C2
+       causal  volume: baseline causal    0.0     0.0      0.1            0.2    0.7                   
+       causal               z original    0.0     0.1      0.1            0.2    0.6 não testável False
+       causal                  z limpo    0.0     0.2      0.1            0.2    0.5 não testável False
+       causal     z original (mediana)    0.0     0.1      0.1            0.1    0.7 não testável False
+       causal        z limpo (mediana)    0.0     0.2      0.1            0.1    0.6 não testável False
+retrospectivo              volume: STL    0.0     0.1      0.1            0.1    0.7                   
+retrospectivo z original retrospectivo    0.0     0.0      0.1            0.2    0.7         True False
+retrospectivo    z limpo retrospectivo    0.0     0.2      0.1            0.2    0.5        False False
+
+z limpo: valeria por unidade {'SP': False, 'Brasil sem SP': False} => nenhum
+
+z original: valeria por unidade {'SP': False, 'Brasil sem SP': False} => nenhum
+
+=== eco de janeiro: z nos dias 8, 15, 22 e 29/01 de 2017 a 2025 ===
+      unidade     escore  dias  zMedio  zMinimo  fracaoAbaixoDeMenos2  zMedio2025
+           SP z original    36   -1.53    -4.23                  0.31       -3.20
+           SP    z limpo    36    0.04    -1.59                  0.00       -0.86
+           MG z original    36   -1.30    -3.46                  0.36       -1.76
+           MG    z limpo    36   -0.22    -1.99                  0.00       -0.44
+           RJ z original    36   -1.06    -3.70                  0.19       -2.73
+           RJ    z limpo    36    0.23    -1.80                  0.00       -0.01
+           PR z original    36   -0.46    -3.28                  0.11       -1.21
+           PR    z limpo    36   -0.02    -2.32                  0.03       -0.01
+           RS z original    36   -0.50    -3.15                  0.08       -0.85
+           RS    z limpo    36    0.06    -2.30                  0.03        0.40
+Brasil sem SP z original    36   -2.27    -6.06                  0.53       -4.70
+Brasil sem SP    z limpo    36   -0.11    -2.79                  0.03       -0.12
+
+=== limiar fixo: dias por tipo e categoria (acréscimo, descritivo) ===
+
+-- SP
+categoria                      anoNovo  comportamento  falha  outro
+periodo   tipo                                                     
+2017-2024 alta da composição         4             10      0      3
+          alta de volume             2              5      0      5
+          queda da composição        0              0      0      5
+          queda de volume            0              1     37     13
+2025      alta de volume             1              0      0      0
+   2025: 2025-01-01 (alta de volume; anoNovo; z*=+2.9)
+
+-- Brasil sem SP
+categoria                     anoNovo  comportamento  falha  outro
+periodo   tipo                                                    
+2017-2024 alta da composição        4             20      0      2
+          alta de volume            4              1      0      1
+          queda de volume           0              7     15     15
+2025      alta da composição        1              2      0      0
+   2025: 2025-01-01 (alta da composição; anoNovo; z*=+7.9), 2025-03-03 (alta da composição; comportamento; z*=+3.4), 2025-03-04 (alta da composição; comportamento; z*=+3.5)

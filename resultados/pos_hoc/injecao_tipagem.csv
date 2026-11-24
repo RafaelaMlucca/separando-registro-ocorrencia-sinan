@@ -1,0 +1,130 @@
+unidade,grupo,tipo,dias,fracao
+SP,evento δ=0.25,normal,149,0.9933333333333333
+SP,evento δ=0.5,normal,146,0.9733333333333334
+SP,evento δ=1,alta da composição,45,0.3
+SP,evento δ=1,normal,104,0.6933333333333334
+SP,evento δ=2,alta da composição,124,0.8266666666666667
+SP,falha espalhada,normal,679,0.7494481236203091
+SP,falha espalhada,queda de volume,226,0.24944812362030905
+SP,falha concentrada,normal,853,0.957351290684624
+SP,normal,alta da composição,108,0.0010992590179952774
+SP,normal,alta de volume,180,0.001832098363325462
+SP,normal,normal,97176,0.9890888364139728
+SP,normal,queda da composição,189,0.0019237032814917352
+SP,normal,queda de volume,595,0.0060561029232147215
+SP,falha concentrada,queda de volume,38,0.04264870931537598
+SP,evento δ=2,alta de volume,9,0.06
+SP,falha espalhada,queda da composição,1,0.0011037527593818985
+SP,evento δ=2,normal,17,0.11333333333333333
+SP,evento δ=0.5,alta da composição,4,0.02666666666666667
+SP,evento δ=1,alta de volume,1,0.006666666666666667
+SP,evento δ=0.25,alta da composição,1,0.006666666666666667
+MG,evento δ=0.25,normal,149,0.9933333333333333
+MG,evento δ=0.5,normal,149,0.9933333333333333
+MG,evento δ=1,normal,129,0.86
+MG,evento δ=2,alta da composição,55,0.36666666666666664
+MG,evento δ=2,normal,70,0.4666666666666667
+MG,falha espalhada,normal,807,0.8621794871794872
+MG,falha espalhada,queda de volume,123,0.13141025641025642
+MG,falha concentrada,normal,898,0.9857299670691547
+MG,falha concentrada,queda de volume,8,0.008781558726673985
+MG,normal,alta da composição,184,0.0018239130865763961
+MG,normal,alta de volume,157,0.0015562736662635553
+MG,normal,normal,99570,0.9869947066870205
+MG,normal,queda da composição,215,0.0021312027913800284
+MG,normal,queda de volume,754,0.007474078626514146
+MG,evento δ=1,alta da composição,19,0.12666666666666668
+MG,evento δ=2,alta de volume,25,0.16666666666666666
+MG,evento δ=1,alta de volume,2,0.013333333333333334
+MG,falha espalhada,alta da composição,3,0.003205128205128205
+MG,falha espalhada,queda da composição,3,0.003205128205128205
+MG,normal,sem escore,2,1.9825142245395612e-05
+MG,evento δ=0.25,alta da composição,1,0.006666666666666667
+MG,evento δ=0.5,alta da composição,1,0.006666666666666667
+MG,falha concentrada,queda da composição,1,0.0010976948408342481
+MG,falha concentrada,alta da composição,4,0.0043907793633369925
+RJ,evento δ=0.25,normal,148,0.9866666666666667
+RJ,evento δ=0.5,normal,147,0.98
+RJ,evento δ=1,normal,146,0.9733333333333334
+RJ,evento δ=2,normal,115,0.7666666666666667
+RJ,falha espalhada,normal,724,0.8098434004474273
+RJ,falha espalhada,queda de volume,167,0.18680089485458612
+RJ,falha concentrada,normal,847,0.9176598049837487
+RJ,normal,alta da composição,116,0.0011528523156430132
+RJ,normal,alta de volume,90,0.0008944543828264759
+RJ,normal,normal,99655,0.9904094613396939
+RJ,normal,queda da composição,16,0.0001590141125024846
+RJ,normal,queda de volume,743,0.007384217849334128
+RJ,evento δ=2,alta da composição,31,0.20666666666666667
+RJ,falha concentrada,queda de volume,76,0.08234019501625135
+RJ,evento δ=2,alta de volume,4,0.02666666666666667
+RJ,evento δ=1,alta da composição,3,0.02
+RJ,evento δ=1,alta de volume,1,0.006666666666666667
+RJ,evento δ=0.25,queda de volume,1,0.006666666666666667
+RJ,falha espalhada,sem escore,2,0.0022371364653243847
+RJ,evento δ=0.25,alta da composição,1,0.006666666666666667
+RJ,evento δ=0.5,alta da composição,2,0.013333333333333334
+RJ,evento δ=0.5,alta de volume,1,0.006666666666666667
+RJ,falha espalhada,alta da composição,1,0.0011185682326621924
+PR,evento δ=0.25,normal,149,0.9933333333333333
+PR,evento δ=0.5,normal,149,0.9933333333333333
+PR,evento δ=1,normal,144,0.96
+PR,evento δ=2,alta de volume,14,0.09333333333333334
+PR,evento δ=2,normal,104,0.6933333333333334
+PR,falha espalhada,normal,790,0.8738938053097345
+PR,falha espalhada,queda de volume,112,0.12389380530973451
+PR,falha concentrada,normal,900,0.9771986970684039
+PR,falha concentrada,queda de volume,16,0.01737242128121607
+PR,normal,alta da composição,82,0.0008143565093899278
+PR,normal,alta de volume,40,0.0003972470777511843
+PR,normal,normal,99721,0.9903468960106462
+PR,normal,queda da composição,207,0.0020557536273623786
+PR,normal,queda de volume,643,0.0063857467748502875
+PR,evento δ=1,alta da composição,2,0.013333333333333334
+PR,falha espalhada,queda da composição,2,0.0022123893805309734
+PR,evento δ=2,alta da composição,32,0.21333333333333335
+PR,evento δ=1,alta de volume,4,0.02666666666666667
+PR,falha concentrada,queda da composição,3,0.003257328990228013
+PR,evento δ=0.5,alta da composição,1,0.006666666666666667
+PR,falha concentrada,alta de volume,2,0.002171552660152009
+PR,evento δ=0.25,alta da composição,1,0.006666666666666667
+RS,evento δ=0.25,normal,149,0.9933333333333333
+RS,evento δ=0.5,normal,147,0.98
+RS,evento δ=1,normal,144,0.96
+RS,evento δ=2,normal,133,0.8866666666666667
+RS,falha espalhada,normal,910,0.948905109489051
+RS,falha espalhada,queda de volume,49,0.051094890510948905
+RS,falha concentrada,normal,899,0.9977802441731409
+RS,normal,alta da composição,145,0.0014507689075209862
+RS,normal,normal,99207,0.9925960759202377
+RS,normal,queda da composição,146,0.0014607742103314757
+RS,normal,queda de volume,447,0.004472370356288833
+RS,evento δ=1,alta de volume,2,0.013333333333333334
+RS,evento δ=2,alta da composição,12,0.08
+RS,evento δ=1,alta da composição,4,0.02666666666666667
+RS,evento δ=2,alta de volume,5,0.03333333333333333
+RS,normal,alta de volume,2,2.001060562097912e-05
+RS,evento δ=0.5,alta da composição,3,0.02
+RS,falha concentrada,queda da composição,1,0.0011098779134295228
+RS,falha concentrada,queda de volume,1,0.0011098779134295228
+RS,evento δ=0.25,queda de volume,1,0.006666666666666667
+Brasil sem SP,evento δ=0.25,normal,144,0.96
+Brasil sem SP,evento δ=0.5,alta da composição,27,0.18
+Brasil sem SP,evento δ=0.5,normal,121,0.8066666666666666
+Brasil sem SP,evento δ=1,alta da composição,95,0.6333333333333333
+Brasil sem SP,evento δ=1,alta de volume,13,0.08666666666666667
+Brasil sem SP,evento δ=2,alta da composição,150,1.0
+Brasil sem SP,falha espalhada,normal,553,0.6030534351145038
+Brasil sem SP,falha espalhada,queda de volume,363,0.39585605234460197
+Brasil sem SP,falha concentrada,normal,941,0.9822546972860126
+Brasil sem SP,normal,alta da composição,79,0.000784968352858179
+Brasil sem SP,normal,alta de volume,48,0.000476942796673324
+Brasil sem SP,normal,normal,99822,0.9918621635317614
+Brasil sem SP,normal,queda de volume,667,0.006627517612106398
+Brasil sem SP,normal,queda da composição,25,0.0002484077066006896
+Brasil sem SP,evento δ=0.25,alta da composição,5,0.03333333333333333
+Brasil sem SP,evento δ=1,normal,42,0.28
+Brasil sem SP,falha concentrada,queda de volume,17,0.017745302713987474
+Brasil sem SP,evento δ=0.25,alta de volume,1,0.006666666666666667
+Brasil sem SP,evento δ=0.5,alta de volume,2,0.013333333333333334
+Brasil sem SP,falha espalhada,queda da composição,1,0.0010905125408942203

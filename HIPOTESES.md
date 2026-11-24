@@ -171,9 +171,38 @@ Avaliação: distribuição dos tipos atribuídos aos dias de evento injetado (p
 - 2025: mesma seleção de 10 alertas e mesmos critérios C1 e C2, reportados como "o que teria acontecido". **Não é confirmação.**
 - Eco real: z médio nos 4 mesmos dias da semana seguintes ao Natal e ao Ano Novo (2017–2025), z original × z limpo.
 
+**Acréscimo de 23/11/2026, depois de ver os resultados acima (alertas com limiar fixo).** Os 10 primeiros alertas de 2025 do z limpo têm 2 ou 3 dias com |z| alto (Ano Novo, Carnaval) e o resto com |z| entre 2,2 e 2,9, que é o que o acaso produz em 271 dias. A lista de tamanho fixo obriga a completar os 10 com ruído. Por isso se acrescenta a contagem dos dias com tipo "alta da composição" (z*_C ≥ 3, mesma tipagem e mesmo limiar definidos acima, sem ajuste) por categoria do dia, em 2017–2024 e em 2025, para SP e Brasil sem SP. É descritivo e foi motivado pelos dados.
+
 ### Conferência de números do artigo que estavam fora do repositório
 
 `scripts/revisao_copa_pandemia.py` refaz o modelo da Copa do notebook 05 sem os dias de falha e a posição do efeito entre os placebos, e conta os municípios notificantes de SP antes e durante 16/03–31/05/2020. Se os números diferirem dos que estão no rascunho do artigo, valem os do script.
+
+### Resultado (23/11/2026; exploratório e pós-hoc)
+
+Tabelas e saídas completas em `resultados/pos_hoc/`.
+
+**Anomalias injetadas** (50 réplicas por unidade: 150 eventos por intensidade e 150 semanas de cada tipo de falha; limiar com 1% de falso alarme).
+
+- **A composição não enxerga as falhas.** O z limpo alertou em 0,5% a 1,4% dos dias de falha injetada, espalhada ou concentrada, o mesmo que em dias normais. Os detectores de volume alertaram em 5% a 37% dos dias de falha espalhada. A log-odds crua alertou em cerca de 3%, o triplo do nominal.
+- **A composição detecta melhor os eventos, mas só os fortes.** Com +100% de casos com álcool (ordem de grandeza do Natal), o z limpo detectou 46% dos eventos em SP e 85% no conjunto, contra 3% e 32% do baseline de volume. Com +25% (ordem dos feriados comuns), detectou 3% e 9%. Nos estados com 14 a 24 casos classificados por dia, detectou de 7% a 20% dos eventos de +100%.
+- **O eco reproduz a falha de 2025.** Depois de um evento de +200% não informado, o z original e o z limpo alertaram em 12% (SP) e 26%–32% (conjunto) dos mesmos dias da semana das 4 semanas seguintes. Com a mediana no lugar da soma, o eco caiu para 2%–4%; com a data informada, para 1%–3%. O recall de eventos não mudou com a mediana.
+- **Tamanho das falhas injetadas.** A falha espalhada tirou de 27% a 36% do volume da semana; a concentrada, de 2% (RS) a 28% (RJ). São mais brandas que as falhas reais de SP (−57%).
+- **Tipagem.** 98,7% a 99,3% dos dias normais ficaram como normais. Os eventos de +200% foram tipados como alta da composição em 83% (SP) e 100% (conjunto) dos casos. Só 25% (SP) e 40% (conjunto) dos dias de falha espalhada passaram o limiar de queda de volume, mas quase nenhum (≤ 0,3%) foi tipado como mudança de composição.
+
+**Dados reais.**
+
+- **Eco de janeiro.** Nos dias 8, 15, 22 e 29/01 de 2017 a 2025, o z original teve média de −1,5 (SP) e −2,3 (conjunto), com 31% e 53% dos dias abaixo de −2. Com o z limpo, a média foi 0,0 e −0,1, com 0% e 3% abaixo de −2.
+- **2017–2024.** O z limpo continuou sem alertas em falhas em SP e no conjunto. A fração em datas festivas foi de 47% em SP (53% com o z original) e de 80% no conjunto (60% com o original).
+- **2025: a correção não muda o veredito.** Com o z limpo, a fração dos 10 primeiros alertas em datas festivas foi de 20%–30% em SP (acaso: até 30%) e 20% no conjunto (acaso: até 20%). O critério C2 continuaria sem valer. O diagnóstico de 12/11 explicava os falsos alertas de janeiro, mas não bastava para fazer o critério valer: sem o eco, os 10 primeiros lugares têm o 1º de janeiro, o Carnaval e dias com |z| entre 2,2 e 2,9. Os eventos do período (feriados comuns e Carnaval) estão na faixa em que o recall medido na injeção é de 3% a 35%.
+- **Limiar fixo (acréscimo).** Em 2017–2024, dos dias tipados como alta da composição, 14 de 17 em SP e 24 de 26 no conjunto estão em datas festivas ou no Ano Novo, e nenhum em semana de falha. Em 2025, o conjunto teve 3 dias (1º/01 e os dois de Carnaval) e SP nenhum.
+
+**Conferência de números.**
+
+- **Copa.** O rascunho do artigo dizia que, sem as semanas de falha, o efeito do dia de jogo caía de +33% para +20%. Esse número vem da regra antiga do notebook 01 (queda de casos, 18 semanas), que é circular. Com a regra de cobertura deste documento (13 semanas), o efeito é +25% (IC 95% +14% a +38%); a véspera fica em +17% e o dia seguinte em +21%. Vale o número da regra de cobertura.
+- **Placebos da Copa.** Nenhum dos 11 placebos teve efeito maior que o real (p por posição = 0,083, o menor possível com 11); 2 ou 3 dos 11 tiveram p < 0,05.
+- **Pandemia.** Os municípios notificantes por semana caíram de 134,3 para 117,6 (−12,4%), como estava no rascunho.
+
+**Leitura.** A parte do método que trata do registro tem agora duas evidências independentes: a H2 replicada e a injeção com verdade conhecida. A parte do comportamento continua sem confirmação fora da amostra. A injeção mostra por quê: a confirmação de 2025 pedia que eventos fracos dominassem uma lista de tamanho fixo, o que o escore não consegue fazer nem quando funciona. Uma nova confirmação precisa de eventos fortes (Natal de 2025, Copa de 2026) e de um critério com limiar fixo.
 
 ## Compromisso
 

@@ -1,0 +1,49 @@
+unidade,par,escore,falha,atraso,anoNovo,comportamento,outro,nuloP95comportamento,C1,C2
+SP,causal,volume: baseline causal,0.0,0.1,0.1,0.0,0.8,0.3,,
+SP,causal,z original,0.0,0.0,0.0,0.2,0.8,0.3,True,False
+SP,causal,z limpo,0.0,0.0,0.1,0.2,0.7,0.3,True,False
+SP,causal,z original (mediana),0.0,0.1,0.1,0.3,0.5,0.3,False,False
+SP,causal,z limpo (mediana),0.0,0.1,0.1,0.1,0.7,0.3,False,False
+SP,retrospectivo,volume: STL,0.0,0.1,0.1,0.2,0.6,0.3,,
+SP,retrospectivo,z original retrospectivo,0.0,0.0,0.0,0.3,0.7,0.3,True,False
+SP,retrospectivo,z limpo retrospectivo,0.0,0.0,0.1,0.3,0.6,0.3,True,False
+MG,causal,volume: baseline causal,0.0,0.2,0.1,0.0,0.7,0.3,,
+MG,causal,z original,0.0,0.1,0.0,0.2,0.7,0.3,True,False
+MG,causal,z limpo,0.0,0.1,0.1,0.3,0.5,0.3,True,False
+MG,causal,z original (mediana),0.0,0.1,0.0,0.2,0.7,0.3,True,False
+MG,causal,z limpo (mediana),0.0,0.1,0.1,0.2,0.6,0.3,True,False
+MG,retrospectivo,volume: STL,0.0,0.0,0.1,0.0,0.9,0.3,,
+MG,retrospectivo,z original retrospectivo,0.0,0.0,0.1,0.3,0.6,0.3,não testável,False
+MG,retrospectivo,z limpo retrospectivo,0.0,0.0,0.1,0.3,0.6,0.3,não testável,False
+RJ,causal,volume: baseline causal,0.0,0.1,0.1,0.3,0.5,0.3,,
+RJ,causal,z original,0.0,0.1,0.1,0.0,0.8,0.3,False,False
+RJ,causal,z limpo,0.0,0.2,0.1,0.0,0.7,0.3,False,False
+RJ,causal,z original (mediana),0.0,0.1,0.1,0.1,0.7,0.3,False,False
+RJ,causal,z limpo (mediana),0.0,0.3,0.1,0.0,0.6,0.3,False,False
+RJ,retrospectivo,volume: STL,0.0,0.0,0.1,0.4,0.5,0.3,,
+RJ,retrospectivo,z original retrospectivo,0.0,0.0,0.1,0.1,0.8,0.3,não testável,False
+RJ,retrospectivo,z limpo retrospectivo,0.0,0.1,0.1,0.1,0.7,0.3,não testável,False
+PR,causal,volume: baseline causal,0.0,0.1,0.1,0.1,0.7,0.3,,
+PR,causal,z original,0.0,0.1,0.0,0.2,0.7,0.3,False,False
+PR,causal,z limpo,0.0,0.2,0.0,0.2,0.6,0.3,False,False
+PR,causal,z original (mediana),0.0,0.2,0.0,0.2,0.6,0.3,False,False
+PR,causal,z limpo (mediana),0.0,0.2,0.0,0.2,0.6,0.3,False,False
+PR,retrospectivo,volume: STL,0.0,0.0,0.1,0.1,0.8,0.3,,
+PR,retrospectivo,z original retrospectivo,0.0,0.0,0.1,0.2,0.7,0.3,não testável,False
+PR,retrospectivo,z limpo retrospectivo,0.0,0.2,0.1,0.2,0.5,0.3,não testável,False
+RS,causal,volume: baseline causal,0.0,0.1,0.1,0.3,0.5,0.3,,
+RS,causal,z original,0.0,0.0,0.0,0.1,0.9,0.3,True,False
+RS,causal,z limpo,0.0,0.0,0.1,0.0,0.9,0.3,True,False
+RS,causal,z original (mediana),0.0,0.0,0.0,0.0,1.0,0.3,True,False
+RS,causal,z limpo (mediana),0.0,0.0,0.1,0.0,0.9,0.3,True,False
+RS,retrospectivo,volume: STL,0.0,0.0,0.1,0.3,0.6,0.3,,
+RS,retrospectivo,z original retrospectivo,0.0,0.0,0.1,0.0,0.9,0.3,não testável,False
+RS,retrospectivo,z limpo retrospectivo,0.0,0.0,0.1,0.0,0.9,0.3,não testável,False
+Brasil sem SP,causal,volume: baseline causal,0.0,0.0,0.1,0.2,0.7,0.2,,
+Brasil sem SP,causal,z original,0.0,0.1,0.1,0.2,0.6,0.2,não testável,False
+Brasil sem SP,causal,z limpo,0.0,0.2,0.1,0.2,0.5,0.2,não testável,False
+Brasil sem SP,causal,z original (mediana),0.0,0.1,0.1,0.1,0.7,0.2,não testável,False
+Brasil sem SP,causal,z limpo (mediana),0.0,0.2,0.1,0.1,0.6,0.2,não testável,False
+Brasil sem SP,retrospectivo,volume: STL,0.0,0.1,0.1,0.1,0.7,0.2,,
+Brasil sem SP,retrospectivo,z original retrospectivo,0.0,0.0,0.1,0.2,0.7,0.2,True,False
+Brasil sem SP,retrospectivo,z limpo retrospectivo,0.0,0.2,0.1,0.2,0.5,0.2,False,False
