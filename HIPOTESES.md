@@ -395,6 +395,80 @@ Foram lidos 15 arquivos, com 5.270.703 registros e nenhum marcado como apagado. 
 
 **O que muda.** Só redação, como previsto: no artigo e no README, os 20 dias passam a ser "sem notificações em 26 das 27 UFs", os dois achados passam a ser dos arquivos do DATASUS e não só da consolidação, e a data de digitação entra nos trabalhos futuros. Fica registrada uma limitação nova: as etapas que usam 2025 rodaram com uma versão preliminar anterior à atual. Nenhuma série foi recalculada.
 
+## Etapa 8: revisão do artigo — pressupostos da avaliação, Copa por edição e detectores sobre a série corrigida (25/11/2026, antes de rodar)
+
+**Motivo.** Uma leitura crítica do artigo, feita em 25/11/2026, apontou afirmações mais fortes que a evidência e partes da avaliação que embutem os pressupostos do método. Esta etapa faz as análises que faltam para sustentar ou moderar essas afirmações. **O método da etapa 7 não muda**: `scripts/painel.py` e os parâmetros congelados ficam como estão, e o código novo vai em arquivos novos.
+
+**O que já foi visto antes de escrever isto.** Todos os resultados das etapas 1 a 7, inclusive o efeito agregado da Copa na série corrigida de SP (+33% → +18%; de 2016 em diante, +35% → +17%), a série corrigida de cada unidade e, no desenvolvimento de 24/11, as falhas reais de SP por município. Não foi visto: o efeito da Copa por edição em nenhuma das duas séries pelo modelo da etapa 7 (existe `resultados/copa_por_jogo.csv`, da etapa 1, que não reli); nenhum detector de volume aplicado à série corrigida; nenhuma injeção dos tipos novos abaixo; nenhum resultado do conjunto das 22 UFs fora dos cinco estados.
+
+Scripts: `scripts/revisao_injecao.py` (R1 e R3), `scripts/revisao_real.py` (R2, R4 e R5) e `scripts/detectores_corrigida.py` (R6). Saídas em `resultados/revisao/`. Tudo roda uma vez; o que não der o previsto fica relatado.
+
+### R1. O pressuposto da camada 3, posto à prova
+
+Na etapa 7, toda falha injetada apagava o recorte e o controle na mesma proporção, que é o que a camada 3 supõe. Quatro tipos novos quebram esse pressuposto. Mesmo desenho de blocos da etapa 7 (blocos de 9 semanas em 2018–2024, anomalia começando numa das 4 primeiras semanas, só em semanas sem falha real), 24 blocos por réplica (6 de cada tipo), 50 réplicas por unidade, nas seis unidades. Só a série sem correção e a das três camadas.
+
+- **(a) Queda real só no recorte, 4 semanas.** Cada notificação do recorte com *ocorrência* nas 4 semanas some com probabilidade 0,5. O controle não muda. A queda é de comportamento: a verdade é a série depois da retirada. Medida: **fração da queda reposta** = (corrigido − verdade) ÷ casos retirados, no total da janela. Ideal: 0.
+- **(b) Queda só no controle, 4 semanas.** Cada ficha do controle com *notificação* nas 4 semanas some com probabilidade 0,5. O recorte não muda, e a verdade é a série real. Medida: **excesso** = corrigido ÷ verdade − 1 na janela. Ideal: 0.
+- **(c) Perda desigual, recorte mais atingido.** Por 4 semanas (data de notificação), o recorte perde cada notificação com probabilidade 0,5 e o controle com 0,25. Verdade: a série real. Medida: erro do total da janela e viés.
+- **(d) Perda desigual, controle mais atingido.** O inverso: recorte 0,25, controle 0,5.
+
+Previsões, escritas antes:
+
+- **R1a.** A fração reposta fica em até 10% em todas as unidades: o método não apaga uma queda real que é só do recorte. (É quase por construção, porque a camada 3 não olha o recorte; o que pode repor é o painel de municípios, que usa recorte e controle somados.)
+- **R1b.** O método infla o recorte: excesso de +50% ou mais onde o controle é grande o bastante para abrir episódio (SP, MG e conjunto), e menor no PR e no RS. Este não é um teste que o método possa passar; ele mede o custo do pressuposto.
+- **R1c e R1d.** O erro depois da correção fica perto do que a aritmética dá: cerca de 33% para menos em (c) (0,5 ÷ 0,75) e cerca de 50% para mais em (d) (0,75 ÷ 0,5), onde a camada 3 abrir episódio.
+
+Fica registrado, sem rodar nada, o caso que nenhuma injeção distingue: uma queda real que atinja recorte e controle na mesma proporção por até 12 semanas é, nos dados, idêntica à falha "geral de 4 semanas", e o método a repõe com o mesmo erro medido para essa falha.
+
+### R2. A distorção nas semanas normais, com todas as semanas (descritivo)
+
+O critério P2 mede a distorção em semanas dos blocos sem anomalia **e** sem falha real, e "falha real" ali é definida pelo próprio método (correção acima de 5%, dia de lacuna ou regra de cobertura). Uma correção indevida nos dados reais não entra em P2. A partir de `resultados/painel/real_semanas.csv`, sem rodar o método de novo, calculo por unidade, em 2018–2024: a média de |corrigido − observado| ÷ observado em todas as semanas; a mesma média nas semanas com completude estimada de pelo menos 90%; e a fração das semanas com correção acima de 1% e acima de 5%. É um teto: quanto a série mudaria se todas as correções dos dados reais fossem indevidas.
+
+### R3. O resto do país como unidade independente (descritivo)
+
+"Brasil sem SP" contém MG, RJ, PR e RS. Para ter uma unidade de replicação que não repete as outras, formo o **resto do país**: as UFs do conjunto menos esses quatro estados (mesma regra de inclusão do conjunto). Mesma injeção da etapa 7 (`painel_injecao.rodarUnidade`, 50 réplicas, 2018–2024, semente 20261125), parâmetros congelados. Relato o erro por método, a distorção e o que P1 a P3 dariam. **Não altera o veredito dos critérios congelados**, que nomeavam outras unidades. Previsão: pelo volume, entre MG e o conjunto, os três valeriam.
+
+### R4. O efeito da Copa por edição (SP)
+
+O artigo explica a queda de +33% para +18% pela lacuna de 1 a 10/11/2022, que derruba a média de novembro. Dos cinco jogos de 2022, só dois foram em novembro (24 e 28/11); três foram em dezembro (2, 5 e 9/12). Se a explicação está certa, a mudança deve vir desses dois jogos.
+
+Mesmo modelo da etapa 7 (Poisson, efeitos fixos de dia da semana e de ano-mês, feriados, véspera e dia seguinte em comum, erros HAC com 14 defasagens), com o termo do dia de jogo aberto em quatro: **2014** (7 jogos), **2018** (5), **novembro de 2022** (2) e **dezembro de 2022** (3). Séries: observada e corrigida, 2011–2024, todos os dias. Mais três ajustes do modelo agregado: (i) sem novembro e dezembro de 2022 (12 jogos), nas duas séries; (ii) só 2016–2024, com o termo aberto em 2018, novembro de 2022 e dezembro de 2022; (iii) os placebos de 23/11 (datas deslocadas em múltiplos de 364 dias) refeitos na série corrigida, com o p por posição.
+
+Previsões, se a explicação do artigo está certa:
+
+- **R4a.** Os efeitos de 2014 e de 2018 mudam menos de 3 pontos percentuais entre a série observada e a corrigida.
+- **R4b.** O efeito dos jogos de novembro de 2022 cai mais de 20 pontos.
+- **R4c.** O efeito dos jogos de dezembro de 2022 muda menos de 5 pontos.
+- **R4d.** Sem novembro e dezembro de 2022, o efeito agregado é quase o mesmo nas duas séries (diferença de menos de 3 pontos).
+
+Se R4a, R4c ou R4d não valerem, a explicação do artigo está incompleta e será reescrita com o que aparecer. Em qualquer caso, a frase "cai pela metade" sai do artigo se os intervalos das duas séries se sobrepuserem, como já se sobrepõem no modelo agregado.
+
+### R5. O diagnóstico das falhas de SP, em script (descritivo)
+
+A Seção 6.1 do artigo cita números que vieram de um exame interativo de 24/11 e não saem de nenhum script: a queda "entre 30% e 65%" de capital, municípios grandes e pequenos nas falhas de 2019 e 2020; a razão do controle e do recorte em 2019; e o exemplo de um município que passou de 20–30 para 2–5 notificações por semana. O script refaz as três contas, e os números do artigo passam a ser os do script:
+
+- por semana dos dois episódios (11/11 a 15/12/2019 e 12/10 a 29/11/2020) e por grupo de município notificante (capital; demais municípios com mediana de pelo menos 5 notificações de adultas por semana nas 13 semanas anteriores ao episódio; os outros), a razão entre as notificações da semana e a mediana das 13 semanas anteriores ao episódio, para o recorte e para o controle;
+- os cinco municípios com maior déficit somado na camada 2 em 2018–2024, com a mediana semanal de notificações antes e durante as semanas em que ficaram marcados em baixa.
+
+### R6. Detectores de anomalia sobre a série observada e sobre a corrigida
+
+A etapa 1 comparou detectores de volume em SP, com as redes treinadas em 2011–2015, período em que a data de ocorrência da base é a de notificação. Esta análise refaz a comparação de 2016 em diante e pergunta o que a correção muda para quem aplica um detector à série.
+
+- **Unidades:** SP e Brasil sem SP. **Séries:** total diário por data de ocorrência, observado e corrigido (três camadas, congelado). Tudo de 01/01/2016 em diante. **Avaliação:** 2019–2024.
+- **Detectores (7):** baseline sazonal causal (|log1p do dia − mediana do log1p dos mesmos dias da semana nas 4 semanas anteriores|); STL robusta (período 7); Matrix Profile com janela de 7 dias, sem normalização e z-normalizado, escore no dia central; MLP, LSTM e TCN. As redes têm as arquiteturas e os hiperparâmetros do notebook 03, sem ajuste: entrada de 28 dias (log1p menos a mediana da janela) mais o dia da semana do dia previsto, erro quadrático, Adam (10⁻³), lotes de 128, parada depois de 15 épocas sem melhora, 3 sementes. O Matrix Profile é calculado por força bruta em numpy (o `stumpy` não está instalado neste ambiente), com a zona de exclusão padrão do `stumpy` (2 dias) e a mesma convenção para janelas constantes.
+- **Treino com origem móvel.** Para cada ano avaliado Y, de 2019 a 2024: treino até o fim de Y−2, validação (parada antecipada) em Y−1, escore em Y. As redes da série observada treinam na observada, e as da corrigida, na corrigida. O escore é o erro de previsão menos a mediana do erro no treino, em módulo, dividido pela MAD do erro no treino; o escore de cada arquitetura é a média das três sementes.
+- **Dados reais (descritivo).** Os 30 primeiros alertas de 2019–2024 de cada detector em cada série (exclusão de ±3 dias), por categoria, nesta ordem: semana da regra de cobertura (rótulo das etapas anteriores, que não depende do método); outra semana com completude estimada abaixo de 90% (rótulo do próprio método; circular para a série corrigida, e por isso separado); até ±1 dia de data do calendário ou de jogo; outro.
+- **Injeção (verdade conhecida).** 30 réplicas por unidade com os oito tipos da etapa 7 (mesmas funções e mesmo desenho de blocos, de 2019 em diante). As redes não são retreinadas nas réplicas. Em cada réplica e série, o limiar de cada detector é o percentil 99 do escore nos dias normais (blocos sem anomalia, fora das datas do calendário e dos jogos, fora das semanas de falha real). Medidas: **alerta em falhas**, a fração dos dias das janelas de falha acima do limiar, por tipo e nos sete tipos somados (para quem procura comportamento, o ideal é 1%); e **recall do evento**, a fração dos dias de evento injetado (+100% de casos com álcool) acima do limiar.
+
+Previsões, por unidade:
+
+- **D1.** Em pelo menos 5 dos 7 detectores, o alerta em falhas na série corrigida é no máximo a metade do alerta na série observada.
+- **D2.** Em pelo menos 5 dos 7 detectores, o recall do evento na série corrigida não é menor que o da observada em mais de 2 pontos percentuais.
+- **D3.** Nos dados reais, em pelo menos 5 dos 7 detectores, os alertas em semanas da regra de cobertura diminuem da série observada para a corrigida, e os alertas no calendário não diminuem.
+- **D4 (sem critério).** Como na etapa 1, as redes não ganham do baseline sazonal causal, nem no recall do evento nem nos alertas no calendário.
+
+SP é a unidade em que a correção foi desenvolvida; nela o resultado é descritivo. O conjunto ficou fora do desenvolvimento da correção. Os detectores não têm nenhum parâmetro escolhido aqui.
+
 ## Compromisso
 
 Os resultados da replicação serão reportados qualquer que seja o resultado. Qualquer mudança nestas regras depois de olhar os dados de replicação será registrada aqui, com data e motivo.
