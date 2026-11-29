@@ -1,0 +1,63 @@
+Brasil sem SP: redes treinadas na série observada (520 s)
+Brasil sem SP: redes treinadas na série corrigida (1004 s)
+                         epocas  mseValidacao
+serie     arquitetura                        
+corrigida LSTM          77.0000        0.0182
+          MLP           39.7222        0.0185
+          TCN           52.2778        0.0184
+observada LSTM         105.0000        0.0239
+          MLP           41.5000        0.0261
+          TCN           51.3333        0.0247
+
+=== Brasil sem SP: categoria dos 30 primeiros alertas de 2019-2024 (dias em cada categoria: semana da regra de cobertura: 21, outra semana com completude < 0,9: 14, calendário ou jogo (±1 dia): 300, outro: 1857) ===
+categoria                       semana da regra de cobertura           outra semana com completude < 0,9           calendário ou jogo (±1 dia)               outro          
+serie                                              observada corrigida                         observada corrigida                   observada corrigida observada corrigida
+detector                                                                                                                                                                    
+baseline sazonal causal                                  3.0       0.0                               2.0       0.0                        13.0      15.0      12.0      15.0
+STL                                                      3.0       0.0                               2.0       0.0                        16.0      19.0       9.0      11.0
+Matrix Profile sem normalização                          4.0       0.0                               2.0       0.0                         8.0      10.0      16.0      20.0
+Matrix Profile z-normalizado                             2.0       0.0                               0.0       0.0                        10.0      10.0      18.0      20.0
+MLP                                                      3.0       0.0                               2.0       0.0                        17.0      15.0       8.0      15.0
+LSTM                                                     4.0       0.0                               2.0       0.0                        16.0      17.0       8.0      13.0
+TCN                                                      3.0       0.0                               2.0       1.0                        15.0      15.0      10.0      14.0
+Brasil sem SP: 5 réplicas (1021 s)
+Brasil sem SP: 10 réplicas (1034 s)
+Brasil sem SP: 15 réplicas (1047 s)
+Brasil sem SP: 20 réplicas (1061 s)
+Brasil sem SP: 25 réplicas (1074 s)
+Brasil sem SP: 30 réplicas (1087 s)
+
+=== Brasil sem SP: fração dos dias acima do limiar de 1% de falso alarme (30 réplicas) ===
+medida                                    alerta em falhas                                                                                                recall do evento alerta em dias normais
+nivel                                      lacuna de datas  geral espalhada de 4 semanas geral de 4 semanas espalhada parcial concentrada falhas visíveis           evento                 normal
+detector                        serie                                                                                                                                                            
+baseline sazonal causal         observada            0.962  0.058                  0.258              0.285     0.316   0.030       0.022           0.290            0.100                  0.011
+                                corrigida            0.000  0.047                  0.052              0.054     0.075   0.058       0.021           0.046            0.500                  0.011
+STL                             observada            0.934  0.070                  0.067              0.063     0.414   0.044       0.022           0.173            0.622                  0.011
+                                corrigida            0.002  0.024                  0.041              0.037     0.066   0.033       0.017           0.034            0.628                  0.011
+Matrix Profile sem normalização observada            0.936  0.034                  0.177              0.136     0.127   0.021       0.010           0.199            0.067                  0.011
+                                corrigida            0.008  0.031                  0.059              0.052     0.062   0.028       0.005           0.042            0.089                  0.011
+Matrix Profile z-normalizado    observada            0.114  0.006                  0.086              0.056     0.018   0.008       0.013           0.056            0.100                  0.011
+                                corrigida            0.003  0.022                  0.050              0.038     0.050   0.020       0.015           0.034            0.067                  0.011
+MLP                             observada            0.760  0.060                  0.179              0.156     0.255   0.033       0.019           0.204            0.444                  0.011
+                                corrigida            0.003  0.045                  0.056              0.046     0.066   0.044       0.014           0.043            0.656                  0.011
+LSTM                            observada            0.757  0.054                  0.181              0.167     0.251   0.035       0.017           0.205            0.444                  0.011
+                                corrigida            0.003  0.035                  0.050              0.048     0.071   0.037       0.016           0.041            0.694                  0.011
+TCN                             observada            0.793  0.079                  0.255              0.233     0.337   0.051       0.023           0.261            0.572                  0.011
+                                corrigida            0.003  0.046                  0.049              0.049     0.062   0.054       0.014           0.043            0.611                  0.011
+
+=== Brasil sem SP: previsões D1 a D3 por detector ===
+                                 falhasObservada  falhasCorrigida     D1  eventoObservada  eventoCorrigida     D2  coberturaObservada  coberturaCorrigida  calendarioObservada  calendarioCorrigida     D3
+detector                                                                                                                                                                                                  
+baseline sazonal causal                    0.290            0.046   True            0.100            0.500   True                   3                   0                   13                   15   True
+STL                                        0.173            0.034   True            0.622            0.628   True                   3                   0                   16                   19   True
+Matrix Profile sem normalização            0.199            0.042   True            0.067            0.089   True                   4                   0                    8                   10   True
+Matrix Profile z-normalizado               0.056            0.034  False            0.100            0.067  False                   2                   0                   10                   10   True
+MLP                                        0.204            0.043   True            0.444            0.656   True                   3                   0                   17                   15  False
+LSTM                                       0.205            0.041   True            0.444            0.694   True                   4                   0                   16                   17   True
+TCN                                        0.261            0.043   True            0.572            0.611   True                   3                   0                   15                   15   True
+D1: vale em 6 de 7 detectores => VALE
+D2: vale em 6 de 7 detectores => VALE
+D3: vale em 6 de 7 detectores => VALE
+tempo total: 1087 s
+python scripts/detectores_corrigida.py . resultados/revisao "Brasil sem SP" 3  954,97s user 154,93s system 101% cpu 18:09,17 total

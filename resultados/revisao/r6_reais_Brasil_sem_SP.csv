@@ -1,0 +1,57 @@
+unidade,detector,serie,categoria,alertas
+Brasil sem SP,baseline sazonal causal,observada,semana da regra de cobertura,3
+Brasil sem SP,baseline sazonal causal,observada,"outra semana com completude < 0,9",2
+Brasil sem SP,baseline sazonal causal,observada,calendário ou jogo (±1 dia),13
+Brasil sem SP,baseline sazonal causal,observada,outro,12
+Brasil sem SP,STL,observada,semana da regra de cobertura,3
+Brasil sem SP,STL,observada,"outra semana com completude < 0,9",2
+Brasil sem SP,STL,observada,calendário ou jogo (±1 dia),16
+Brasil sem SP,STL,observada,outro,9
+Brasil sem SP,Matrix Profile sem normalização,observada,semana da regra de cobertura,4
+Brasil sem SP,Matrix Profile sem normalização,observada,"outra semana com completude < 0,9",2
+Brasil sem SP,Matrix Profile sem normalização,observada,calendário ou jogo (±1 dia),8
+Brasil sem SP,Matrix Profile sem normalização,observada,outro,16
+Brasil sem SP,Matrix Profile z-normalizado,observada,semana da regra de cobertura,2
+Brasil sem SP,Matrix Profile z-normalizado,observada,"outra semana com completude < 0,9",0
+Brasil sem SP,Matrix Profile z-normalizado,observada,calendário ou jogo (±1 dia),10
+Brasil sem SP,Matrix Profile z-normalizado,observada,outro,18
+Brasil sem SP,MLP,observada,semana da regra de cobertura,3
+Brasil sem SP,MLP,observada,"outra semana com completude < 0,9",2
+Brasil sem SP,MLP,observada,calendário ou jogo (±1 dia),17
+Brasil sem SP,MLP,observada,outro,8
+Brasil sem SP,LSTM,observada,semana da regra de cobertura,4
+Brasil sem SP,LSTM,observada,"outra semana com completude < 0,9",2
+Brasil sem SP,LSTM,observada,calendário ou jogo (±1 dia),16
+Brasil sem SP,LSTM,observada,outro,8
+Brasil sem SP,TCN,observada,semana da regra de cobertura,3
+Brasil sem SP,TCN,observada,"outra semana com completude < 0,9",2
+Brasil sem SP,TCN,observada,calendário ou jogo (±1 dia),15
+Brasil sem SP,TCN,observada,outro,10
+Brasil sem SP,baseline sazonal causal,corrigida,semana da regra de cobertura,0
+Brasil sem SP,baseline sazonal causal,corrigida,"outra semana com completude < 0,9",0
+Brasil sem SP,baseline sazonal causal,corrigida,calendário ou jogo (±1 dia),15
+Brasil sem SP,baseline sazonal causal,corrigida,outro,15
+Brasil sem SP,STL,corrigida,semana da regra de cobertura,0
+Brasil sem SP,STL,corrigida,"outra semana com completude < 0,9",0
+Brasil sem SP,STL,corrigida,calendário ou jogo (±1 dia),19
+Brasil sem SP,STL,corrigida,outro,11
+Brasil sem SP,Matrix Profile sem normalização,corrigida,semana da regra de cobertura,0
+Brasil sem SP,Matrix Profile sem normalização,corrigida,"outra semana com completude < 0,9",0
+Brasil sem SP,Matrix Profile sem normalização,corrigida,calendário ou jogo (±1 dia),10
+Brasil sem SP,Matrix Profile sem normalização,corrigida,outro,20
+Brasil sem SP,Matrix Profile z-normalizado,corrigida,semana da regra de cobertura,0
+Brasil sem SP,Matrix Profile z-normalizado,corrigida,"outra semana com completude < 0,9",0
+Brasil sem SP,Matrix Profile z-normalizado,corrigida,calendário ou jogo (±1 dia),10
+Brasil sem SP,Matrix Profile z-normalizado,corrigida,outro,20
+Brasil sem SP,MLP,corrigida,semana da regra de cobertura,0
+Brasil sem SP,MLP,corrigida,"outra semana com completude < 0,9",0
+Brasil sem SP,MLP,corrigida,calendário ou jogo (±1 dia),15
+Brasil sem SP,MLP,corrigida,outro,15
+Brasil sem SP,LSTM,corrigida,semana da regra de cobertura,0
+Brasil sem SP,LSTM,corrigida,"outra semana com completude < 0,9",0
+Brasil sem SP,LSTM,corrigida,calendário ou jogo (±1 dia),17
+Brasil sem SP,LSTM,corrigida,outro,13
+Brasil sem SP,TCN,corrigida,semana da regra de cobertura,0
+Brasil sem SP,TCN,corrigida,"outra semana com completude < 0,9",1
+Brasil sem SP,TCN,corrigida,calendário ou jogo (±1 dia),15
+Brasil sem SP,TCN,corrigida,outro,14

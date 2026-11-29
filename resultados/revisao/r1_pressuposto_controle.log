@@ -1,0 +1,78 @@
+SP: 50 réplicas
+MG: 50 réplicas
+RJ: 50 réplicas
+PR: 50 réplicas
+RS: 50 réplicas
+Brasil sem SP: 50 réplicas
+
+=== erro do total da janela ===
+unidade                                                 SP     MG     RJ     PR     RS  Brasil sem SP
+tipo                                   metodo                                                        
+perda desigual, controle mais atingido sem correção  0.210  0.217  0.215  0.209  0.181          0.206
+                                       três camadas  0.415  0.463  0.357  0.453  0.294          0.399
+queda real só no recorte               sem correção  0.005  0.004  0.004  0.006  0.015          0.007
+                                       três camadas  0.014  0.007  0.013  0.019  0.023          0.017
+queda só no controle                   sem correção  0.003  0.003  0.003  0.003  0.009          0.004
+                                       três camadas  0.808  0.829  0.573  0.645  0.455          0.796
+perda desigual, recorte mais atingido  sem correção  0.418  0.433  0.425  0.419  0.354          0.411
+                                       três camadas  0.349  0.366  0.409  0.404  0.328          0.287
+
+=== viés do total da janela ===
+unidade                                                 SP     MG     RJ     PR     RS  Brasil sem SP
+tipo                                   metodo                                                        
+perda desigual, controle mais atingido sem correção -0.210 -0.217 -0.215 -0.209 -0.181         -0.206
+                                       três camadas  0.395  0.437  0.208  0.308  0.146          0.386
+queda real só no recorte               sem correção -0.005 -0.004 -0.004 -0.006 -0.015         -0.007
+                                       três camadas  0.012  0.003  0.010  0.012 -0.001          0.014
+queda só no controle                   sem correção -0.003 -0.003 -0.003 -0.003 -0.009         -0.004
+                                       três camadas  0.808  0.829  0.572  0.644  0.448          0.796
+perda desigual, recorte mais atingido  sem correção -0.418 -0.433 -0.425 -0.419 -0.354         -0.411
+                                       três camadas -0.349 -0.366 -0.409 -0.399 -0.326         -0.287
+
+=== semanas com episódio do controle ===
+unidade                                                 SP     MG     RJ     PR     RS  Brasil sem SP
+tipo                                   metodo                                                        
+perda desigual, controle mais atingido três camadas  0.943  0.914  0.562  0.558  0.455          0.958
+queda real só no recorte               três camadas  0.000  0.001  0.002  0.015  0.002          0.000
+queda só no controle                   três camadas  0.955  0.921  0.588  0.541  0.468          0.984
+perda desigual, recorte mais atingido  três camadas  0.254  0.227  0.027  0.029  0.036          0.651
+
+=== semanas com completude estimada < 0,9 ===
+unidade                                                 SP     MG     RJ     PR     RS  Brasil sem SP
+tipo                                   metodo                                                        
+perda desigual, controle mais atingido três camadas  0.943  0.931  0.616  0.626  0.551          0.964
+queda real só no recorte               três camadas  0.001  0.001  0.010  0.041  0.027          0.000
+queda só no controle                   três camadas  0.957  0.935  0.655  0.620  0.564          0.986
+perda desigual, recorte mais atingido  três camadas  0.270  0.261  0.048  0.051  0.103          0.663
+
+=== fração da queda reposta ===
+unidade                                   SP     MG    RJ     PR     RS  Brasil sem SP
+tipo                     metodo                                                       
+queda real só no recorte três camadas  0.012  0.003  0.01  0.012 -0.002          0.015
+
+=== fração da queda reposta, descontada a correção sem injeção ===
+unidade                                   SP     MG     RJ     PR     RS  Brasil sem SP
+tipo                     metodo                                                        
+queda real só no recorte três camadas -0.008  0.003 -0.011  0.001 -0.008         -0.011
+
+=== queda injetada ===
+unidade                                   SP     MG     RJ     PR     RS  Brasil sem SP
+tipo                     metodo                                                        
+queda real só no recorte sem correção  0.499  0.501  0.497  0.499  0.497          0.498
+
+=== excesso ===
+unidade                               SP     MG     RJ     PR     RS  Brasil sem SP
+tipo                 metodo                                                        
+queda só no controle três camadas  0.808  0.829  0.572  0.644  0.448          0.796
+
+=== excesso, descontada a correção sem injeção ===
+unidade                               SP     MG     RJ     PR     RS  Brasil sem SP
+tipo                 metodo                                                        
+queda só no controle três camadas  0.797  0.828  0.564  0.637  0.445          0.782
+
+=== erro-padrão das medidas registradas ===
+unidade                     SP     MG     RJ     PR     RS  Brasil sem SP
+medida                                                                   
+fração da queda reposta  0.001  0.001  0.001  0.003  0.003          0.001
+excesso                  0.019  0.018  0.028  0.037  0.029          0.010
+python scripts/revisao_injecao.py . resultados/revisao r1 50  128,53s user 3,32s system 98% cpu 2:14,05 total

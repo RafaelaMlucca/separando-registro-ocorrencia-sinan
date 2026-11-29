@@ -1,0 +1,175 @@
+unidade,metodo,medida,tipo,valor,erroPadrao,n
+SP,sem correção,erro do total da janela,"perda desigual, controle mais atingido",0.21009833416606305,0.000815258403261257,198
+SP,sem correção,viés do total da janela,"perda desigual, controle mais atingido",-0.21009833416606305,0.000815258403261257,198
+SP,três camadas,erro do total da janela,"perda desigual, controle mais atingido",0.41487253806304475,0.010159929100834172,198
+SP,três camadas,viés do total da janela,"perda desigual, controle mais atingido",0.3947310725698988,0.01363813751211681,198
+SP,três camadas,semanas com episódio do controle,"perda desigual, controle mais atingido",0.9431818181818182,0.016346953073966965,198
+SP,três camadas,"semanas com completude estimada < 0,9","perda desigual, controle mais atingido",0.9431818181818182,0.016346953073966965,198
+SP,sem correção,erro do total da janela,queda real só no recorte,0.004685130079776948,0.0005336985904573744,180
+SP,sem correção,viés do total da janela,queda real só no recorte,-0.004685130079776948,0.0005336985904573744,180
+SP,três camadas,erro do total da janela,queda real só no recorte,0.014105979152390442,0.0009938593528761844,180
+SP,três camadas,viés do total da janela,queda real só no recorte,0.011586918984273309,0.001161607329590059,180
+SP,três camadas,semanas com episódio do controle,queda real só no recorte,0.0,0.0,180
+SP,três camadas,"semanas com completude estimada < 0,9",queda real só no recorte,0.001388888888888889,0.0013888888888888885,180
+SP,três camadas,fração da queda reposta,queda real só no recorte,0.011641225211827894,0.0011742410705160445,180
+SP,três camadas,"fração da queda reposta, descontada a correção sem injeção",queda real só no recorte,-0.008374505123008554,0.0012878431596693794,180
+SP,sem correção,queda injetada,queda real só no recorte,0.49865399123776355,0.0007896858056923464,180
+SP,sem correção,erro do total da janela,queda só no controle,0.0029055854911034487,0.0003128450893425403,188
+SP,sem correção,viés do total da janela,queda só no controle,-0.0029055854911034487,0.0003128450893425403,188
+SP,três camadas,erro do total da janela,queda só no controle,0.8081778405871163,0.01869627946272267,188
+SP,três camadas,viés do total da janela,queda só no controle,0.8081778405871163,0.01869627946272267,188
+SP,três camadas,semanas com episódio do controle,queda só no controle,0.9547872340425532,0.014838505139129004,188
+SP,três camadas,"semanas com completude estimada < 0,9",queda só no controle,0.9574468085106383,0.014760551810517459,188
+SP,três camadas,excesso,queda só no controle,0.8081778405871163,0.01869627946272267,188
+SP,três camadas,"excesso, descontada a correção sem injeção",queda só no controle,0.796826412476066,0.018910301081036477,188
+SP,sem correção,erro do total da janela,"perda desigual, recorte mais atingido",0.41799864169303175,0.0011937850189684684,179
+SP,sem correção,viés do total da janela,"perda desigual, recorte mais atingido",-0.41799864169303175,0.0011937850189684684,179
+SP,três camadas,erro do total da janela,"perda desigual, recorte mais atingido",0.34882389933802976,0.007425790223417626,179
+SP,três camadas,viés do total da janela,"perda desigual, recorte mais atingido",-0.34882389933802976,0.007425790223417626,179
+SP,três camadas,semanas com episódio do controle,"perda desigual, recorte mais atingido",0.2541899441340782,0.029939028253718556,179
+SP,três camadas,"semanas com completude estimada < 0,9","perda desigual, recorte mais atingido",0.26955307262569833,0.0313459320300182,179
+MG,sem correção,erro do total da janela,queda só no controle,0.0025297431299290025,0.00019275776010443168,282
+MG,sem correção,viés do total da janela,queda só no controle,-0.0025297431299290025,0.00019275776010443168,282
+MG,três camadas,erro do total da janela,queda só no controle,0.8287255689107479,0.01834227013090659,282
+MG,três camadas,viés do total da janela,queda só no controle,0.828564817498173,0.018368096203696557,282
+MG,três camadas,semanas com episódio do controle,queda só no controle,0.9210992907801419,0.014563536850166437,282
+MG,três camadas,"semanas com completude estimada < 0,9",queda só no controle,0.9352836879432624,0.014156863720510532,282
+MG,três camadas,excesso,queda só no controle,0.828564817498173,0.018368096203696557,282
+MG,três camadas,"excesso, descontada a correção sem injeção",queda só no controle,0.8283331708108763,0.018367463320636056,282
+MG,sem correção,erro do total da janela,"perda desigual, controle mais atingido",0.21689631094436532,0.0009679221828086346,289
+MG,sem correção,viés do total da janela,"perda desigual, controle mais atingido",-0.21689631094436532,0.0009679221828086346,289
+MG,três camadas,erro do total da janela,"perda desigual, controle mais atingido",0.46285810755184376,0.012119369203954214,289
+MG,três camadas,viés do total da janela,"perda desigual, controle mais atingido",0.4369343252796708,0.015095437911209271,289
+MG,três camadas,semanas com episódio do controle,"perda desigual, controle mais atingido",0.9143598615916955,0.014733595853368801,289
+MG,três camadas,"semanas com completude estimada < 0,9","perda desigual, controle mais atingido",0.9307958477508651,0.01418222776332244,289
+MG,sem correção,erro do total da janela,queda real só no recorte,0.0036455725467293056,0.0003085784103928125,279
+MG,sem correção,viés do total da janela,queda real só no recorte,-0.0036455725467293056,0.0003085784103928125,279
+MG,três camadas,erro do total da janela,queda real só no recorte,0.006592413299964632,0.0007042830770036087,279
+MG,três camadas,viés do total da janela,queda real só no recorte,0.0029920248959154207,0.0007874916319064209,279
+MG,três camadas,semanas com episódio do controle,queda real só no recorte,0.0008960573476702509,0.0008960573476702507,279
+MG,três camadas,"semanas com completude estimada < 0,9",queda real só no recorte,0.0008960573476702509,0.0008960573476702507,279
+MG,três camadas,fração da queda reposta,queda real só no recorte,0.002855353414591308,0.0007157033512901902,279
+MG,três camadas,"fração da queda reposta, descontada a correção sem injeção",queda real só no recorte,0.0025172895609723526,0.0007194702721502672,279
+MG,sem correção,queda injetada,queda real só no recorte,0.5010273598494255,0.0011096284974999643,279
+MG,sem correção,erro do total da janela,"perda desigual, recorte mais atingido",0.4331060373854874,0.0011089638483717564,284
+MG,sem correção,viés do total da janela,"perda desigual, recorte mais atingido",-0.4331060373854874,0.0011089638483717564,284
+MG,três camadas,erro do total da janela,"perda desigual, recorte mais atingido",0.36626002821247694,0.006299424670788881,284
+MG,três camadas,viés do total da janela,"perda desigual, recorte mais atingido",-0.36626002821247694,0.006299424670788881,284
+MG,três camadas,semanas com episódio do controle,"perda desigual, recorte mais atingido",0.22711267605633803,0.022337083722849857,284
+MG,três camadas,"semanas com completude estimada < 0,9","perda desigual, recorte mais atingido",0.2605633802816901,0.024270399257877908,284
+RJ,sem correção,erro do total da janela,queda real só no recorte,0.0036186357679454076,0.00043779456865106664,232
+RJ,sem correção,viés do total da janela,queda real só no recorte,-0.0036186357679454076,0.00043779456865106664,232
+RJ,três camadas,erro do total da janela,queda real só no recorte,0.013410014979850782,0.0010500331681415217,232
+RJ,três camadas,viés do total da janela,queda real só no recorte,0.00985753401811399,0.0012084678055542747,232
+RJ,três camadas,semanas com episódio do controle,queda real só no recorte,0.0021551724137931034,0.0015206348857991939,232
+RJ,três camadas,"semanas com completude estimada < 0,9",queda real só no recorte,0.009698275862068966,0.003176286875463243,232
+RJ,três camadas,fração da queda reposta,queda real só no recorte,0.009898354499803426,0.0012180165410311421,232
+RJ,três camadas,"fração da queda reposta, descontada a correção sem injeção",queda real só no recorte,-0.01053365077327514,0.0013364831231760812,232
+RJ,sem correção,queda injetada,queda real só no recorte,0.49718624783064935,0.0011475539317361738,232
+RJ,sem correção,erro do total da janela,"perda desigual, controle mais atingido",0.21491397800316514,0.0010050731606269093,242
+RJ,sem correção,viés do total da janela,"perda desigual, controle mais atingido",-0.21491397800316514,0.0010050731606269093,242
+RJ,três camadas,erro do total da janela,"perda desigual, controle mais atingido",0.35705461365641833,0.013675959104265039,242
+RJ,três camadas,viés do total da janela,"perda desigual, controle mais atingido",0.2078663633312726,0.023167641778797453,242
+RJ,três camadas,semanas com episódio do controle,"perda desigual, controle mais atingido",0.5619834710743802,0.0291904793344387,242
+RJ,três camadas,"semanas com completude estimada < 0,9","perda desigual, controle mais atingido",0.6157024793388429,0.030005866445866586,242
+RJ,sem correção,erro do total da janela,queda só no controle,0.0025958655621182492,0.0002668099107826704,246
+RJ,sem correção,viés do total da janela,queda só no controle,-0.0025958655621182492,0.0002668099107826704,246
+RJ,três camadas,erro do total da janela,queda só no controle,0.5729207611987641,0.028137584139222047,246
+RJ,três camadas,viés do total da janela,queda só no controle,0.5719330066642043,0.028219484265569354,246
+RJ,três camadas,semanas com episódio do controle,queda só no controle,0.5884146341463414,0.027780720004541806,246
+RJ,três camadas,"semanas com completude estimada < 0,9",queda só no controle,0.6554878048780488,0.028799925872659678,246
+RJ,três camadas,excesso,queda só no controle,0.5719330066642043,0.028219484265569354,246
+RJ,três camadas,"excesso, descontada a correção sem injeção",queda só no controle,0.5638124585878814,0.028072759798235404,246
+RJ,sem correção,erro do total da janela,"perda desigual, recorte mais atingido",0.42521357611201044,0.0014069218329837074,232
+RJ,sem correção,viés do total da janela,"perda desigual, recorte mais atingido",-0.42521357611201044,0.0014069218329837074,232
+RJ,três camadas,erro do total da janela,"perda desigual, recorte mais atingido",0.4093983681008732,0.0035012371976721945,232
+RJ,três camadas,viés do total da janela,"perda desigual, recorte mais atingido",-0.4093983681008732,0.0035012371976721945,232
+RJ,três camadas,semanas com episódio do controle,"perda desigual, recorte mais atingido",0.02693965517241379,0.008659960095263299,232
+RJ,três camadas,"semanas com completude estimada < 0,9","perda desigual, recorte mais atingido",0.04849137931034483,0.011843265992633478,232
+PR,sem correção,erro do total da janela,queda só no controle,0.00344354947063885,0.00041321058727628566,229
+PR,sem correção,viés do total da janela,queda só no controle,-0.00344354947063885,0.00041321058727628566,229
+PR,três camadas,erro do total da janela,queda só no controle,0.6450783707623816,0.03720896234307384,229
+PR,três camadas,viés do total da janela,queda só no controle,0.6435802836951493,0.03732256802785078,229
+PR,três camadas,semanas com episódio do controle,queda só no controle,0.5414847161572053,0.028940699188092254,229
+PR,três camadas,"semanas com completude estimada < 0,9",queda só no controle,0.6200873362445415,0.030813120082386684,229
+PR,três camadas,excesso,queda só no controle,0.6435802836951493,0.03732256802785078,229
+PR,três camadas,"excesso, descontada a correção sem injeção",queda só no controle,0.6374820264523191,0.03731689338734505,229
+PR,sem correção,erro do total da janela,"perda desigual, recorte mais atingido",0.4193185075221619,0.0018649067319736886,221
+PR,sem correção,viés do total da janela,"perda desigual, recorte mais atingido",-0.4193185075221619,0.0018649067319736886,221
+PR,três camadas,erro do total da janela,"perda desigual, recorte mais atingido",0.4042570206244578,0.0042595779518862405,221
+PR,três camadas,viés do total da janela,"perda desigual, recorte mais atingido",-0.39881192280019007,0.0061660617712758,221
+PR,três camadas,semanas com episódio do controle,"perda desigual, recorte mais atingido",0.029411764705882353,0.009945163851208853,221
+PR,três camadas,"semanas com completude estimada < 0,9","perda desigual, recorte mais atingido",0.05090497737556561,0.013018212572681133,221
+PR,sem correção,erro do total da janela,queda real só no recorte,0.005596205259891414,0.0006739622456760148,241
+PR,sem correção,viés do total da janela,queda real só no recorte,-0.005596205259891414,0.0006739622456760148,241
+PR,três camadas,erro do total da janela,queda real só no recorte,0.018791383238118745,0.002475058524698993,241
+PR,três camadas,viés do total da janela,queda real só no recorte,0.012009600140934664,0.0026450465627763133,241
+PR,três camadas,semanas com episódio do controle,queda real só no recorte,0.014522821576763486,0.006507217671187631,241
+PR,três camadas,"semanas com completude estimada < 0,9",queda real só no recorte,0.04149377593360996,0.00890345310482969,241
+PR,três camadas,fração da queda reposta,queda real só no recorte,0.012346482713717495,0.0027429899985056483,241
+PR,três camadas,"fração da queda reposta, descontada a correção sem injeção",queda real só no recorte,0.0005424157993889053,0.002845114501347907,241
+PR,sem correção,queda injetada,queda real só no recorte,0.49946854077755903,0.0012952645841119218,241
+PR,sem correção,erro do total da janela,"perda desigual, controle mais atingido",0.2089958814278071,0.0013219439717563303,237
+PR,sem correção,viés do total da janela,"perda desigual, controle mais atingido",-0.2089958814278071,0.0013219439717563303,237
+PR,três camadas,erro do total da janela,"perda desigual, controle mais atingido",0.45346361917257294,0.020340813903882086,237
+PR,três camadas,viés do total da janela,"perda desigual, controle mais atingido",0.30833900012028304,0.02970198094048511,237
+PR,três camadas,semanas com episódio do controle,"perda desigual, controle mais atingido",0.5580168776371308,0.028760406464172855,237
+PR,três camadas,"semanas com completude estimada < 0,9","perda desigual, controle mais atingido",0.6255274261603375,0.030477222650273195,237
+RS,sem correção,erro do total da janela,"perda desigual, controle mais atingido",0.18134314483385944,0.001442593561848786,258
+RS,sem correção,viés do total da janela,"perda desigual, controle mais atingido",-0.18134314483385944,0.001442593561848786,258
+RS,três camadas,erro do total da janela,"perda desigual, controle mais atingido",0.2941400560752052,0.0125176024438946,258
+RS,três camadas,viés do total da janela,"perda desigual, controle mais atingido",0.1456568987004233,0.02026784324900781,258
+RS,três camadas,semanas com episódio do controle,"perda desigual, controle mais atingido",0.45542635658914726,0.027181022750801996,258
+RS,três camadas,"semanas com completude estimada < 0,9","perda desigual, controle mais atingido",0.5513565891472868,0.02973658096496427,258
+RS,sem correção,erro do total da janela,queda só no controle,0.00949846336607534,0.001015001650239364,248
+RS,sem correção,viés do total da janela,queda só no controle,-0.00949846336607534,0.001015001650239364,248
+RS,três camadas,erro do total da janela,queda só no controle,0.45452220730682996,0.028234217955422622,248
+RS,três camadas,viés do total da janela,queda só no controle,0.44825413540615017,0.02863705024364367,248
+RS,três camadas,semanas com episódio do controle,queda só no controle,0.46774193548387094,0.027844255969648627,248
+RS,três camadas,"semanas com completude estimada < 0,9",queda só no controle,0.563508064516129,0.030487647817611024,248
+RS,três camadas,excesso,queda só no controle,0.44825413540615017,0.02863705024364367,248
+RS,três camadas,"excesso, descontada a correção sem injeção",queda só no controle,0.44473562601277516,0.028664440073797443,248
+RS,sem correção,erro do total da janela,"perda desigual, recorte mais atingido",0.3538836254963505,0.0020345446304729903,249
+RS,sem correção,viés do total da janela,"perda desigual, recorte mais atingido",-0.3538836254963505,0.0020345446304729903,249
+RS,três camadas,erro do total da janela,"perda desigual, recorte mais atingido",0.32810760176415094,0.004820968149787001,249
+RS,três camadas,viés do total da janela,"perda desigual, recorte mais atingido",-0.3263076320321242,0.005290693907063466,249
+RS,três camadas,semanas com episódio do controle,"perda desigual, recorte mais atingido",0.03614457831325301,0.009372647863311209,249
+RS,três camadas,"semanas com completude estimada < 0,9","perda desigual, recorte mais atingido",0.10341365461847389,0.016171687833813887,249
+RS,sem correção,erro do total da janela,queda real só no recorte,0.015469892240737299,0.0018903883945339034,259
+RS,sem correção,viés do total da janela,queda real só no recorte,-0.015469892240737299,0.0018903883945339034,259
+RS,três camadas,erro do total da janela,queda real só no recorte,0.023318210298050337,0.002878820989470886,259
+RS,três camadas,viés do total da janela,queda real só no recorte,-0.0010562096121038771,0.0032234766292286417,259
+RS,três camadas,semanas com episódio do controle,queda real só no recorte,0.0019305019305019305,0.001362422951269742,259
+RS,três camadas,"semanas com completude estimada < 0,9",queda real só no recorte,0.02702702702702703,0.008147545087830412,259
+RS,três camadas,fração da queda reposta,queda real só no recorte,-0.001945517348944047,0.003451590068577039,259
+RS,três camadas,"fração da queda reposta, descontada a correção sem injeção",queda real só no recorte,-0.007972035362482454,0.0034812793506843755,259
+RS,sem correção,queda injetada,queda real só no recorte,0.4968376325209283,0.0014930799207004313,259
+Brasil sem SP,sem correção,erro do total da janela,queda real só no recorte,0.006820534957496943,0.0005117151777814968,283
+Brasil sem SP,sem correção,viés do total da janela,queda real só no recorte,-0.006820534957496943,0.0005117151777814968,283
+Brasil sem SP,três camadas,erro do total da janela,queda real só no recorte,0.01680371484381163,0.0008035406910968807,283
+Brasil sem SP,três camadas,viés do total da janela,queda real só no recorte,0.014472831837150481,0.0009508918290192693,283
+Brasil sem SP,três camadas,semanas com episódio do controle,queda real só no recorte,0.0,0.0,283
+Brasil sem SP,três camadas,"semanas com completude estimada < 0,9",queda real só no recorte,0.0,0.0,283
+Brasil sem SP,três camadas,fração da queda reposta,queda real só no recorte,0.014511561153943945,0.000961726182415597,283
+Brasil sem SP,três camadas,"fração da queda reposta, descontada a correção sem injeção",queda real só no recorte,-0.011147663298865147,0.0010154995830085316,283
+Brasil sem SP,sem correção,queda injetada,queda real só no recorte,0.4984289131980522,0.00043540740207942234,283
+Brasil sem SP,sem correção,erro do total da janela,"perda desigual, controle mais atingido",0.20645835876614496,0.0004896344496214464,286
+Brasil sem SP,sem correção,viés do total da janela,"perda desigual, controle mais atingido",-0.20645835876614496,0.0004896344496214464,286
+Brasil sem SP,três camadas,erro do total da janela,"perda desigual, controle mais atingido",0.39881169208382966,0.0074855457846638935,286
+Brasil sem SP,três camadas,viés do total da janela,"perda desigual, controle mais atingido",0.3862684401802063,0.009517661447327325,286
+Brasil sem SP,três camadas,semanas com episódio do controle,"perda desigual, controle mais atingido",0.958041958041958,0.010935004721552663,286
+Brasil sem SP,três camadas,"semanas com completude estimada < 0,9","perda desigual, controle mais atingido",0.9641608391608392,0.010548768332294005,286
+Brasil sem SP,sem correção,erro do total da janela,queda só no controle,0.003698841042353435,0.0002439447788734008,289
+Brasil sem SP,sem correção,viés do total da janela,queda só no controle,-0.003698841042353435,0.0002439447788734008,289
+Brasil sem SP,três camadas,erro do total da janela,queda só no controle,0.7962443100312666,0.010484737646246026,289
+Brasil sem SP,três camadas,viés do total da janela,queda só no controle,0.7962443100312666,0.010484737646246026,289
+Brasil sem SP,três camadas,semanas com episódio do controle,queda só no controle,0.9844290657439446,0.006979857529929747,289
+Brasil sem SP,três camadas,"semanas com completude estimada < 0,9",queda só no controle,0.986159169550173,0.00688427703939638,289
+Brasil sem SP,três camadas,excesso,queda só no controle,0.7962443100312666,0.010484737646246026,289
+Brasil sem SP,três camadas,"excesso, descontada a correção sem injeção",queda só no controle,0.7821313653292715,0.010404959905135642,289
+Brasil sem SP,sem correção,erro do total da janela,"perda desigual, recorte mais atingido",0.4107759935401522,0.0007135902620952017,284
+Brasil sem SP,sem correção,viés do total da janela,"perda desigual, recorte mais atingido",-0.4107759935401522,0.0007135902620952017,284
+Brasil sem SP,três camadas,erro do total da janela,"perda desigual, recorte mais atingido",0.2871374509654118,0.004901014967572163,284
+Brasil sem SP,três camadas,viés do total da janela,"perda desigual, recorte mais atingido",-0.2871374509654118,0.004901014967572163,284
+Brasil sem SP,três camadas,semanas com episódio do controle,"perda desigual, recorte mais atingido",0.6505281690140845,0.02540602962283825,284
+Brasil sem SP,três camadas,"semanas com completude estimada < 0,9","perda desigual, recorte mais atingido",0.6628521126760564,0.025565468197274944,284

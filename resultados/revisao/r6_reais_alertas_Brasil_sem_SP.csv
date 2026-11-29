@@ -1,0 +1,421 @@
+unidade,detector,serie,posicao,dia,categoria,escore
+Brasil sem SP,baseline sazonal causal,observada,1,2022-11-03,semana da regra de cobertura,1.9423912800463072
+Brasil sem SP,baseline sazonal causal,observada,2,2022-09-04,"outra semana com completude < 0,9",1.8562437339497517
+Brasil sem SP,baseline sazonal causal,observada,3,2022-11-07,semana da regra de cobertura,1.414840350524921
+Brasil sem SP,baseline sazonal causal,observada,4,2020-01-01,calendário ou jogo (±1 dia),1.1867411979209734
+Brasil sem SP,baseline sazonal causal,observada,5,2021-01-01,calendário ou jogo (±1 dia),1.1564076471637934
+Brasil sem SP,baseline sazonal causal,observada,6,2019-01-01,calendário ou jogo (±1 dia),1.1563256508687223
+Brasil sem SP,baseline sazonal causal,observada,7,2022-09-08,semana da regra de cobertura,0.9585153192702993
+Brasil sem SP,baseline sazonal causal,observada,8,2020-03-24,outro,0.9188233692782237
+Brasil sem SP,baseline sazonal causal,observada,9,2022-11-16,calendário ou jogo (±1 dia),0.8511940364327275
+Brasil sem SP,baseline sazonal causal,observada,10,2024-01-01,calendário ou jogo (±1 dia),0.7604899227679924
+Brasil sem SP,baseline sazonal causal,observada,11,2022-01-01,calendário ou jogo (±1 dia),0.7505702346601266
+Brasil sem SP,baseline sazonal causal,observada,12,2024-12-25,calendário ou jogo (±1 dia),0.7483849887222433
+Brasil sem SP,baseline sazonal causal,observada,13,2023-01-01,calendário ou jogo (±1 dia),0.7240695660324921
+Brasil sem SP,baseline sazonal causal,observada,14,2019-12-25,calendário ou jogo (±1 dia),0.7172290274481083
+Brasil sem SP,baseline sazonal causal,observada,15,2022-11-22,outro,0.5937217511873634
+Brasil sem SP,baseline sazonal causal,observada,16,2022-11-30,outro,0.5743274757821686
+Brasil sem SP,baseline sazonal causal,observada,17,2022-08-31,"outra semana com completude < 0,9",0.5522640327520811
+Brasil sem SP,baseline sazonal causal,observada,18,2021-12-26,calendário ou jogo (±1 dia),0.537049847040012
+Brasil sem SP,baseline sazonal causal,observada,19,2021-09-07,calendário ou jogo (±1 dia),0.5081192621682478
+Brasil sem SP,baseline sazonal causal,observada,20,2020-03-29,outro,0.49300535393241685
+Brasil sem SP,baseline sazonal causal,observada,21,2020-12-25,calendário ou jogo (±1 dia),0.47855989987788927
+Brasil sem SP,baseline sazonal causal,observada,22,2022-09-15,outro,0.475666354025325
+Brasil sem SP,baseline sazonal causal,observada,23,2022-10-01,outro,0.4735378552327596
+Brasil sem SP,baseline sazonal causal,observada,24,2022-01-08,outro,0.4282278990859849
+Brasil sem SP,baseline sazonal causal,observada,25,2022-09-22,outro,0.425581322573124
+Brasil sem SP,baseline sazonal causal,observada,26,2021-02-27,outro,0.4074759488948372
+Brasil sem SP,baseline sazonal causal,observada,27,2020-08-22,outro,0.4048902302063757
+Brasil sem SP,baseline sazonal causal,observada,28,2019-03-27,outro,0.4024835846640409
+Brasil sem SP,baseline sazonal causal,observada,29,2020-03-19,outro,0.3853227124203711
+Brasil sem SP,baseline sazonal causal,observada,30,2024-03-28,calendário ou jogo (±1 dia),0.37842601047447033
+Brasil sem SP,STL,observada,1,2022-09-04,"outra semana com completude < 0,9",47.084510573030755
+Brasil sem SP,STL,observada,2,2022-11-03,semana da regra de cobertura,46.440249721584465
+Brasil sem SP,STL,observada,3,2022-11-07,semana da regra de cobertura,29.20732231127245
+Brasil sem SP,STL,observada,4,2022-09-08,semana da regra de cobertura,27.612689501594648
+Brasil sem SP,STL,observada,5,2022-11-16,calendário ou jogo (±1 dia),26.315979510380036
+Brasil sem SP,STL,observada,6,2021-01-01,calendário ou jogo (±1 dia),19.66113155907379
+Brasil sem SP,STL,observada,7,2024-12-25,calendário ou jogo (±1 dia),19.561677335968586
+Brasil sem SP,STL,observada,8,2023-01-01,calendário ou jogo (±1 dia),19.32695946887274
+Brasil sem SP,STL,observada,9,2019-01-01,calendário ou jogo (±1 dia),19.126494459184556
+Brasil sem SP,STL,observada,10,2020-01-01,calendário ou jogo (±1 dia),18.103407193020654
+Brasil sem SP,STL,observada,11,2024-01-01,calendário ou jogo (±1 dia),17.65220853347112
+Brasil sem SP,STL,observada,12,2019-12-18,outro,16.251224569428746
+Brasil sem SP,STL,observada,13,2022-01-01,calendário ou jogo (±1 dia),14.693631745706554
+Brasil sem SP,STL,observada,14,2022-10-26,"outra semana com completude < 0,9",12.615739746616777
+Brasil sem SP,STL,observada,15,2020-04-28,outro,11.901128710805443
+Brasil sem SP,STL,observada,16,2020-12-01,outro,11.750946244658975
+Brasil sem SP,STL,observada,17,2020-03-21,outro,11.650386061738471
+Brasil sem SP,STL,observada,18,2019-05-01,calendário ou jogo (±1 dia),11.433966119764818
+Brasil sem SP,STL,observada,19,2022-01-08,outro,11.39755678745539
+Brasil sem SP,STL,observada,20,2020-12-26,calendário ou jogo (±1 dia),10.812179155172641
+Brasil sem SP,STL,observada,21,2021-09-07,calendário ou jogo (±1 dia),10.732135596773615
+Brasil sem SP,STL,observada,22,2020-04-10,calendário ou jogo (±1 dia),9.908928455898016
+Brasil sem SP,STL,observada,23,2021-01-26,outro,9.553775768301195
+Brasil sem SP,STL,observada,24,2021-06-01,outro,9.511594190109244
+Brasil sem SP,STL,observada,25,2024-03-28,calendário ou jogo (±1 dia),9.290574742348875
+Brasil sem SP,STL,observada,26,2024-05-01,calendário ou jogo (±1 dia),9.175795122961752
+Brasil sem SP,STL,observada,27,2021-05-14,outro,9.10184832306717
+Brasil sem SP,STL,observada,28,2019-01-08,outro,8.884446229546215
+Brasil sem SP,STL,observada,29,2019-08-10,calendário ou jogo (±1 dia),8.821204445620456
+Brasil sem SP,STL,observada,30,2023-10-12,calendário ou jogo (±1 dia),8.803826194395281
+Brasil sem SP,Matrix Profile sem normalização,observada,1,2022-10-31,semana da regra de cobertura,1.1902443816487058
+Brasil sem SP,Matrix Profile sem normalização,observada,2,2022-08-31,"outra semana com completude < 0,9",1.098327766558617
+Brasil sem SP,Matrix Profile sem normalização,observada,3,2022-09-04,"outra semana com completude < 0,9",0.8685173761391379
+Brasil sem SP,Matrix Profile sem normalização,observada,4,2022-11-04,semana da regra de cobertura,0.8685173761391379
+Brasil sem SP,Matrix Profile sem normalização,observada,5,2022-01-04,outro,0.6298864165825679
+Brasil sem SP,Matrix Profile sem normalização,observada,6,2020-01-02,calendário ou jogo (±1 dia),0.6044602307669992
+Brasil sem SP,Matrix Profile sem normalização,observada,7,2019-12-29,outro,0.5701301506809289
+Brasil sem SP,Matrix Profile sem normalização,observada,8,2022-12-31,calendário ou jogo (±1 dia),0.5688725389757936
+Brasil sem SP,Matrix Profile sem normalização,observada,9,2020-12-29,outro,0.5541764788657841
+Brasil sem SP,Matrix Profile sem normalização,observada,10,2019-01-03,outro,0.543303423306691
+Brasil sem SP,Matrix Profile sem normalização,observada,11,2021-01-04,outro,0.5387025094789509
+Brasil sem SP,Matrix Profile sem normalização,observada,12,2022-09-09,semana da regra de cobertura,0.533784001625309
+Brasil sem SP,Matrix Profile sem normalização,observada,13,2022-11-10,semana da regra de cobertura,0.533784001625309
+Brasil sem SP,Matrix Profile sem normalização,observada,14,2021-12-30,calendário ou jogo (±1 dia),0.5261926443966296
+Brasil sem SP,Matrix Profile sem normalização,observada,15,2023-12-30,calendário ou jogo (±1 dia),0.5057243278281623
+Brasil sem SP,Matrix Profile sem normalização,observada,16,2023-01-04,outro,0.4976656142584672
+Brasil sem SP,Matrix Profile sem normalização,observada,17,2019-12-23,calendário ou jogo (±1 dia),0.4956084050276168
+Brasil sem SP,Matrix Profile sem normalização,observada,18,2024-01-04,outro,0.46986362620464717
+Brasil sem SP,Matrix Profile sem normalização,observada,19,2020-12-23,calendário ou jogo (±1 dia),0.46605346235135103
+Brasil sem SP,Matrix Profile sem normalização,observada,20,2024-12-28,outro,0.4453691460657611
+Brasil sem SP,Matrix Profile sem normalização,observada,21,2024-12-22,outro,0.4446027758486995
+Brasil sem SP,Matrix Profile sem normalização,observada,22,2020-03-24,outro,0.4314118935406964
+Brasil sem SP,Matrix Profile sem normalização,observada,23,2020-04-28,outro,0.4004787579309576
+Brasil sem SP,Matrix Profile sem normalização,observada,24,2020-04-07,outro,0.37432354668701395
+Brasil sem SP,Matrix Profile sem normalização,observada,25,2019-05-02,calendário ou jogo (±1 dia),0.3544349008816532
+Brasil sem SP,Matrix Profile sem normalização,observada,26,2020-05-08,outro,0.3531141412125758
+Brasil sem SP,Matrix Profile sem normalização,observada,27,2021-09-04,outro,0.3343884954172694
+Brasil sem SP,Matrix Profile sem normalização,observada,28,2024-04-29,outro,0.331529904682039
+Brasil sem SP,Matrix Profile sem normalização,observada,29,2020-03-20,outro,0.3229587024066969
+Brasil sem SP,Matrix Profile sem normalização,observada,30,2024-03-29,calendário ou jogo (±1 dia),0.3229405117846301
+Brasil sem SP,Matrix Profile z-normalizado,observada,1,2020-03-20,outro,1.5883743273858841
+Brasil sem SP,Matrix Profile z-normalizado,observada,2,2022-11-07,semana da regra de cobertura,1.5269080899122156
+Brasil sem SP,Matrix Profile z-normalizado,observada,3,2021-02-25,outro,1.3255009171440006
+Brasil sem SP,Matrix Profile z-normalizado,observada,4,2020-12-24,calendário ou jogo (±1 dia),1.3044069359587647
+Brasil sem SP,Matrix Profile z-normalizado,observada,5,2022-04-18,outro,1.3013350652430704
+Brasil sem SP,Matrix Profile z-normalizado,observada,6,2024-05-01,calendário ou jogo (±1 dia),1.2930611969388133
+Brasil sem SP,Matrix Profile z-normalizado,observada,7,2019-04-30,calendário ou jogo (±1 dia),1.2726202733847516
+Brasil sem SP,Matrix Profile z-normalizado,observada,8,2020-02-24,calendário ou jogo (±1 dia),1.195801296745336
+Brasil sem SP,Matrix Profile z-normalizado,observada,9,2022-04-14,calendário ou jogo (±1 dia),1.1955798504602788
+Brasil sem SP,Matrix Profile z-normalizado,observada,10,2022-09-05,semana da regra de cobertura,1.1581144528799476
+Brasil sem SP,Matrix Profile z-normalizado,observada,11,2024-05-24,outro,1.0919663292152706
+Brasil sem SP,Matrix Profile z-normalizado,observada,12,2020-08-21,outro,1.0810941926653233
+Brasil sem SP,Matrix Profile z-normalizado,observada,13,2019-08-19,outro,1.0660837213963115
+Brasil sem SP,Matrix Profile z-normalizado,observada,14,2022-11-16,calendário ou jogo (±1 dia),1.0233391847245137
+Brasil sem SP,Matrix Profile z-normalizado,observada,15,2020-12-03,outro,1.0220726646077407
+Brasil sem SP,Matrix Profile z-normalizado,observada,16,2021-01-03,outro,1.0184606933134028
+Brasil sem SP,Matrix Profile z-normalizado,observada,17,2020-06-30,outro,1.0051860983288148
+Brasil sem SP,Matrix Profile z-normalizado,observada,18,2021-02-16,calendário ou jogo (±1 dia),1.0051860983288148
+Brasil sem SP,Matrix Profile z-normalizado,observada,19,2020-09-30,outro,0.976068396964087
+Brasil sem SP,Matrix Profile z-normalizado,observada,20,2021-11-02,calendário ou jogo (±1 dia),0.9709317765181806
+Brasil sem SP,Matrix Profile z-normalizado,observada,21,2021-10-12,calendário ou jogo (±1 dia),0.9649148264024386
+Brasil sem SP,Matrix Profile z-normalizado,observada,22,2019-11-21,outro,0.9568706358620849
+Brasil sem SP,Matrix Profile z-normalizado,observada,23,2023-01-06,outro,0.9529666683179407
+Brasil sem SP,Matrix Profile z-normalizado,observada,24,2021-09-09,outro,0.9513060168125516
+Brasil sem SP,Matrix Profile z-normalizado,observada,25,2023-05-13,calendário ou jogo (±1 dia),0.9510931112354221
+Brasil sem SP,Matrix Profile z-normalizado,observada,26,2020-02-20,outro,0.9440787004715798
+Brasil sem SP,Matrix Profile z-normalizado,observada,27,2021-09-04,outro,0.942376170058341
+Brasil sem SP,Matrix Profile z-normalizado,observada,28,2020-04-29,outro,0.9284801821362302
+Brasil sem SP,Matrix Profile z-normalizado,observada,29,2020-11-29,outro,0.9240297511953582
+Brasil sem SP,Matrix Profile z-normalizado,observada,30,2020-03-24,outro,0.9223874572836482
+Brasil sem SP,MLP,observada,1,2022-11-03,semana da regra de cobertura,18.08303705851237
+Brasil sem SP,MLP,observada,2,2022-09-04,"outra semana com completude < 0,9",16.227184295654297
+Brasil sem SP,MLP,observada,3,2021-01-01,calendário ou jogo (±1 dia),16.056875864664715
+Brasil sem SP,MLP,observada,4,2020-01-01,calendário ou jogo (±1 dia),15.557840983072916
+Brasil sem SP,MLP,observada,5,2019-01-01,calendário ou jogo (±1 dia),15.120560010274252
+Brasil sem SP,MLP,observada,6,2022-09-11,semana da regra de cobertura,12.493898073832193
+Brasil sem SP,MLP,observada,7,2022-01-01,calendário ou jogo (±1 dia),11.408727010091146
+Brasil sem SP,MLP,observada,8,2024-01-01,calendário ou jogo (±1 dia),10.687152862548828
+Brasil sem SP,MLP,observada,9,2022-11-11,semana da regra de cobertura,10.580841700236002
+Brasil sem SP,MLP,observada,10,2019-12-25,calendário ou jogo (±1 dia),9.634908676147461
+Brasil sem SP,MLP,observada,11,2024-12-25,calendário ou jogo (±1 dia),9.503127098083496
+Brasil sem SP,MLP,observada,12,2020-03-24,outro,8.693247159322103
+Brasil sem SP,MLP,observada,13,2023-01-01,calendário ou jogo (±1 dia),8.41047445933024
+Brasil sem SP,MLP,observada,14,2022-11-15,calendário ou jogo (±1 dia),8.214795271555582
+Brasil sem SP,MLP,observada,15,2021-09-07,calendário ou jogo (±1 dia),8.105590979258219
+Brasil sem SP,MLP,observada,16,2021-12-26,calendário ou jogo (±1 dia),6.146726290384929
+Brasil sem SP,MLP,observada,17,2020-12-26,calendário ou jogo (±1 dia),6.145801703135173
+Brasil sem SP,MLP,observada,18,2022-08-31,"outra semana com completude < 0,9",6.078991413116455
+Brasil sem SP,MLP,observada,19,2022-11-24,calendário ou jogo (±1 dia),5.629829088846843
+Brasil sem SP,MLP,observada,20,2019-05-01,calendário ou jogo (±1 dia),5.520550727844238
+Brasil sem SP,MLP,observada,21,2020-04-29,outro,5.476330280303955
+Brasil sem SP,MLP,observada,22,2021-02-27,outro,4.945743083953857
+Brasil sem SP,MLP,observada,23,2022-01-10,outro,4.854460716247559
+Brasil sem SP,MLP,observada,24,2024-05-01,calendário ou jogo (±1 dia),4.801797707875569
+Brasil sem SP,MLP,observada,25,2020-04-06,outro,4.722718238830566
+Brasil sem SP,MLP,observada,26,2021-01-26,outro,4.638048013051351
+Brasil sem SP,MLP,observada,27,2019-01-20,outro,4.616924126942952
+Brasil sem SP,MLP,observada,28,2023-12-25,calendário ou jogo (±1 dia),4.574504375457764
+Brasil sem SP,MLP,observada,29,2022-11-28,calendário ou jogo (±1 dia),4.539530277252197
+Brasil sem SP,MLP,observada,30,2020-03-19,outro,4.4986491203308105
+Brasil sem SP,LSTM,observada,1,2022-11-03,semana da regra de cobertura,17.154993057250977
+Brasil sem SP,LSTM,observada,2,2021-01-01,calendário ou jogo (±1 dia),15.69064712524414
+Brasil sem SP,LSTM,observada,3,2020-01-01,calendário ou jogo (±1 dia),15.585418065388998
+Brasil sem SP,LSTM,observada,4,2022-09-04,"outra semana com completude < 0,9",15.502506891886393
+Brasil sem SP,LSTM,observada,5,2019-01-01,calendário ou jogo (±1 dia),14.998414993286133
+Brasil sem SP,LSTM,observada,6,2022-09-11,semana da regra de cobertura,11.800010999043783
+Brasil sem SP,LSTM,observada,7,2022-01-01,calendário ou jogo (±1 dia),11.705003102620443
+Brasil sem SP,LSTM,observada,8,2022-11-12,semana da regra de cobertura,11.467199007670084
+Brasil sem SP,LSTM,observada,9,2024-01-01,calendário ou jogo (±1 dia),11.064977327982584
+Brasil sem SP,LSTM,observada,10,2019-12-25,calendário ou jogo (±1 dia),9.521617571512857
+Brasil sem SP,LSTM,observada,11,2024-12-25,calendário ou jogo (±1 dia),9.442643801371256
+Brasil sem SP,LSTM,observada,12,2023-01-01,calendário ou jogo (±1 dia),8.99730650583903
+Brasil sem SP,LSTM,observada,13,2020-03-24,outro,8.39163589477539
+Brasil sem SP,LSTM,observada,14,2021-09-07,calendário ou jogo (±1 dia),8.006469249725342
+Brasil sem SP,LSTM,observada,15,2020-12-26,calendário ou jogo (±1 dia),6.672985076904297
+Brasil sem SP,LSTM,observada,16,2021-12-26,calendário ou jogo (±1 dia),6.283688386281331
+Brasil sem SP,LSTM,observada,17,2022-08-31,"outra semana com completude < 0,9",6.237723668416341
+Brasil sem SP,LSTM,observada,18,2022-11-16,calendário ou jogo (±1 dia),6.144445419311523
+Brasil sem SP,LSTM,observada,19,2019-05-01,calendário ou jogo (±1 dia),5.444571177164714
+Brasil sem SP,LSTM,observada,20,2020-04-29,outro,5.213291486104329
+Brasil sem SP,LSTM,observada,21,2024-03-29,calendário ou jogo (±1 dia),5.193344910939534
+Brasil sem SP,LSTM,observada,22,2023-12-25,calendário ou jogo (±1 dia),5.188114484151204
+Brasil sem SP,LSTM,observada,23,2022-01-07,outro,5.11072317759196
+Brasil sem SP,LSTM,observada,24,2021-02-27,outro,5.07281478246053
+Brasil sem SP,LSTM,observada,25,2024-05-01,calendário ou jogo (±1 dia),4.815964539845784
+Brasil sem SP,LSTM,observada,26,2021-01-26,outro,4.7409952481587725
+Brasil sem SP,LSTM,observada,27,2022-06-01,outro,4.684642155965169
+Brasil sem SP,LSTM,observada,28,2022-11-07,semana da regra de cobertura,4.354747772216797
+Brasil sem SP,LSTM,observada,29,2021-06-01,outro,4.309771219889323
+Brasil sem SP,LSTM,observada,30,2022-08-01,outro,4.21261739730835
+Brasil sem SP,TCN,observada,1,2022-11-03,semana da regra de cobertura,18.237843195597332
+Brasil sem SP,TCN,observada,2,2021-01-01,calendário ou jogo (±1 dia),15.159034729003906
+Brasil sem SP,TCN,observada,3,2019-01-01,calendário ou jogo (±1 dia),14.366066932678223
+Brasil sem SP,TCN,observada,4,2020-01-01,calendário ou jogo (±1 dia),13.970841407775879
+Brasil sem SP,TCN,observada,5,2022-09-04,"outra semana com completude < 0,9",13.650833129882812
+Brasil sem SP,TCN,observada,6,2022-09-11,semana da regra de cobertura,11.63869571685791
+Brasil sem SP,TCN,observada,7,2022-01-01,calendário ou jogo (±1 dia),10.913420677185059
+Brasil sem SP,TCN,observada,8,2024-01-01,calendário ou jogo (±1 dia),9.795262972513834
+Brasil sem SP,TCN,observada,9,2022-11-11,semana da regra de cobertura,9.592606544494629
+Brasil sem SP,TCN,observada,10,2019-12-25,calendário ou jogo (±1 dia),9.525829315185547
+Brasil sem SP,TCN,observada,11,2024-12-25,calendário ou jogo (±1 dia),9.329490025838217
+Brasil sem SP,TCN,observada,12,2020-03-24,outro,9.25176747639974
+Brasil sem SP,TCN,observada,13,2021-09-07,calendário ou jogo (±1 dia),8.234760443369547
+Brasil sem SP,TCN,observada,14,2023-01-01,calendário ou jogo (±1 dia),7.760854244232178
+Brasil sem SP,TCN,observada,15,2021-12-26,calendário ou jogo (±1 dia),6.7267069816589355
+Brasil sem SP,TCN,observada,16,2022-08-31,"outra semana com completude < 0,9",6.445253213246663
+Brasil sem SP,TCN,observada,17,2020-12-26,calendário ou jogo (±1 dia),6.3814670244852705
+Brasil sem SP,TCN,observada,18,2022-11-24,calendário ou jogo (±1 dia),5.952660481135051
+Brasil sem SP,TCN,observada,19,2022-01-07,outro,5.602208773295085
+Brasil sem SP,TCN,observada,20,2021-02-27,outro,5.567583084106445
+Brasil sem SP,TCN,observada,21,2024-03-29,calendário ou jogo (±1 dia),5.388291200002034
+Brasil sem SP,TCN,observada,22,2020-04-29,outro,5.275854428609212
+Brasil sem SP,TCN,observada,23,2022-09-25,outro,5.273602485656738
+Brasil sem SP,TCN,observada,24,2020-03-31,outro,5.054588953653972
+Brasil sem SP,TCN,observada,25,2019-05-01,calendário ou jogo (±1 dia),4.971991856892903
+Brasil sem SP,TCN,observada,26,2024-05-01,calendário ou jogo (±1 dia),4.906639734903972
+Brasil sem SP,TCN,observada,27,2022-06-01,outro,4.834436098734538
+Brasil sem SP,TCN,observada,28,2019-01-20,outro,4.773049513498942
+Brasil sem SP,TCN,observada,29,2020-03-19,outro,4.656830946604411
+Brasil sem SP,TCN,observada,30,2019-03-27,outro,4.558215459187825
+Brasil sem SP,baseline sazonal causal,corrigida,1,2021-01-01,calendário ou jogo (±1 dia),1.183544540252063
+Brasil sem SP,baseline sazonal causal,corrigida,2,2020-01-01,calendário ou jogo (±1 dia),1.174677584350805
+Brasil sem SP,baseline sazonal causal,corrigida,3,2019-01-01,calendário ou jogo (±1 dia),1.1597865758543895
+Brasil sem SP,baseline sazonal causal,corrigida,4,2020-03-24,outro,0.8963556071677461
+Brasil sem SP,baseline sazonal causal,corrigida,5,2022-01-01,calendário ou jogo (±1 dia),0.7779886658853696
+Brasil sem SP,baseline sazonal causal,corrigida,6,2024-01-01,calendário ou jogo (±1 dia),0.7573788376861845
+Brasil sem SP,baseline sazonal causal,corrigida,7,2024-12-25,calendário ou jogo (±1 dia),0.750001337550418
+Brasil sem SP,baseline sazonal causal,corrigida,8,2023-01-01,calendário ou jogo (±1 dia),0.7239194355310437
+Brasil sem SP,baseline sazonal causal,corrigida,9,2019-12-25,calendário ou jogo (±1 dia),0.7141327046714467
+Brasil sem SP,baseline sazonal causal,corrigida,10,2021-12-26,calendário ou jogo (±1 dia),0.519888908189742
+Brasil sem SP,baseline sazonal causal,corrigida,11,2020-12-25,calendário ou jogo (±1 dia),0.5144671583202927
+Brasil sem SP,baseline sazonal causal,corrigida,12,2021-09-07,calendário ou jogo (±1 dia),0.5051123502431212
+Brasil sem SP,baseline sazonal causal,corrigida,13,2020-03-29,outro,0.4706583802087314
+Brasil sem SP,baseline sazonal causal,corrigida,14,2020-08-22,outro,0.4086998243145272
+Brasil sem SP,baseline sazonal causal,corrigida,15,2019-03-27,outro,0.4059283601578061
+Brasil sem SP,baseline sazonal causal,corrigida,16,2020-03-19,outro,0.4048833160652814
+Brasil sem SP,baseline sazonal causal,corrigida,17,2022-01-08,outro,0.3971803122664994
+Brasil sem SP,baseline sazonal causal,corrigida,18,2021-02-27,outro,0.3872276651890356
+Brasil sem SP,baseline sazonal causal,corrigida,19,2020-01-22,outro,0.3807914102390342
+Brasil sem SP,baseline sazonal causal,corrigida,20,2019-05-01,calendário ou jogo (±1 dia),0.3733481231482898
+Brasil sem SP,baseline sazonal causal,corrigida,21,2024-03-28,calendário ou jogo (±1 dia),0.36635769650723393
+Brasil sem SP,baseline sazonal causal,corrigida,22,2020-04-06,outro,0.365644449681616
+Brasil sem SP,baseline sazonal causal,corrigida,23,2020-11-29,outro,0.36339543123009754
+Brasil sem SP,baseline sazonal causal,corrigida,24,2020-04-21,calendário ou jogo (±1 dia),0.361971442079855
+Brasil sem SP,baseline sazonal causal,corrigida,25,2022-07-20,outro,0.3601819307848837
+Brasil sem SP,baseline sazonal causal,corrigida,26,2021-01-22,outro,0.35722588932594856
+Brasil sem SP,baseline sazonal causal,corrigida,27,2024-08-01,outro,0.3568365470271715
+Brasil sem SP,baseline sazonal causal,corrigida,28,2021-07-20,outro,0.35470117815445246
+Brasil sem SP,baseline sazonal causal,corrigida,29,2024-05-29,calendário ou jogo (±1 dia),0.3514065740006487
+Brasil sem SP,baseline sazonal causal,corrigida,30,2020-04-17,outro,0.34812889719929707
+Brasil sem SP,STL,corrigida,1,2024-12-25,calendário ou jogo (±1 dia),19.52081488753135
+Brasil sem SP,STL,corrigida,2,2023-01-01,calendário ou jogo (±1 dia),19.092796760255077
+Brasil sem SP,STL,corrigida,3,2019-01-01,calendário ou jogo (±1 dia),18.872181248054225
+Brasil sem SP,STL,corrigida,4,2021-01-01,calendário ou jogo (±1 dia),18.402773277845107
+Brasil sem SP,STL,corrigida,5,2020-01-01,calendário ou jogo (±1 dia),17.873676267064663
+Brasil sem SP,STL,corrigida,6,2024-01-01,calendário ou jogo (±1 dia),17.4803744507793
+Brasil sem SP,STL,corrigida,7,2019-12-18,outro,15.756292639753733
+Brasil sem SP,STL,corrigida,8,2022-01-01,calendário ou jogo (±1 dia),14.677975854889324
+Brasil sem SP,STL,corrigida,9,2020-04-28,outro,11.890299076507906
+Brasil sem SP,STL,corrigida,10,2020-03-21,outro,11.73691513457542
+Brasil sem SP,STL,corrigida,11,2020-12-01,outro,11.735716350875315
+Brasil sem SP,STL,corrigida,12,2019-05-01,calendário ou jogo (±1 dia),11.320190575818888
+Brasil sem SP,STL,corrigida,13,2022-01-08,outro,11.114786661405967
+Brasil sem SP,STL,corrigida,14,2021-09-07,calendário ou jogo (±1 dia),10.606311971821494
+Brasil sem SP,STL,corrigida,15,2020-04-10,calendário ou jogo (±1 dia),9.821693868203464
+Brasil sem SP,STL,corrigida,16,2020-12-26,calendário ou jogo (±1 dia),9.773209956116885
+Brasil sem SP,STL,corrigida,17,2021-01-26,outro,9.369578056220154
+Brasil sem SP,STL,corrigida,18,2021-06-01,outro,9.20648387887441
+Brasil sem SP,STL,corrigida,19,2024-03-28,calendário ou jogo (±1 dia),9.143363680651165
+Brasil sem SP,STL,corrigida,20,2021-05-14,outro,9.046923419240612
+Brasil sem SP,STL,corrigida,21,2024-05-02,calendário ou jogo (±1 dia),8.95228647255133
+Brasil sem SP,STL,corrigida,22,2019-01-08,outro,8.887277772711498
+Brasil sem SP,STL,corrigida,23,2023-10-12,calendário ou jogo (±1 dia),8.836323322922986
+Brasil sem SP,STL,corrigida,24,2019-08-10,calendário ou jogo (±1 dia),8.629411740424873
+Brasil sem SP,STL,corrigida,25,2019-06-20,calendário ou jogo (±1 dia),8.601991076433977
+Brasil sem SP,STL,corrigida,26,2022-12-25,calendário ou jogo (±1 dia),8.572880916119043
+Brasil sem SP,STL,corrigida,27,2020-01-10,outro,8.538237870599579
+Brasil sem SP,STL,corrigida,28,2021-05-01,calendário ou jogo (±1 dia),8.493811491391035
+Brasil sem SP,STL,corrigida,29,2020-02-25,calendário ou jogo (±1 dia),8.431573747847617
+Brasil sem SP,STL,corrigida,30,2021-01-08,outro,8.265502167887902
+Brasil sem SP,Matrix Profile sem normalização,corrigida,1,2019-12-30,calendário ou jogo (±1 dia),0.6044192262573874
+Brasil sem SP,Matrix Profile sem normalização,corrigida,2,2022-01-04,outro,0.5990863021411368
+Brasil sem SP,Matrix Profile sem normalização,corrigida,3,2020-01-04,outro,0.5793394975490455
+Brasil sem SP,Matrix Profile sem normalização,corrigida,4,2021-01-04,outro,0.5550431270479812
+Brasil sem SP,Matrix Profile sem normalização,corrigida,5,2023-01-01,calendário ou jogo (±1 dia),0.5533758752076363
+Brasil sem SP,Matrix Profile sem normalização,corrigida,6,2019-01-03,outro,0.5526673204671585
+Brasil sem SP,Matrix Profile sem normalização,corrigida,7,2020-12-29,outro,0.5323267357963193
+Brasil sem SP,Matrix Profile sem normalização,corrigida,8,2021-12-30,calendário ou jogo (±1 dia),0.5241552073346148
+Brasil sem SP,Matrix Profile sem normalização,corrigida,9,2019-12-24,calendário ou jogo (±1 dia),0.5034027626857449
+Brasil sem SP,Matrix Profile sem normalização,corrigida,10,2023-12-30,calendário ou jogo (±1 dia),0.4978142826058619
+Brasil sem SP,Matrix Profile sem normalização,corrigida,11,2024-01-04,outro,0.46179433200213965
+Brasil sem SP,Matrix Profile sem normalização,corrigida,12,2024-12-22,outro,0.44575755944896905
+Brasil sem SP,Matrix Profile sem normalização,corrigida,13,2024-12-28,outro,0.4450894248086767
+Brasil sem SP,Matrix Profile sem normalização,corrigida,14,2020-12-23,calendário ou jogo (±1 dia),0.4424754084498974
+Brasil sem SP,Matrix Profile sem normalização,corrigida,15,2020-04-28,outro,0.41845768780221887
+Brasil sem SP,Matrix Profile sem normalização,corrigida,16,2020-03-24,outro,0.40953505157741515
+Brasil sem SP,Matrix Profile sem normalização,corrigida,17,2020-04-07,outro,0.3789445887478432
+Brasil sem SP,Matrix Profile sem normalização,corrigida,18,2020-05-08,outro,0.36395349991303166
+Brasil sem SP,Matrix Profile sem normalização,corrigida,19,2019-05-02,calendário ou jogo (±1 dia),0.3474576952044403
+Brasil sem SP,Matrix Profile sem normalização,corrigida,20,2020-03-20,outro,0.3435265860530134
+Brasil sem SP,Matrix Profile sem normalização,corrigida,21,2019-04-28,outro,0.33708957696891345
+Brasil sem SP,Matrix Profile sem normalização,corrigida,22,2020-05-02,calendário ou jogo (±1 dia),0.3309645537863718
+Brasil sem SP,Matrix Profile sem normalização,corrigida,23,2021-09-04,outro,0.33028598897606576
+Brasil sem SP,Matrix Profile sem normalização,corrigida,24,2021-09-09,outro,0.32387532571715244
+Brasil sem SP,Matrix Profile sem normalização,corrigida,25,2024-04-29,outro,0.3223856366523754
+Brasil sem SP,Matrix Profile sem normalização,corrigida,26,2024-03-29,calendário ou jogo (±1 dia),0.3219128190367429
+Brasil sem SP,Matrix Profile sem normalização,corrigida,27,2020-04-11,calendário ou jogo (±1 dia),0.3055328219289417
+Brasil sem SP,Matrix Profile sem normalização,corrigida,28,2020-06-29,outro,0.3020491038586509
+Brasil sem SP,Matrix Profile sem normalização,corrigida,29,2023-05-11,outro,0.30146919031955005
+Brasil sem SP,Matrix Profile sem normalização,corrigida,30,2020-04-19,outro,0.3008393707195773
+Brasil sem SP,Matrix Profile z-normalizado,corrigida,1,2020-03-20,outro,1.5105238893174198
+Brasil sem SP,Matrix Profile z-normalizado,corrigida,2,2022-04-18,outro,1.3471974312863784
+Brasil sem SP,Matrix Profile z-normalizado,corrigida,3,2021-02-25,outro,1.2924047699432484
+Brasil sem SP,Matrix Profile z-normalizado,corrigida,4,2019-04-30,calendário ou jogo (±1 dia),1.289821814757658
+Brasil sem SP,Matrix Profile z-normalizado,corrigida,5,2024-05-01,calendário ou jogo (±1 dia),1.2882431336478373
+Brasil sem SP,Matrix Profile z-normalizado,corrigida,6,2020-12-24,calendário ou jogo (±1 dia),1.2859193164290075
+Brasil sem SP,Matrix Profile z-normalizado,corrigida,7,2020-02-24,calendário ou jogo (±1 dia),1.2218138800847083
+Brasil sem SP,Matrix Profile z-normalizado,corrigida,8,2022-04-14,calendário ou jogo (±1 dia),1.2125120472914388
+Brasil sem SP,Matrix Profile z-normalizado,corrigida,9,2024-05-24,outro,1.1841633719381837
+Brasil sem SP,Matrix Profile z-normalizado,corrigida,10,2020-08-21,outro,1.1291495511174294
+Brasil sem SP,Matrix Profile z-normalizado,corrigida,11,2019-08-19,outro,1.0564649513781044
+Brasil sem SP,Matrix Profile z-normalizado,corrigida,12,2020-03-24,outro,1.0367651717036437
+Brasil sem SP,Matrix Profile z-normalizado,corrigida,13,2022-11-16,calendário ou jogo (±1 dia),1.0361321626264004
+Brasil sem SP,Matrix Profile z-normalizado,corrigida,14,2021-02-17,calendário ou jogo (±1 dia),0.993356153930283
+Brasil sem SP,Matrix Profile z-normalizado,corrigida,15,2020-12-03,outro,0.9855527401714147
+Brasil sem SP,Matrix Profile z-normalizado,corrigida,16,2020-02-20,outro,0.9668806963797343
+Brasil sem SP,Matrix Profile z-normalizado,corrigida,17,2023-01-06,outro,0.9595564267077515
+Brasil sem SP,Matrix Profile z-normalizado,corrigida,18,2020-09-30,outro,0.9576717496379884
+Brasil sem SP,Matrix Profile z-normalizado,corrigida,19,2021-09-09,outro,0.9558921504881012
+Brasil sem SP,Matrix Profile z-normalizado,corrigida,20,2021-01-03,outro,0.954282120986913
+Brasil sem SP,Matrix Profile z-normalizado,corrigida,21,2023-05-13,calendário ou jogo (±1 dia),0.9475701351645847
+Brasil sem SP,Matrix Profile z-normalizado,corrigida,22,2021-09-04,outro,0.94536431366386
+Brasil sem SP,Matrix Profile z-normalizado,corrigida,23,2020-06-25,outro,0.945237097959591
+Brasil sem SP,Matrix Profile z-normalizado,corrigida,24,2020-04-29,outro,0.9405449879757569
+Brasil sem SP,Matrix Profile z-normalizado,corrigida,25,2019-11-21,outro,0.9390949831054248
+Brasil sem SP,Matrix Profile z-normalizado,corrigida,26,2021-10-12,calendário ou jogo (±1 dia),0.9371386963310007
+Brasil sem SP,Matrix Profile z-normalizado,corrigida,27,2021-11-02,calendário ou jogo (±1 dia),0.9371386963310007
+Brasil sem SP,Matrix Profile z-normalizado,corrigida,28,2020-05-03,outro,0.9369169124484331
+Brasil sem SP,Matrix Profile z-normalizado,corrigida,29,2020-11-29,outro,0.9310038587256011
+Brasil sem SP,Matrix Profile z-normalizado,corrigida,30,2020-06-30,outro,0.930042597811662
+Brasil sem SP,MLP,corrigida,1,2021-01-01,calendário ou jogo (±1 dia),16.225551923116047
+Brasil sem SP,MLP,corrigida,2,2020-01-01,calendário ou jogo (±1 dia),15.520248095194498
+Brasil sem SP,MLP,corrigida,3,2019-01-01,calendário ou jogo (±1 dia),14.555068651835123
+Brasil sem SP,MLP,corrigida,4,2022-01-01,calendário ou jogo (±1 dia),11.44693915049235
+Brasil sem SP,MLP,corrigida,5,2024-01-01,calendário ou jogo (±1 dia),11.010180791219076
+Brasil sem SP,MLP,corrigida,6,2024-12-25,calendário ou jogo (±1 dia),9.417527834574381
+Brasil sem SP,MLP,corrigida,7,2019-12-25,calendário ou jogo (±1 dia),9.28265126546224
+Brasil sem SP,MLP,corrigida,8,2023-01-01,calendário ou jogo (±1 dia),8.569064776102701
+Brasil sem SP,MLP,corrigida,9,2020-03-24,outro,8.488192558288574
+Brasil sem SP,MLP,corrigida,10,2021-09-07,calendário ou jogo (±1 dia),8.202031453450521
+Brasil sem SP,MLP,corrigida,11,2020-12-25,calendário ou jogo (±1 dia),6.369701544443767
+Brasil sem SP,MLP,corrigida,12,2021-12-26,calendário ou jogo (±1 dia),5.957634925842285
+Brasil sem SP,MLP,corrigida,13,2020-04-29,outro,5.587514241536458
+Brasil sem SP,MLP,corrigida,14,2019-05-01,calendário ou jogo (±1 dia),5.2461174329121905
+Brasil sem SP,MLP,corrigida,15,2022-01-10,outro,4.814283847808838
+Brasil sem SP,MLP,corrigida,16,2024-05-01,calendário ou jogo (±1 dia),4.7716623942057295
+Brasil sem SP,MLP,corrigida,17,2020-04-06,outro,4.766714413960774
+Brasil sem SP,MLP,corrigida,18,2021-02-27,outro,4.759825229644775
+Brasil sem SP,MLP,corrigida,19,2021-01-26,outro,4.72437063852946
+Brasil sem SP,MLP,corrigida,20,2023-12-25,calendário ou jogo (±1 dia),4.709739526112874
+Brasil sem SP,MLP,corrigida,21,2020-03-17,outro,4.703712463378906
+Brasil sem SP,MLP,corrigida,22,2022-06-01,outro,4.45389191309611
+Brasil sem SP,MLP,corrigida,23,2020-12-01,outro,4.423742135365804
+Brasil sem SP,MLP,corrigida,24,2019-01-20,outro,4.392307281494141
+Brasil sem SP,MLP,corrigida,25,2024-11-19,outro,4.32492717107137
+Brasil sem SP,MLP,corrigida,26,2019-03-27,outro,4.2848273913065595
+Brasil sem SP,MLP,corrigida,27,2022-08-01,outro,4.161518096923828
+Brasil sem SP,MLP,corrigida,28,2021-07-01,outro,4.101637045542399
+Brasil sem SP,MLP,corrigida,29,2022-10-12,calendário ou jogo (±1 dia),4.0709482828776045
+Brasil sem SP,MLP,corrigida,30,2024-08-01,outro,4.023400863011678
+Brasil sem SP,LSTM,corrigida,1,2021-01-01,calendário ou jogo (±1 dia),15.688340822855631
+Brasil sem SP,LSTM,corrigida,2,2020-01-01,calendário ou jogo (±1 dia),15.511229197184244
+Brasil sem SP,LSTM,corrigida,3,2019-01-01,calendário ou jogo (±1 dia),14.89236068725586
+Brasil sem SP,LSTM,corrigida,4,2022-01-01,calendário ou jogo (±1 dia),11.594425837198893
+Brasil sem SP,LSTM,corrigida,5,2024-01-01,calendário ou jogo (±1 dia),11.352564811706543
+Brasil sem SP,LSTM,corrigida,6,2024-12-25,calendário ou jogo (±1 dia),9.643990198771158
+Brasil sem SP,LSTM,corrigida,7,2019-12-25,calendário ou jogo (±1 dia),9.462052981058756
+Brasil sem SP,LSTM,corrigida,8,2023-01-01,calendário ou jogo (±1 dia),8.961337407430014
+Brasil sem SP,LSTM,corrigida,9,2020-03-24,outro,8.11836051940918
+Brasil sem SP,LSTM,corrigida,10,2021-09-07,calendário ou jogo (±1 dia),7.993620236714681
+Brasil sem SP,LSTM,corrigida,11,2020-12-25,calendário ou jogo (±1 dia),6.515257835388184
+Brasil sem SP,LSTM,corrigida,12,2021-12-26,calendário ou jogo (±1 dia),6.008973598480225
+Brasil sem SP,LSTM,corrigida,13,2019-05-01,calendário ou jogo (±1 dia),5.483164469401042
+Brasil sem SP,LSTM,corrigida,14,2023-12-25,calendário ou jogo (±1 dia),5.307538350423177
+Brasil sem SP,LSTM,corrigida,15,2020-04-29,outro,5.299764156341553
+Brasil sem SP,LSTM,corrigida,16,2022-01-07,outro,4.901991526285808
+Brasil sem SP,LSTM,corrigida,17,2021-02-27,outro,4.853666305541992
+Brasil sem SP,LSTM,corrigida,18,2024-05-01,calendário ou jogo (±1 dia),4.797132809956868
+Brasil sem SP,LSTM,corrigida,19,2022-06-01,outro,4.7141006787618
+Brasil sem SP,LSTM,corrigida,20,2021-01-26,outro,4.681012153625488
+Brasil sem SP,LSTM,corrigida,21,2021-06-01,outro,4.292574564615886
+Brasil sem SP,LSTM,corrigida,22,2020-03-19,outro,4.09346063931783
+Brasil sem SP,LSTM,corrigida,23,2020-12-01,outro,4.078638474146525
+Brasil sem SP,LSTM,corrigida,24,2022-08-01,outro,4.055613915125529
+Brasil sem SP,LSTM,corrigida,25,2019-03-27,outro,4.0169784228007
+Brasil sem SP,LSTM,corrigida,26,2021-02-18,calendário ou jogo (±1 dia),3.9703245162963867
+Brasil sem SP,LSTM,corrigida,27,2022-03-01,calendário ou jogo (±1 dia),3.959908405939738
+Brasil sem SP,LSTM,corrigida,28,2020-04-10,calendário ou jogo (±1 dia),3.9558008511861167
+Brasil sem SP,LSTM,corrigida,29,2022-07-01,outro,3.9494434197743735
+Brasil sem SP,LSTM,corrigida,30,2020-03-31,outro,3.927454392115275
+Brasil sem SP,TCN,corrigida,1,2021-01-01,calendário ou jogo (±1 dia),15.629913330078125
+Brasil sem SP,TCN,corrigida,2,2019-01-01,calendário ou jogo (±1 dia),14.045717239379883
+Brasil sem SP,TCN,corrigida,3,2020-01-01,calendário ou jogo (±1 dia),13.521032015482584
+Brasil sem SP,TCN,corrigida,4,2022-01-01,calendário ou jogo (±1 dia),10.818204243977865
+Brasil sem SP,TCN,corrigida,5,2024-12-25,calendário ou jogo (±1 dia),9.511678377787272
+Brasil sem SP,TCN,corrigida,6,2024-01-01,calendário ou jogo (±1 dia),9.380987803141275
+Brasil sem SP,TCN,corrigida,7,2019-12-25,calendário ou jogo (±1 dia),9.279425938924154
+Brasil sem SP,TCN,corrigida,8,2020-03-24,outro,8.866271336873373
+Brasil sem SP,TCN,corrigida,9,2021-09-07,calendário ou jogo (±1 dia),8.658837954203287
+Brasil sem SP,TCN,corrigida,10,2023-01-01,calendário ou jogo (±1 dia),8.337436199188232
+Brasil sem SP,TCN,corrigida,11,2021-12-26,calendário ou jogo (±1 dia),6.126190821329753
+Brasil sem SP,TCN,corrigida,12,2020-12-26,calendário ou jogo (±1 dia),5.948987166086833
+Brasil sem SP,TCN,corrigida,13,2021-02-27,outro,5.46236006418864
+Brasil sem SP,TCN,corrigida,14,2020-04-29,outro,5.448166847229004
+Brasil sem SP,TCN,corrigida,15,2022-01-07,outro,5.150722503662109
+Brasil sem SP,TCN,corrigida,16,2019-05-01,calendário ou jogo (±1 dia),4.880443890889485
+Brasil sem SP,TCN,corrigida,17,2022-06-01,outro,4.8699954350789385
+Brasil sem SP,TCN,corrigida,18,2020-03-19,outro,4.82832129796346
+Brasil sem SP,TCN,corrigida,19,2024-05-01,calendário ou jogo (±1 dia),4.79602066675822
+Brasil sem SP,TCN,corrigida,20,2020-03-31,outro,4.791340192159017
+Brasil sem SP,TCN,corrigida,21,2023-12-25,calendário ou jogo (±1 dia),4.580080350240071
+Brasil sem SP,TCN,corrigida,22,2021-06-01,outro,4.534897009531657
+Brasil sem SP,TCN,corrigida,23,2019-03-27,outro,4.48314634958903
+Brasil sem SP,TCN,corrigida,24,2019-01-20,outro,4.477191845575969
+Brasil sem SP,TCN,corrigida,25,2021-05-01,calendário ou jogo (±1 dia),4.440227349599202
+Brasil sem SP,TCN,corrigida,26,2022-07-01,outro,4.417918841044108
+Brasil sem SP,TCN,corrigida,27,2022-08-01,outro,4.133379777272542
+Brasil sem SP,TCN,corrigida,28,2020-12-01,outro,4.11601988474528
+Brasil sem SP,TCN,corrigida,29,2024-11-19,outro,4.0607545375823975
+Brasil sem SP,TCN,corrigida,30,2022-09-01,"outra semana com completude < 0,9",4.042985280354817

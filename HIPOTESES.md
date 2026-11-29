@@ -469,6 +469,108 @@ Previsões, por unidade:
 
 SP é a unidade em que a correção foi desenvolvida; nela o resultado é descritivo. O conjunto ficou fora do desenvolvimento da correção. Os detectores não têm nenhum parâmetro escolhido aqui.
 
+### Resultado da etapa 8 (25/11/2026)
+
+O plano acima foi commitado às 15h15 de 25/11/2026 (commit `2299d56`), antes de os três scripts existirem. Tabelas e logs em `resultados/revisao/`.
+
+**R1. O pressuposto da camada 3** (50 réplicas, de 179 a 289 janelas por tipo e unidade; `r1_pressuposto_controle.csv`).
+
+| Medida | SP | MG | RJ | PR | RS | Brasil sem SP |
+|---|---|---|---|---|---|---|
+| (a) Queda real só no recorte: fração da queda reposta | 1,2% | 0,3% | 1,0% | 1,2% | −0,2% | 1,5% |
+| (b) Queda só no controle: excesso do corrigido | +80,8% | +82,9% | +57,2% | +64,4% | +44,8% | +79,6% |
+| (b) Semanas em que a camada 3 abriu episódio | 96% | 92% | 59% | 54% | 47% | 98% |
+| (c) Recorte −50%, controle −25%: viés sem correção → três camadas | −41,8% → −34,9% | −43,3% → −36,6% | −42,5% → −40,9% | −41,9% → −39,9% | −35,4% → −32,6% | −41,1% → −28,7% |
+| (d) Recorte −25%, controle −50%: viés sem correção → três camadas | −21,0% → +39,5% | −21,7% → +43,7% | −21,5% → +20,8% | −20,9% → +30,8% | −18,1% → +14,6% | −20,6% → +38,6% |
+
+- **R1a valeu:** a fração reposta ficou em até 1,5% (previsto: até 10%). Descontada a correção que o método já faz nessas semanas sem a injeção, fica entre −1,1% e +0,3%.
+- **R1b valeu, e é pior do que eu previa nos estados menores:** excesso de +45% a +83%; previsto +50% ou mais em SP, MG e conjunto e "menor" no PR e no RS. No PR foi +64%.
+- **R1c e R1d:** em (c) a camada 3 abre episódio em só 25% das semanas de SP e 65% das do conjunto (uma queda de 25% no controle fica perto do limiar de 0,85), e o método quase não corrige. Em (d) o método passa do ponto: o erro absoluto com as três camadas (29% a 46%) é maior que o erro sem correção (18% a 22%) em todas as unidades. A previsão aritmética (+50%) dava um pouco mais que o observado (+15% a +44%).
+
+**Leitura.** O método não apaga uma queda que é só do recorte, mas erra, e muito, quando o controle cai sozinho ou cai mais que o recorte. Nesses casos é pior corrigir do que não corrigir. A avaliação da etapa 7 não via isso porque toda falha injetada respeitava o pressuposto.
+
+**R2. Distorção com todas as semanas** (`r2_mudanca_todas_as_semanas.csv`, 2018–2024, dados reais).
+
+| Unidade | Mudança média, todas as semanas | Mudança média, semanas com completude ≥ 90% | Semanas com mudança > 1% | > 5% | Fração do volume corrigido nas semanas com completude < 90% |
+|---|---|---|---|---|---|
+| SP | 7,6% | 2,0% | 58% | 18% | 63% |
+| MG | 2,3% | 0,2% | 5% | 2% | 81% |
+| RJ | 4,5% | 1,6% | 41% | 14% | 42% |
+| PR | 3,2% | 1,4% | 33% | 14% | 34% |
+| RS | 1,7% | 0,6% | 17% | 6% | 56% |
+| Brasil sem SP | 3,0% | 1,5% | 53% | 3% | 34% |
+
+Se todas as correções dos dados reais fossem indevidas, a distorção média iria de 1,7% a 7,6%, acima do limite de 3% de P2 em SP, RJ e PR. P2 (0,6% a 1,8%) mede só a estabilidade das semanas que o método deixa quase intactas. A última coluna foi acrescentada depois da primeira rodada. O artigo dizia que a correção de SP "se concentra em 34 das 365 semanas"; o certo é que 63% do volume corrigido está nelas.
+
+**R3. Resto do país** (22 UFs; 330.838 notificações no recorte; 621 do recorte e 403 do controle por semana; `r3_resto_do_pais_*.csv`). Erro médio do total da janela nas falhas visíveis: 33,3% sem correção, 19,0% com casos por município notificante, 16,3% com regra de cobertura + imputação e **8,5%** com as três camadas (966 janelas). Distorção nas semanas normais: 1,1%. Evento: 1,008. **P1, P2 e P3 valeriam**, como previsto. Não altera o veredito dos critérios congelados.
+
+**R4. Copa por edição** (`r4_copa_por_edicao.csv`, `r4_copa_placebos.csv`).
+
+| Termo | Série observada | Série corrigida | Diferença |
+|---|---|---|---|
+| Agregado, 2011–2024 (17 jogos) | +33,4% (+16,4 a +52,9) | +17,8% (+6,7 a +29,9) | −15,6 |
+| 2014 (7 jogos) | +44,9% (+23,0 a +70,8) | +35,7% (+17,4 a +56,8) | −9,3 |
+| 2018 (5 jogos) | +27,9% (+14,0 a +43,5) | +20,6% (+9,5 a +32,9) | −7,3 |
+| Novembro de 2022 (2 jogos) | +47,3% (−6,3 a +131,5) | −0,5% (−12,6 a +13,2) | −47,8 |
+| Dezembro de 2022 (3 jogos) | +23,8% (+9,4 a +40,2) | +16,1% (+6,6 a +26,5) | −7,7 |
+| Agregado, sem novembro e dezembro de 2022 (12 jogos) | +28,2% (+15,8 a +41,9) | +28,0% (+15,5 a +41,9) | −0,2 |
+
+- **R4a não valeu:** 2014 e 2018 mudaram 9,3 e 7,3 pontos (previsto: menos de 3).
+- **R4b valeu:** novembro de 2022 caiu 47,8 pontos (previsto: mais de 20).
+- **R4c não valeu:** dezembro de 2022 mudou 7,7 pontos (previsto: menos de 5).
+- **R4d valeu:** sem novembro e dezembro de 2022, a diferença é de 0,2 ponto (previsto: menos de 3).
+
+**Por que R4a e R4c falharam (verificação feita depois de ver o resultado; `r4_copa_termos_por_edicao.csv`).** R4a e R4d parecem se contradizer: os efeitos de 2014 e 2018 mudam no modelo por edição, mas o efeito agregado sem 2022 não muda. A explicação é que a véspera, o dia seguinte e o período da Copa são termos comuns às três edições. A lacuna de novembro de 2022 infla o termo do período na série observada, e isso desloca os efeitos fixos dos meses das outras Copas. Com esses três termos abertos por edição, os efeitos de 2014 e de 2018 ficam iguais nas duas séries (+42,2% e +41,0%; +20,4% e +20,7%). Dezembro de 2022 continua mudando (+31,1% → +14,8%), porque os termos de véspera, dia seguinte e período de 2022 são comuns a novembro e dezembro.
+
+**O que muda no artigo.** A explicação anterior ("a lacuna derruba a média de novembro") está certa quanto à origem e incompleta quanto ao alcance: a contaminação entra por novembro de 2022 e se espalha pelos termos comuns. A frase "o efeito cai pela metade" sai. Entram: toda a diferença entre as séries vem da Copa de 2022; o efeito difere entre as edições; e os placebos. **Placebos:** na série observada, nenhum de 11 placebos tem efeito maior que o real (p por posição = 0,083) e 3 têm p < 0,05; na corrigida, 1 de 11 é maior (+19,2% contra +17,8%; p por posição = 0,167) e 2 têm p < 0,05. Com a série corrigida a evidência do efeito fica mais fraca.
+
+**R5. Diagnóstico de SP** (`r5_sp_*.csv`).
+
+- **Queda por grupo.** Nos dois episódios, a razão entre a semana e a mediana das 13 semanas anteriores foi, no recorte: capital 0,41 a 0,85; demais municípios grandes 0,28 a 0,73; outros 0,21 a 0,60; todos 0,32 a 0,71. No controle: capital 0,43 a 0,86; grandes 0,29 a 0,70; outros 0,16 a 0,57; todos 0,36 a 0,62. O artigo dizia "entre 30% e 65%" de queda nos três grupos; os grupos caem, mas os pequenos caem mais que a capital.
+- **Recorte e controle.** Em 2019 o controle caiu mais que o recorte em todas as semanas (diferença de 2 a 8,5 pontos); em 2020 caiu menos em quatro das sete semanas. O artigo dizia "na mesma proporção"; o certo é "em proporção parecida".
+- **Municípios notificantes (acréscimo ao plano, escrito no script antes de ver qualquer saída).** Afinei cada semana de referência na razão de volume da semana do episódio e contei os municípios notificantes. Em 11 das 12 semanas o observado fica abaixo do percentil 5 da simulação (por exemplo, 51 contra 81 a 105 na semana terminada em 24/11/2019). **Isso contradiz o que eu tinha escrito** em 24/11 e no artigo: a regra de cobertura não dispara só porque municípios pequenos ficam sem notificações por acaso. Há municípios que somem por inteiro. As quedas de 2019 e de 2020 são uma perda que atinge todos os grupos somada a municípios ausentes.
+- **A série corrigida nesses episódios (acrescentado depois da primeira rodada).** Em 2019 a série corrigida fica de 2% a 24% acima da mediana das 13 semanas anteriores (média de 14%); em 2020, de 17% abaixo a 9% acima (média de 3% abaixo). Nas mesmas semanas do ano de 2018, 2021, 2023 e 2024, a série observada fica de 0% a 14% acima (2019) e de 2% a 6% acima (2020). O valor de 2019 está no alto da faixa sazonal: pode haver sobrecorreção, que é o caso (d) de R1 nos dados reais.
+- **Camada 2.** Em 191 das 365 semanas há algum município em baixa. Os testados sozinhos (esperado de 5 ou mais) são 34 municípios e 275 município-semanas, com 66% do déficit; o grupo dos pequenos foi marcado em 17 semanas. Cinco municípios somam 50% do déficit. O exemplo do artigo ("de 20–30 para 2–5 por semana") é o município 353060: esperado de 26 (23 a 33) e observado de 5,5 (4 a 8) em 42 semanas. Há também o caso contrário: o município 352710 tem zero notificações em 260 das 365 semanas e até 29 numa semana, e o painel o marca em baixa em 50 semanas, repondo 7,5 casos por semana em média. É um município que notifica em lotes, e a correção ali é provavelmente indevida.
+
+**R6. Detectores sobre a série observada e a corrigida** (`r6_*.csv`; 108 redes por unidade e série; 30 réplicas de injeção por unidade; rodou uma vez).
+
+Injeção, fração dos dias acima do limiar de 1% de falso alarme (série observada → corrigida; entre parênteses, o erro-padrão entre réplicas):
+
+| Detector | SP: dias de falha | SP: eventos | Brasil sem SP: dias de falha | Brasil sem SP: eventos |
+|---|---|---|---|---|
+| Baseline sazonal causal | 23,2% (1,3) → 4,2% (0,5) | 0,0% → 11,7% (4,2) | 29,0% (1,0) → 4,6% (0,8) | 10,0% (3,3) → 50,0% (5,8) |
+| STL | 21,6% (1,3) → 2,9% (0,4) | 8,3% (4,8) → 5,0% (3,7) | 17,3% (0,7) → 3,4% (0,3) | 62,2% (5,1) → 62,8% (5,6) |
+| Matrix Profile sem normalização | 27,9% (1,4) → 7,3% (1,0) | 9,4% (4,3) → 8,3% (3,2) | 19,9% (1,5) → 4,2% (0,8) | 6,7% (2,9) → 8,9% (3,5) |
+| Matrix Profile z-normalizado | 2,3% (0,3) → 1,7% (0,3) | 8,9% (4,1) → 6,1% (3,8) | 5,6% (0,6) → 3,4% (0,4) | 10,0% (3,2) → 6,7% (2,8) |
+| MLP | 14,6% (0,7) → 3,5% (0,4) | 7,8% (4,1) → 25,6% (6,0) | 20,4% (0,9) → 4,3% (0,7) | 44,4% (5,7) → 65,6% (5,5) |
+| LSTM | 16,3% (0,7) → 3,3% (0,4) | 12,2% (4,5) → 18,9% (5,6) | 20,5% (1,2) → 4,1% (0,6) | 44,4% (6,7) → 69,4% (5,4) |
+| TCN | 16,8% (0,8) → 3,9% (0,4) | 11,7% (4,4) → 25,0% (6,1) | 26,1% (1,2) → 4,3% (0,7) | 57,2% (5,6) → 61,1% (5,9) |
+
+Dados reais, alertas entre os 30 primeiros de 2019–2024 (série observada → corrigida):
+
+| Detector | SP: regra de cobertura | SP: outra semana marcada pelo método | SP: calendário | Brasil sem SP: regra de cobertura | Brasil sem SP: calendário |
+|---|---|---|---|---|---|
+| Baseline sazonal causal | 8 → 3 | 7 → 4 | 8 → 12 | 3 → 0 | 13 → 15 |
+| STL | 5 → 2 | 4 → 3 | 8 → 10 | 3 → 0 | 16 → 19 |
+| Matrix Profile sem normalização | 12 → 1 | 4 → 5 | 6 → 9 | 4 → 0 | 8 → 10 |
+| Matrix Profile z-normalizado | 2 → 5 | 2 → 2 | 4 → 5 | 2 → 0 | 10 → 10 |
+| MLP | 6 → 3 | 9 → 5 | 8 → 10 | 3 → 0 | 17 → 15 |
+| LSTM | 6 → 3 | 9 → 4 | 8 → 10 | 4 → 0 | 16 → 17 |
+| TCN | 9 → 5 | 9 → 4 | 8 → 10 | 3 → 0 | 15 → 15 |
+
+- **D1 valeu** nas duas unidades (6 de 7 detectores). A exceção é o Matrix Profile z-normalizado, que já quase não alertava nas falhas da série observada.
+- **D2 valeu** nas duas (5 de 7 em SP; 6 de 7 no conjunto). Em SP caíram mais de 2 pontos a STL (8,3% → 5,0%) e o Matrix Profile z-normalizado, com erro-padrão de 4 a 5 pontos.
+- **D3 valeu** nas duas (6 de 7). Falharam o Matrix Profile z-normalizado em SP (alertas em semanas de cobertura sobem de 2 para 5) e a MLP no conjunto (calendário de 17 para 15).
+- **D4 não valeu.** Previ empate entre redes e baseline. Nos alertas reais no calendário é empate (série corrigida: 12 contra 10 em SP; 15 contra 15 a 17 no conjunto). No recall do evento injetado, as redes ficam acima do baseline nas duas séries e nas duas unidades: na corrigida, 19% a 26% contra 12% em SP e 61% a 69% contra 50% no conjunto; na observada, 8% a 12% contra 0% e 44% a 57% contra 10%. As diferenças em SP são da ordem de 1 a 2 erros-padrão; no conjunto, maiores.
+
+**Leitura.** Na série corrigida os detectores de volume quase deixam de alertar nas falhas (de 15%–29% para 3%–7% dos dias, em seis detectores), mas não chegam ao nominal de 1%: os alertas que sobram estão nas falhas espalhadas e parciais, que o método corrige mal. Nas lacunas ficam abaixo de 1%. O recall do evento sobe nos detectores causais; uma explicação provável, não testada, é que na série observada os dias com falha na referência sobem o limiar. As redes treinadas na série corrigida têm erro quadrático de validação cerca de 26% menor (SP: 0,033 contra 0,044; conjunto: 0,018 contra 0,025). O resultado sobre redes e baseline contradiz a leitura da etapa 1, que comparava os detectores pelos alertas no calendário e com redes treinadas em 2011–2015.
+
+**Desvios do plano em R2, R4 e R5.** O script `revisao_real.py` rodou quatro vezes. Os números das análises registradas são os mesmos em todas. Entre a primeira e a última entraram, depois de ver resultados: a última coluna de R2; a verificação de R4 com os termos por edição; em R5, a série corrigida nos episódios, a comparação com as mesmas semanas de outros anos e o resumo dos municípios pela comparação entre esperado e observado (a primeira versão usava a mediana das 26 semanas anteriores à primeira marcação, que não descreve municípios marcados em vários períodos); e a fração do volume que a camada 2 repõe em SP antes e durante o início da pandemia (3,4% e 3,1%), que o artigo passou a citar no lugar da queda de 12% no número de municípios notificantes.
+
+**Desvios em R1, R3 e R6.** Nenhum: cada script rodou uma vez. Em R6 o Matrix Profile foi calculado por força bruta, como estava no plano.
+
+**O que muda no artigo.** O texto foi reorganizado em volta da ideia dos dois eixos (a falha atua na data de notificação, no município e no tipo de ficha; o comportamento, na data de ocorrência), e as afirmações foram ajustadas aos resultados acima: as quedas de 2019 e de 2020 passam a ser "gerais e desiguais", e a evidência delas, indireta; o pressuposto do controle e o custo de ele falhar entram no método, na avaliação e nas limitações; o efeito da Copa deixa de "cair pela metade"; os detectores e as redes, retreinadas de 2016 em diante, vão do apêndice para o corpo; entram os erros-padrão, a tabela de parâmetros e o resto do país como unidade independente.
+
 ## Compromisso
 
 Os resultados da replicação serão reportados qualquer que seja o resultado. Qualquer mudança nestas regras depois de olhar os dados de replicação será registrada aqui, com data e motivo.

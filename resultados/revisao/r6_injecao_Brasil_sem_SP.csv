@@ -1,0 +1,141 @@
+unidade,detector,serie,medida,nivel,valor,erroPadrao,n
+Brasil sem SP,baseline sazonal causal,observada,alerta em falhas,lacuna de datas,0.9617195491052386,0.008521740266331219,30
+Brasil sem SP,baseline sazonal causal,observada,alerta em falhas,geral,0.05809255015137368,0.012748461416274818,30
+Brasil sem SP,baseline sazonal causal,observada,alerta em falhas,espalhada de 4 semanas,0.2584442699968691,0.017823277517323585,30
+Brasil sem SP,baseline sazonal causal,observada,recall do evento,evento,0.1,0.03255803346002586,30
+Brasil sem SP,baseline sazonal causal,observada,alerta em falhas,geral de 4 semanas,0.28484087347039466,0.0117081273520445,30
+Brasil sem SP,baseline sazonal causal,observada,alerta em falhas,espalhada,0.3163507252980936,0.03124271410826249,30
+Brasil sem SP,baseline sazonal causal,observada,alerta em falhas,parcial,0.029934435762609138,0.01310631335755665,30
+Brasil sem SP,baseline sazonal causal,observada,alerta em falhas,concentrada,0.022078070994479664,0.007503014185422503,30
+Brasil sem SP,baseline sazonal causal,observada,alerta em falhas,falhas visíveis,0.2903497815356154,0.009984265334923923,30
+Brasil sem SP,baseline sazonal causal,observada,alerta em dias normais,normal,0.010724255369574132,0.00011411519886767592,30
+Brasil sem SP,STL,observada,alerta em falhas,lacuna de datas,0.9339384186359523,0.014946174426726069,30
+Brasil sem SP,STL,observada,alerta em falhas,geral,0.0699854154846415,0.014087264651224904,30
+Brasil sem SP,STL,observada,alerta em falhas,espalhada de 4 semanas,0.0665217500439557,0.007663778797163739,30
+Brasil sem SP,STL,observada,recall do evento,evento,0.6222222222222221,0.05112610141661648,30
+Brasil sem SP,STL,observada,alerta em falhas,geral de 4 semanas,0.06341128936224118,0.008294163805127153,30
+Brasil sem SP,STL,observada,alerta em falhas,espalhada,0.4135999088630668,0.03809641601563803,30
+Brasil sem SP,STL,observada,alerta em falhas,parcial,0.04442906694841679,0.011049666808620877,30
+Brasil sem SP,STL,observada,alerta em falhas,concentrada,0.022009189640768586,0.006182303752339902,30
+Brasil sem SP,STL,observada,alerta em falhas,falhas visíveis,0.17348717235085137,0.0072383516307234766,30
+Brasil sem SP,STL,observada,alerta em dias normais,normal,0.010724255369574132,0.00011411519886767592,30
+Brasil sem SP,Matrix Profile sem normalização,observada,alerta em falhas,lacuna de datas,0.9357742657898903,0.015730234451110065,30
+Brasil sem SP,Matrix Profile sem normalização,observada,alerta em falhas,geral,0.033574540927482105,0.014607402338403404,30
+Brasil sem SP,Matrix Profile sem normalização,observada,alerta em falhas,espalhada de 4 semanas,0.1772227774485967,0.02522228350824479,30
+Brasil sem SP,Matrix Profile sem normalização,observada,recall do evento,evento,0.06666666666666667,0.02946955482456615,30
+Brasil sem SP,Matrix Profile sem normalização,observada,alerta em falhas,geral de 4 semanas,0.1357513561486042,0.025310242951666003,30
+Brasil sem SP,Matrix Profile sem normalização,observada,alerta em falhas,espalhada,0.12723057644110275,0.03420277347948918,30
+Brasil sem SP,Matrix Profile sem normalização,observada,alerta em falhas,parcial,0.02116148213671433,0.012458222877957231,30
+Brasil sem SP,Matrix Profile sem normalização,observada,alerta em falhas,concentrada,0.01017857142857143,0.005044174857156954,30
+Brasil sem SP,Matrix Profile sem normalização,observada,alerta em falhas,falhas visíveis,0.1990355844511281,0.01492915168041641,30
+Brasil sem SP,Matrix Profile sem normalização,observada,alerta em dias normais,normal,0.010724255369574132,0.00011411519886767592,30
+Brasil sem SP,Matrix Profile z-normalizado,observada,alerta em falhas,lacuna de datas,0.11418367350248468,0.01474970545469701,30
+Brasil sem SP,Matrix Profile z-normalizado,observada,alerta em falhas,geral,0.006428571428571428,0.0038053308890455837,30
+Brasil sem SP,Matrix Profile z-normalizado,observada,alerta em falhas,espalhada de 4 semanas,0.0862531399592714,0.012307948527147455,30
+Brasil sem SP,Matrix Profile z-normalizado,observada,recall do evento,evento,0.1,0.031562138431599954,30
+Brasil sem SP,Matrix Profile z-normalizado,observada,alerta em falhas,geral de 4 semanas,0.05550612647458097,0.00838101504389267,30
+Brasil sem SP,Matrix Profile z-normalizado,observada,alerta em falhas,espalhada,0.018412698412698415,0.007937821456711647,30
+Brasil sem SP,Matrix Profile z-normalizado,observada,alerta em falhas,parcial,0.00821078431372549,0.0064855230685337975,30
+Brasil sem SP,Matrix Profile z-normalizado,observada,alerta em falhas,concentrada,0.013353174603174605,0.006612030996374125,30
+Brasil sem SP,Matrix Profile z-normalizado,observada,alerta em falhas,falhas visíveis,0.05577262362496552,0.005559373426918929,30
+Brasil sem SP,Matrix Profile z-normalizado,observada,alerta em dias normais,normal,0.010724255369574132,0.00011411519886767592,30
+Brasil sem SP,MLP,observada,alerta em falhas,lacuna de datas,0.759847420817612,0.02394827879431222,30
+Brasil sem SP,MLP,observada,alerta em falhas,geral,0.06013966139353135,0.01308875332878762,30
+Brasil sem SP,MLP,observada,alerta em falhas,espalhada de 4 semanas,0.17885567513983672,0.017629622552213085,30
+Brasil sem SP,MLP,observada,recall do evento,evento,0.44444444444444453,0.05725373904220119,30
+Brasil sem SP,MLP,observada,alerta em falhas,geral de 4 semanas,0.15649331894925347,0.013192632206280305,30
+Brasil sem SP,MLP,observada,alerta em falhas,espalhada,0.2546195033037138,0.024798984708337087,30
+Brasil sem SP,MLP,observada,alerta em falhas,parcial,0.032935171410403606,0.011010040987227536,30
+Brasil sem SP,MLP,observada,alerta em falhas,concentrada,0.018953265516733007,0.0069729835848486394,30
+Brasil sem SP,MLP,observada,alerta em falhas,falhas visíveis,0.2035895168914367,0.009465477422289701,30
+Brasil sem SP,MLP,observada,alerta em dias normais,normal,0.010724255369574132,0.00011411519886767592,30
+Brasil sem SP,LSTM,observada,alerta em falhas,lacuna de datas,0.7571190974690842,0.026418575467474083,30
+Brasil sem SP,LSTM,observada,alerta em falhas,geral,0.0539420539614038,0.011594007139399492,30
+Brasil sem SP,LSTM,observada,alerta em falhas,espalhada de 4 semanas,0.18134567082103545,0.019422423887825647,30
+Brasil sem SP,LSTM,observada,recall do evento,evento,0.44444444444444453,0.06749170202688745,30
+Brasil sem SP,LSTM,observada,alerta em falhas,geral de 4 semanas,0.16650061508835548,0.014845433377919196,30
+Brasil sem SP,LSTM,observada,alerta em falhas,espalhada,0.2510866813498392,0.02667418053977771,30
+Brasil sem SP,LSTM,observada,alerta em falhas,parcial,0.03486638834162054,0.011294730716847593,30
+Brasil sem SP,LSTM,observada,alerta em falhas,concentrada,0.01710976788376169,0.004928234119573181,30
+Brasil sem SP,LSTM,observada,alerta em falhas,falhas visíveis,0.2052614574808012,0.012263434315439217,30
+Brasil sem SP,LSTM,observada,alerta em dias normais,normal,0.010724255369574132,0.00011411519886767592,30
+Brasil sem SP,TCN,observada,alerta em falhas,lacuna de datas,0.793113898235132,0.02896578835719949,30
+Brasil sem SP,TCN,observada,alerta em falhas,geral,0.0790219365258065,0.017307728366774265,30
+Brasil sem SP,TCN,observada,alerta em falhas,espalhada de 4 semanas,0.25458911096039816,0.02406140849906822,30
+Brasil sem SP,TCN,observada,recall do evento,evento,0.5722222222222223,0.056326074331859335,30
+Brasil sem SP,TCN,observada,alerta em falhas,geral de 4 semanas,0.233227465261399,0.014948320444037717,30
+Brasil sem SP,TCN,observada,alerta em falhas,espalhada,0.33669831143515355,0.029159351836827867,30
+Brasil sem SP,TCN,observada,alerta em falhas,parcial,0.051040949075004796,0.015703941100248888,30
+Brasil sem SP,TCN,observada,alerta em falhas,concentrada,0.023245204514554356,0.008354410886418997,30
+Brasil sem SP,TCN,observada,alerta em falhas,falhas visíveis,0.2611107273470755,0.011850574758405138,30
+Brasil sem SP,TCN,observada,alerta em dias normais,normal,0.010724255369574132,0.00011411519886767592,30
+Brasil sem SP,baseline sazonal causal,corrigida,alerta em falhas,lacuna de datas,0.0,0.0,30
+Brasil sem SP,baseline sazonal causal,corrigida,alerta em falhas,geral,0.04730019493177388,0.01625176200258636,30
+Brasil sem SP,baseline sazonal causal,corrigida,alerta em falhas,espalhada de 4 semanas,0.0517481672288846,0.010587515487102586,30
+Brasil sem SP,baseline sazonal causal,corrigida,recall do evento,evento,0.5,0.058175758711513856,30
+Brasil sem SP,baseline sazonal causal,corrigida,alerta em falhas,geral de 4 semanas,0.053708815050389984,0.017548277647554678,30
+Brasil sem SP,baseline sazonal causal,corrigida,alerta em falhas,espalhada,0.07463203463203463,0.024057751142941036,30
+Brasil sem SP,baseline sazonal causal,corrigida,alerta em falhas,parcial,0.05792763064821889,0.01762210393595909,30
+Brasil sem SP,baseline sazonal causal,corrigida,alerta em falhas,concentrada,0.0210198699362786,0.00723639679816017,30
+Brasil sem SP,baseline sazonal causal,corrigida,alerta em falhas,falhas visíveis,0.046156124315245364,0.007902091773165275,30
+Brasil sem SP,baseline sazonal causal,corrigida,alerta em dias normais,normal,0.010724255369574132,0.00011411519886767592,30
+Brasil sem SP,STL,corrigida,alerta em falhas,lacuna de datas,0.0016666666666666668,0.001666666666666667,30
+Brasil sem SP,STL,corrigida,alerta em falhas,geral,0.02361246252887119,0.008503370351732046,30
+Brasil sem SP,STL,corrigida,alerta em falhas,espalhada de 4 semanas,0.04114707452155821,0.006902670275188341,30
+Brasil sem SP,STL,corrigida,recall do evento,evento,0.6277777777777778,0.05575634214355762,30
+Brasil sem SP,STL,corrigida,alerta em falhas,geral de 4 semanas,0.0374874525207196,0.005495862172096575,30
+Brasil sem SP,STL,corrigida,alerta em falhas,espalhada,0.066005291005291,0.019158516923112254,30
+Brasil sem SP,STL,corrigida,alerta em falhas,parcial,0.033415421724245255,0.010608822478570245,30
+Brasil sem SP,STL,corrigida,alerta em falhas,concentrada,0.016815650236702864,0.004850554174952357,30
+Brasil sem SP,STL,corrigida,alerta em falhas,falhas visíveis,0.0338061617266132,0.003318964189975436,30
+Brasil sem SP,STL,corrigida,alerta em dias normais,normal,0.010724255369574132,0.00011411519886767592,30
+Brasil sem SP,Matrix Profile sem normalização,corrigida,alerta em falhas,lacuna de datas,0.008491492404535884,0.0036996430707839484,30
+Brasil sem SP,Matrix Profile sem normalização,corrigida,alerta em falhas,geral,0.03074074074074074,0.015757972687839295,30
+Brasil sem SP,Matrix Profile sem normalização,corrigida,alerta em falhas,espalhada de 4 semanas,0.05913165581605353,0.013507449888915867,30
+Brasil sem SP,Matrix Profile sem normalização,corrigida,recall do evento,evento,0.08888888888888888,0.0354980377682773,30
+Brasil sem SP,Matrix Profile sem normalização,corrigida,alerta em falhas,geral de 4 semanas,0.05239315415415218,0.019914351771189765,30
+Brasil sem SP,Matrix Profile sem normalização,corrigida,alerta em falhas,espalhada,0.061807296017822325,0.02598959396033313,30
+Brasil sem SP,Matrix Profile sem normalização,corrigida,alerta em falhas,parcial,0.02780480613297951,0.015244947341908543,30
+Brasil sem SP,Matrix Profile sem normalização,corrigida,alerta em falhas,concentrada,0.005416666666666667,0.003869426531906731,30
+Brasil sem SP,Matrix Profile sem normalização,corrigida,alerta em falhas,falhas visíveis,0.0422266495848337,0.008095156990311773,30
+Brasil sem SP,Matrix Profile sem normalização,corrigida,alerta em dias normais,normal,0.010724255369574132,0.00011411519886767592,30
+Brasil sem SP,Matrix Profile z-normalizado,corrigida,alerta em falhas,lacuna de datas,0.0026262626262626267,0.0018477414458524966,30
+Brasil sem SP,Matrix Profile z-normalizado,corrigida,alerta em falhas,geral,0.0218734335839599,0.007562121786354795,30
+Brasil sem SP,Matrix Profile z-normalizado,corrigida,alerta em falhas,espalhada de 4 semanas,0.04970754921139921,0.009561537935560908,30
+Brasil sem SP,Matrix Profile z-normalizado,corrigida,recall do evento,evento,0.06666666666666667,0.028365431446558776,30
+Brasil sem SP,Matrix Profile z-normalizado,corrigida,alerta em falhas,geral de 4 semanas,0.03771763035851588,0.008351931955223787,30
+Brasil sem SP,Matrix Profile z-normalizado,corrigida,alerta em falhas,espalhada,0.0497089947089947,0.015066467339318237,30
+Brasil sem SP,Matrix Profile z-normalizado,corrigida,alerta em falhas,parcial,0.01994047619047619,0.011011904761904761,30
+Brasil sem SP,Matrix Profile z-normalizado,corrigida,alerta em falhas,concentrada,0.014633110554163185,0.006556101605160376,30
+Brasil sem SP,Matrix Profile z-normalizado,corrigida,alerta em falhas,falhas visíveis,0.03365613086736697,0.0042079638262627365,30
+Brasil sem SP,Matrix Profile z-normalizado,corrigida,alerta em dias normais,normal,0.010724255369574132,0.00011411519886767592,30
+Brasil sem SP,MLP,corrigida,alerta em falhas,lacuna de datas,0.0027777777777777775,0.0019510098825419053,30
+Brasil sem SP,MLP,corrigida,alerta em falhas,geral,0.04478172555571937,0.014529973629392085,30
+Brasil sem SP,MLP,corrigida,alerta em falhas,espalhada de 4 semanas,0.05565243244558378,0.010871009658211127,30
+Brasil sem SP,MLP,corrigida,recall do evento,evento,0.6555555555555554,0.05532519289548791,30
+Brasil sem SP,MLP,corrigida,alerta em falhas,geral de 4 semanas,0.04636594625442637,0.012535258822656964,30
+Brasil sem SP,MLP,corrigida,alerta em falhas,espalhada,0.06619047619047619,0.01847116211432785,30
+Brasil sem SP,MLP,corrigida,alerta em falhas,parcial,0.04393642305407011,0.01318411653229947,30
+Brasil sem SP,MLP,corrigida,alerta em falhas,concentrada,0.014376545940013431,0.004487648461071718,30
+Brasil sem SP,MLP,corrigida,alerta em falhas,falhas visíveis,0.04345158395729686,0.006530179028774491,30
+Brasil sem SP,MLP,corrigida,alerta em dias normais,normal,0.010724255369574132,0.00011411519886767592,30
+Brasil sem SP,LSTM,corrigida,alerta em falhas,lacuna de datas,0.0027777777777777775,0.0019510098825419053,30
+Brasil sem SP,LSTM,corrigida,alerta em falhas,geral,0.03526278932625682,0.010588989488439341,30
+Brasil sem SP,LSTM,corrigida,alerta em falhas,espalhada de 4 semanas,0.04974588639598471,0.009467548268449437,30
+Brasil sem SP,LSTM,corrigida,recall do evento,evento,0.6944444444444444,0.05365523862362551,30
+Brasil sem SP,LSTM,corrigida,alerta em falhas,geral de 4 semanas,0.04803283362020564,0.014230856605824713,30
+Brasil sem SP,LSTM,corrigida,alerta em falhas,espalhada,0.07093428014480646,0.018540821893163504,30
+Brasil sem SP,LSTM,corrigida,alerta em falhas,parcial,0.036515788133435194,0.012398638641374884,30
+Brasil sem SP,LSTM,corrigida,alerta em falhas,concentrada,0.016130931904925712,0.00463437264680815,30
+Brasil sem SP,LSTM,corrigida,alerta em falhas,falhas visíveis,0.04114210039309017,0.006250911346751288,30
+Brasil sem SP,LSTM,corrigida,alerta em dias normais,normal,0.010724255369574132,0.00011411519886767592,30
+Brasil sem SP,TCN,corrigida,alerta em falhas,lacuna de datas,0.0027777777777777775,0.0019510098825419053,30
+Brasil sem SP,TCN,corrigida,alerta em falhas,geral,0.045752207315674816,0.01474455728548619,30
+Brasil sem SP,TCN,corrigida,alerta em falhas,espalhada de 4 semanas,0.04940390987019532,0.01053051358996597,30
+Brasil sem SP,TCN,corrigida,recall do evento,evento,0.6111111111111109,0.058902983927289515,30
+Brasil sem SP,TCN,corrigida,alerta em falhas,geral de 4 semanas,0.04896279406388612,0.014982961388085565,30
+Brasil sem SP,TCN,corrigida,alerta em falhas,espalhada,0.062407407407407404,0.019697728664086096,30
+Brasil sem SP,TCN,corrigida,alerta em falhas,parcial,0.05428656311009252,0.015930207433136594,30
+Brasil sem SP,TCN,corrigida,alerta em falhas,concentrada,0.014376545940013431,0.004487648461071718,30
+Brasil sem SP,TCN,corrigida,alerta em falhas,falhas visíveis,0.04284285459722358,0.007030215927775116,30
+Brasil sem SP,TCN,corrigida,alerta em dias normais,normal,0.010724255369574132,0.00011411519886767592,30

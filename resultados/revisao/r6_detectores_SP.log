@@ -1,0 +1,63 @@
+SP: redes treinadas na série observada (353 s)
+SP: redes treinadas na série corrigida (754 s)
+                        epocas  mseValidacao
+serie     arquitetura                       
+corrigida LSTM         74.7778        0.0318
+          MLP          31.7778        0.0326
+          TCN          40.7778        0.0333
+observada LSTM         67.3333        0.0434
+          MLP          36.7222        0.0433
+          TCN          44.0000        0.0449
+
+=== SP: categoria dos 30 primeiros alertas de 2019-2024 (dias em cada categoria: semana da regra de cobertura: 91, outra semana com completude < 0,9: 147, calendário ou jogo (±1 dia): 267, outro: 1687) ===
+categoria                       semana da regra de cobertura           outra semana com completude < 0,9           calendário ou jogo (±1 dia)               outro          
+serie                                              observada corrigida                         observada corrigida                   observada corrigida observada corrigida
+detector                                                                                                                                                                    
+baseline sazonal causal                                  8.0       3.0                               7.0       4.0                         8.0      12.0       7.0      11.0
+STL                                                      5.0       2.0                               4.0       3.0                         8.0      10.0      13.0      15.0
+Matrix Profile sem normalização                         12.0       1.0                               4.0       5.0                         6.0       9.0       8.0      15.0
+Matrix Profile z-normalizado                             2.0       5.0                               2.0       2.0                         4.0       5.0      22.0      18.0
+MLP                                                      6.0       3.0                               9.0       5.0                         8.0      10.0       7.0      12.0
+LSTM                                                     6.0       3.0                               9.0       4.0                         8.0      10.0       7.0      13.0
+TCN                                                      9.0       5.0                               9.0       4.0                         8.0      10.0       4.0      11.0
+SP: 5 réplicas (775 s)
+SP: 10 réplicas (791 s)
+SP: 15 réplicas (806 s)
+SP: 20 réplicas (820 s)
+SP: 25 réplicas (835 s)
+SP: 30 réplicas (850 s)
+
+=== SP: fração dos dias acima do limiar de 1% de falso alarme (30 réplicas) ===
+medida                                    alerta em falhas                                                                                                        recall do evento alerta em dias normais
+nivel                                              parcial concentrada  geral espalhada espalhada de 4 semanas lacuna de datas geral de 4 semanas falhas visíveis           evento                 normal
+detector                        serie                                                                                                                                                                    
+baseline sazonal causal         observada            0.023       0.017  0.013     0.222                  0.157           0.924              0.085           0.232            0.000                  0.011
+                                corrigida            0.066       0.024  0.041     0.072                  0.061           0.000              0.036           0.042            0.117                  0.011
+STL                             observada            0.052       0.055  0.059     0.328                  0.078           0.880              0.048           0.216            0.083                  0.011
+                                corrigida            0.036       0.023  0.043     0.055                  0.038           0.002              0.021           0.029            0.050                  0.011
+Matrix Profile sem normalização observada            0.042       0.074  0.032     0.249                  0.223           0.979              0.143           0.279            0.094                  0.011
+                                corrigida            0.030       0.031  0.032     0.110                  0.167           0.001              0.046           0.073            0.083                  0.011
+Matrix Profile z-normalizado    observada            0.007       0.000  0.000     0.002                  0.030           0.041              0.033           0.023            0.089                  0.011
+                                corrigida            0.005       0.010  0.006     0.013                  0.030           0.001              0.029           0.017            0.061                  0.011
+MLP                             observada            0.028       0.031  0.040     0.164                  0.107           0.511              0.059           0.146            0.078                  0.011
+                                corrigida            0.033       0.024  0.027     0.054                  0.059           0.000              0.032           0.035            0.256                  0.011
+LSTM                            observada            0.030       0.026  0.030     0.179                  0.109           0.616              0.065           0.163            0.122                  0.011
+                                corrigida            0.027       0.016  0.027     0.060                  0.059           0.000              0.024           0.033            0.189                  0.011
+TCN                             observada            0.035       0.033  0.040     0.201                  0.136           0.558              0.088           0.168            0.117                  0.011
+                                corrigida            0.041       0.029  0.036     0.057                  0.061           0.001              0.037           0.039            0.250                  0.011
+
+=== SP: previsões D1 a D3 por detector ===
+                                 falhasObservada  falhasCorrigida     D1  eventoObservada  eventoCorrigida     D2  coberturaObservada  coberturaCorrigida  calendarioObservada  calendarioCorrigida     D3
+detector                                                                                                                                                                                                  
+baseline sazonal causal                    0.232            0.042   True            0.000            0.117   True                   8                   3                    8                   12   True
+STL                                        0.216            0.029   True            0.083            0.050  False                   5                   2                    8                   10   True
+Matrix Profile sem normalização            0.279            0.073   True            0.094            0.083   True                  12                   1                    6                    9   True
+Matrix Profile z-normalizado               0.023            0.017  False            0.089            0.061  False                   2                   5                    4                    5  False
+MLP                                        0.146            0.035   True            0.078            0.256   True                   6                   3                    8                   10   True
+LSTM                                       0.163            0.033   True            0.122            0.189   True                   6                   3                    8                   10   True
+TCN                                        0.168            0.039   True            0.117            0.250   True                   9                   5                    8                   10   True
+D1: vale em 6 de 7 detectores => VALE
+D2: vale em 5 de 7 detectores => VALE
+D3: vale em 6 de 7 detectores => VALE
+tempo total: 850 s
+python scripts/detectores_corrigida.py . resultados/revisao SP 30  745,95s user 120,96s system 101% cpu 14:11,57 total

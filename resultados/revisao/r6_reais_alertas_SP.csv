@@ -1,0 +1,421 @@
+unidade,detector,serie,posicao,dia,categoria,escore
+SP,baseline sazonal causal,observada,1,2022-11-03,semana da regra de cobertura,2.214378532940151
+SP,baseline sazonal causal,observada,2,2022-09-04,semana da regra de cobertura,2.04785209086907
+SP,baseline sazonal causal,observada,3,2022-11-07,"outra semana com completude < 0,9",1.7046835219535805
+SP,baseline sazonal causal,observada,4,2022-09-08,semana da regra de cobertura,1.50302969385492
+SP,baseline sazonal causal,observada,5,2020-01-01,calendário ou jogo (±1 dia),1.4217368709393856
+SP,baseline sazonal causal,observada,6,2019-12-25,calendário ou jogo (±1 dia),1.2177667825853504
+SP,baseline sazonal causal,observada,7,2019-11-17,semana da regra de cobertura,1.1895812704767148
+SP,baseline sazonal causal,observada,8,2021-01-01,"outra semana com completude < 0,9",1.1523837085211932
+SP,baseline sazonal causal,observada,9,2019-01-01,calendário ou jogo (±1 dia),1.073125105675973
+SP,baseline sazonal causal,observada,10,2024-12-25,calendário ou jogo (±1 dia),0.9855549221389737
+SP,baseline sazonal causal,observada,11,2022-11-15,"outra semana com completude < 0,9",0.9286490529234595
+SP,baseline sazonal causal,observada,12,2020-10-17,"outra semana com completude < 0,9",0.8997513094120464
+SP,baseline sazonal causal,observada,13,2019-12-20,outro,0.8842666886995678
+SP,baseline sazonal causal,observada,14,2020-10-30,semana da regra de cobertura,0.8714846525293116
+SP,baseline sazonal causal,observada,15,2020-03-24,outro,0.8620992763019215
+SP,baseline sazonal causal,observada,16,2022-01-08,"outra semana com completude < 0,9",0.8123057329022738
+SP,baseline sazonal causal,observada,17,2024-01-01,calendário ou jogo (±1 dia),0.8090174709417672
+SP,baseline sazonal causal,observada,18,2020-10-26,semana da regra de cobertura,0.8047189562170498
+SP,baseline sazonal causal,observada,19,2021-12-26,"outra semana com completude < 0,9",0.7813772904157208
+SP,baseline sazonal causal,observada,20,2022-05-19,outro,0.7703460840476621
+SP,baseline sazonal causal,observada,21,2022-11-23,calendário ou jogo (±1 dia),0.7671072455982557
+SP,baseline sazonal causal,observada,22,2020-11-04,semana da regra de cobertura,0.7594801637339921
+SP,baseline sazonal causal,observada,23,2022-11-30,outro,0.7582499583874158
+SP,baseline sazonal causal,observada,24,2020-12-01,"outra semana com completude < 0,9",0.7332906196128004
+SP,baseline sazonal causal,observada,25,2023-01-01,calendário ou jogo (±1 dia),0.7229809760114323
+SP,baseline sazonal causal,observada,26,2019-11-24,semana da regra de cobertura,0.7178060105078261
+SP,baseline sazonal causal,observada,27,2022-09-23,outro,0.7031076693072222
+SP,baseline sazonal causal,observada,28,2020-12-20,outro,0.6931471805599454
+SP,baseline sazonal causal,observada,29,2022-09-16,outro,0.6869765033292463
+SP,baseline sazonal causal,observada,30,2023-12-25,calendário ou jogo (±1 dia),0.6768267701817194
+SP,STL,observada,1,2022-11-04,semana da regra de cobertura,35.961000934384735
+SP,STL,observada,2,2022-09-04,semana da regra de cobertura,35.43078076801789
+SP,STL,observada,3,2022-09-08,semana da regra de cobertura,26.105173528261403
+SP,STL,observada,4,2022-11-08,"outra semana com completude < 0,9",24.909075905866622
+SP,STL,observada,5,2020-01-01,calendário ou jogo (±1 dia),19.786039702191545
+SP,STL,observada,6,2024-12-25,calendário ou jogo (±1 dia),18.080798105763478
+SP,STL,observada,7,2021-01-01,"outra semana com completude < 0,9",17.80905835617893
+SP,STL,observada,8,2024-12-30,calendário ou jogo (±1 dia),12.93338747744287
+SP,STL,observada,9,2024-11-20,outro,12.321709531553315
+SP,STL,observada,10,2019-11-17,semana da regra de cobertura,11.33795014459947
+SP,STL,observada,11,2020-10-30,semana da regra de cobertura,11.083915682847417
+SP,STL,observada,12,2024-07-08,calendário ou jogo (±1 dia),11.036744458912649
+SP,STL,observada,13,2024-05-01,calendário ou jogo (±1 dia),11.007029798874607
+SP,STL,observada,14,2020-06-28,outro,10.775307166666794
+SP,STL,observada,15,2022-05-19,outro,10.74579040814258
+SP,STL,observada,16,2022-01-01,"outra semana com completude < 0,9",10.689963479110338
+SP,STL,observada,17,2021-10-27,outro,10.628483550060158
+SP,STL,observada,18,2019-12-25,calendário ou jogo (±1 dia),10.538679710563606
+SP,STL,observada,19,2024-01-08,outro,10.436471222849391
+SP,STL,observada,20,2019-10-15,outro,10.308810810465628
+SP,STL,observada,21,2019-08-04,outro,10.302578550027754
+SP,STL,observada,22,2019-07-08,calendário ou jogo (±1 dia),10.293867611032095
+SP,STL,observada,23,2023-12-01,outro,10.170352771322044
+SP,STL,observada,24,2019-01-01,calendário ou jogo (±1 dia),10.011838385742152
+SP,STL,observada,25,2021-07-28,outro,9.94545116195903
+SP,STL,observada,26,2024-09-16,outro,9.857965308164255
+SP,STL,observada,27,2023-11-25,outro,9.666027325031076
+SP,STL,observada,28,2021-02-20,outro,9.617715035718055
+SP,STL,observada,29,2023-01-08,outro,9.584179021518889
+SP,STL,observada,30,2020-12-01,"outra semana com completude < 0,9",9.57857867870087
+SP,Matrix Profile sem normalização,observada,1,2022-08-31,semana da regra de cobertura,1.2010532160417697
+SP,Matrix Profile sem normalização,observada,2,2022-10-31,semana da regra de cobertura,1.2010532160417697
+SP,Matrix Profile sem normalização,observada,3,2022-09-11,semana da regra de cobertura,1.0103212323007555
+SP,Matrix Profile sem normalização,observada,4,2022-11-10,"outra semana com completude < 0,9",1.0015284639095976
+SP,Matrix Profile sem normalização,observada,5,2022-09-05,semana da regra de cobertura,0.899893631448844
+SP,Matrix Profile sem normalização,observada,6,2022-11-04,semana da regra de cobertura,0.8850966870783578
+SP,Matrix Profile sem normalização,observada,7,2020-11-02,semana da regra de cobertura,0.8786839350865336
+SP,Matrix Profile sem normalização,observada,8,2020-10-27,semana da regra de cobertura,0.623904150962502
+SP,Matrix Profile sem normalização,observada,9,2024-01-04,outro,0.5593051259925795
+SP,Matrix Profile sem normalização,observada,10,2023-01-03,outro,0.540905166095892
+SP,Matrix Profile sem normalização,observada,11,2020-01-02,calendário ou jogo (±1 dia),0.5199886303429366
+SP,Matrix Profile sem normalização,observada,12,2023-12-03,outro,0.5185687091461374
+SP,Matrix Profile sem normalização,observada,13,2024-12-25,calendário ou jogo (±1 dia),0.512632084919009
+SP,Matrix Profile sem normalização,observada,14,2020-11-07,semana da regra de cobertura,0.512185795179492
+SP,Matrix Profile sem normalização,observada,15,2024-03-29,calendário ou jogo (±1 dia),0.4932101709571187
+SP,Matrix Profile sem normalização,observada,16,2022-12-29,outro,0.4886351348186723
+SP,Matrix Profile sem normalização,observada,17,2023-11-14,calendário ou jogo (±1 dia),0.4866289314427941
+SP,Matrix Profile sem normalização,observada,18,2022-05-17,outro,0.4781112516837496
+SP,Matrix Profile sem normalização,observada,19,2020-11-12,semana da regra de cobertura,0.471307405699038
+SP,Matrix Profile sem normalização,observada,20,2022-12-24,calendário ou jogo (±1 dia),0.4603012418393542
+SP,Matrix Profile sem normalização,observada,21,2021-08-09,outro,0.46005937170521044
+SP,Matrix Profile sem normalização,observada,22,2019-11-29,semana da regra de cobertura,0.45838222545156315
+SP,Matrix Profile sem normalização,observada,23,2019-12-29,outro,0.45517549268781105
+SP,Matrix Profile sem normalização,observada,24,2019-12-04,semana da regra de cobertura,0.4524313460802752
+SP,Matrix Profile sem normalização,observada,25,2023-11-28,outro,0.4496798590201142
+SP,Matrix Profile sem normalização,observada,26,2022-01-03,"outra semana com completude < 0,9",0.44906900241089237
+SP,Matrix Profile sem normalização,observada,27,2019-01-02,calendário ou jogo (±1 dia),0.44701338818693676
+SP,Matrix Profile sem normalização,observada,28,2020-10-14,"outra semana com completude < 0,9",0.44593752886931415
+SP,Matrix Profile sem normalização,observada,29,2021-01-03,"outra semana com completude < 0,9",0.4457778420877097
+SP,Matrix Profile sem normalização,observada,30,2020-10-23,semana da regra de cobertura,0.4316114491597206
+SP,Matrix Profile z-normalizado,observada,1,2020-02-22,outro,1.2809395222383144
+SP,Matrix Profile z-normalizado,observada,2,2021-08-31,outro,1.2692065540993611
+SP,Matrix Profile z-normalizado,observada,3,2019-08-03,outro,1.2515460160840273
+SP,Matrix Profile z-normalizado,observada,4,2022-05-24,outro,1.2327959823501786
+SP,Matrix Profile z-normalizado,observada,5,2022-06-29,outro,1.2246511637442412
+SP,Matrix Profile z-normalizado,observada,6,2023-10-31,outro,1.2106122064378586
+SP,Matrix Profile z-normalizado,observada,7,2022-01-31,"outra semana com completude < 0,9",1.204652336703891
+SP,Matrix Profile z-normalizado,observada,8,2023-08-25,outro,1.2032090869953165
+SP,Matrix Profile z-normalizado,observada,9,2019-05-03,outro,1.1700298959498179
+SP,Matrix Profile z-normalizado,observada,10,2019-07-07,outro,1.1551843702816451
+SP,Matrix Profile z-normalizado,observada,11,2020-12-24,calendário ou jogo (±1 dia),1.1543609615939825
+SP,Matrix Profile z-normalizado,observada,12,2021-05-06,outro,1.154048409261657
+SP,Matrix Profile z-normalizado,observada,13,2019-11-19,semana da regra de cobertura,1.1508978238835683
+SP,Matrix Profile z-normalizado,observada,14,2023-11-16,calendário ou jogo (±1 dia),1.1371157022978242
+SP,Matrix Profile z-normalizado,observada,15,2022-11-23,calendário ou jogo (±1 dia),1.1097676754074866
+SP,Matrix Profile z-normalizado,observada,16,2020-10-01,outro,1.1015812869085162
+SP,Matrix Profile z-normalizado,observada,17,2019-12-15,"outra semana com completude < 0,9",1.0872951928047223
+SP,Matrix Profile z-normalizado,observada,18,2022-10-10,outro,1.0735710349481413
+SP,Matrix Profile z-normalizado,observada,19,2019-11-14,semana da regra de cobertura,1.072891466898884
+SP,Matrix Profile z-normalizado,observada,20,2023-10-11,calendário ou jogo (±1 dia),1.072614818407395
+SP,Matrix Profile z-normalizado,observada,21,2021-07-13,outro,1.0723492333902371
+SP,Matrix Profile z-normalizado,observada,22,2024-08-09,outro,1.0695477778260782
+SP,Matrix Profile z-normalizado,observada,23,2022-03-12,outro,1.0617804453546873
+SP,Matrix Profile z-normalizado,observada,24,2021-10-31,outro,1.0604160860712772
+SP,Matrix Profile z-normalizado,observada,25,2021-10-14,outro,1.0594315202716957
+SP,Matrix Profile z-normalizado,observada,26,2023-11-28,outro,1.0594315202716957
+SP,Matrix Profile z-normalizado,observada,27,2024-06-07,outro,1.0592597282159204
+SP,Matrix Profile z-normalizado,observada,28,2024-07-29,outro,1.0557970841671271
+SP,Matrix Profile z-normalizado,observada,29,2024-05-25,outro,1.0539223603317154
+SP,Matrix Profile z-normalizado,observada,30,2019-04-26,outro,1.0524813467706966
+SP,MLP,observada,1,2022-09-02,semana da regra de cobertura,15.17504596710205
+SP,MLP,observada,2,2022-11-03,semana da regra de cobertura,14.882223765055338
+SP,MLP,observada,3,2020-01-01,calendário ou jogo (±1 dia),11.50213877360026
+SP,MLP,observada,4,2021-01-01,"outra semana com completude < 0,9",10.988574981689453
+SP,MLP,observada,5,2022-09-11,semana da regra de cobertura,9.244166692097982
+SP,MLP,observada,6,2019-11-17,semana da regra de cobertura,9.090560913085938
+SP,MLP,observada,7,2024-01-01,calendário ou jogo (±1 dia),8.391126950581869
+SP,MLP,observada,8,2019-12-25,calendário ou jogo (±1 dia),8.270631790161133
+SP,MLP,observada,9,2019-01-01,calendário ou jogo (±1 dia),8.141094525655111
+SP,MLP,observada,10,2022-11-15,"outra semana com completude < 0,9",7.9991350173950195
+SP,MLP,observada,11,2024-12-25,calendário ou jogo (±1 dia),7.871034940083821
+SP,MLP,observada,12,2022-01-01,"outra semana com completude < 0,9",7.116100947062175
+SP,MLP,observada,13,2023-12-25,calendário ou jogo (±1 dia),6.99829896291097
+SP,MLP,observada,14,2022-11-11,"outra semana com completude < 0,9",6.933637936909993
+SP,MLP,observada,15,2020-10-30,semana da regra de cobertura,6.7137382825215655
+SP,MLP,observada,16,2021-12-26,"outra semana com completude < 0,9",6.420377254486084
+SP,MLP,observada,17,2024-05-01,calendário ou jogo (±1 dia),6.309049288431804
+SP,MLP,observada,18,2020-12-01,"outra semana com completude < 0,9",6.1873650550842285
+SP,MLP,observada,19,2019-12-20,outro,6.0974273681640625
+SP,MLP,observada,20,2019-05-16,outro,6.046629110972087
+SP,MLP,observada,21,2023-01-01,calendário ou jogo (±1 dia),6.030887444814046
+SP,MLP,observada,22,2022-09-15,outro,6.009475866953532
+SP,MLP,observada,23,2023-11-25,outro,5.786437511444092
+SP,MLP,observada,24,2020-12-10,"outra semana com completude < 0,9",5.674146016438802
+SP,MLP,observada,25,2022-11-07,"outra semana com completude < 0,9",5.535924832026164
+SP,MLP,observada,26,2020-10-16,"outra semana com completude < 0,9",5.420704364776611
+SP,MLP,observada,27,2020-10-24,semana da regra de cobertura,5.362268924713135
+SP,MLP,observada,28,2024-11-20,outro,5.22880204518636
+SP,MLP,observada,29,2020-08-28,outro,5.197438716888428
+SP,MLP,observada,30,2024-08-01,outro,5.196274121602376
+SP,LSTM,observada,1,2022-09-02,semana da regra de cobertura,14.272748311360678
+SP,LSTM,observada,2,2022-11-03,semana da regra de cobertura,12.370990435282389
+SP,LSTM,observada,3,2020-01-01,calendário ou jogo (±1 dia),10.523581822713217
+SP,LSTM,observada,4,2021-01-01,"outra semana com completude < 0,9",10.318491299947103
+SP,LSTM,observada,5,2024-01-01,calendário ou jogo (±1 dia),8.595176378885904
+SP,LSTM,observada,6,2019-11-17,semana da regra de cobertura,8.026101430257162
+SP,LSTM,observada,7,2022-09-11,semana da regra de cobertura,7.880294481913249
+SP,LSTM,observada,8,2019-01-01,calendário ou jogo (±1 dia),7.682065486907959
+SP,LSTM,observada,9,2019-12-25,calendário ou jogo (±1 dia),7.432400226593018
+SP,LSTM,observada,10,2024-12-25,calendário ou jogo (±1 dia),7.164418538411458
+SP,LSTM,observada,11,2022-01-01,"outra semana com completude < 0,9",7.15659761428833
+SP,LSTM,observada,12,2022-11-13,"outra semana com completude < 0,9",6.684379895528157
+SP,LSTM,observada,13,2020-10-30,semana da regra de cobertura,6.255587895711263
+SP,LSTM,observada,14,2023-01-01,calendário ou jogo (±1 dia),6.241709073384603
+SP,LSTM,observada,15,2024-05-01,calendário ou jogo (±1 dia),6.146223704020183
+SP,LSTM,observada,16,2023-12-25,calendário ou jogo (±1 dia),6.002810001373291
+SP,LSTM,observada,17,2021-12-26,"outra semana com completude < 0,9",5.955248514811198
+SP,LSTM,observada,18,2020-12-01,"outra semana com completude < 0,9",5.910343647003174
+SP,LSTM,observada,19,2019-12-20,outro,5.799539566040039
+SP,LSTM,observada,20,2019-05-16,outro,5.489658037821452
+SP,LSTM,observada,21,2020-10-16,"outra semana com completude < 0,9",5.194939613342285
+SP,LSTM,observada,22,2024-06-01,"outra semana com completude < 0,9",5.178603649139404
+SP,LSTM,observada,23,2020-12-10,"outra semana com completude < 0,9",5.0786088307698565
+SP,LSTM,observada,24,2024-08-01,outro,4.9831821123758955
+SP,LSTM,observada,25,2022-11-07,"outra semana com completude < 0,9",4.922193845113118
+SP,LSTM,observada,26,2020-10-24,semana da regra de cobertura,4.884262402852376
+SP,LSTM,observada,27,2023-11-25,outro,4.834855874379476
+SP,LSTM,observada,28,2023-12-01,outro,4.765370527903239
+SP,LSTM,observada,29,2024-11-20,outro,4.760549704233806
+SP,LSTM,observada,30,2020-03-23,outro,4.707855383555095
+SP,TCN,observada,1,2022-11-03,semana da regra de cobertura,14.876388867696127
+SP,TCN,observada,2,2022-09-02,semana da regra de cobertura,14.659276008605957
+SP,TCN,observada,3,2021-01-01,"outra semana com completude < 0,9",10.705551465352377
+SP,TCN,observada,4,2020-01-01,calendário ou jogo (±1 dia),10.349737485249838
+SP,TCN,observada,5,2019-12-25,calendário ou jogo (±1 dia),8.76339054107666
+SP,TCN,observada,6,2019-11-17,semana da regra de cobertura,8.390772024790445
+SP,TCN,observada,7,2022-09-11,semana da regra de cobertura,8.371403694152832
+SP,TCN,observada,8,2024-12-25,calendário ou jogo (±1 dia),8.312742233276367
+SP,TCN,observada,9,2019-01-01,calendário ou jogo (±1 dia),8.224465052286783
+SP,TCN,observada,10,2024-01-01,calendário ou jogo (±1 dia),8.076987425486246
+SP,TCN,observada,11,2022-11-13,"outra semana com completude < 0,9",7.377475738525391
+SP,TCN,observada,12,2022-01-01,"outra semana com completude < 0,9",7.172946135203044
+SP,TCN,observada,13,2020-10-30,semana da regra de cobertura,6.873946348826091
+SP,TCN,observada,14,2023-12-25,calendário ou jogo (±1 dia),6.7786509195963545
+SP,TCN,observada,15,2019-12-20,outro,6.621359666188558
+SP,TCN,observada,16,2022-11-07,"outra semana com completude < 0,9",6.477688153584798
+SP,TCN,observada,17,2021-12-26,"outra semana com completude < 0,9",6.404470125834147
+SP,TCN,observada,18,2019-05-16,outro,6.360454241434733
+SP,TCN,observada,19,2024-05-01,calendário ou jogo (±1 dia),6.3254655202229815
+SP,TCN,observada,20,2023-01-01,calendário ou jogo (±1 dia),6.1895778973897295
+SP,TCN,observada,21,2022-09-06,semana da regra de cobertura,6.1474690437316895
+SP,TCN,observada,22,2019-11-28,semana da regra de cobertura,5.887640476226807
+SP,TCN,observada,23,2020-11-04,semana da regra de cobertura,5.637424786885579
+SP,TCN,observada,24,2020-10-16,"outra semana com completude < 0,9",5.537853717803955
+SP,TCN,observada,25,2020-12-01,"outra semana com completude < 0,9",5.444981733957927
+SP,TCN,observada,26,2023-11-25,outro,5.373640696207683
+SP,TCN,observada,27,2024-11-20,outro,5.189884662628174
+SP,TCN,observada,28,2020-12-10,"outra semana com completude < 0,9",5.0507330894470215
+SP,TCN,observada,29,2024-06-01,"outra semana com completude < 0,9",4.990078767140706
+SP,TCN,observada,30,2020-10-24,semana da regra de cobertura,4.942780017852783
+SP,baseline sazonal causal,corrigida,1,2020-01-01,calendário ou jogo (±1 dia),1.2686878126234218
+SP,baseline sazonal causal,corrigida,2,2021-01-01,"outra semana com completude < 0,9",1.2091398462138683
+SP,baseline sazonal causal,corrigida,3,2019-01-01,calendário ou jogo (±1 dia),1.0790887068213175
+SP,baseline sazonal causal,corrigida,4,2024-12-25,calendário ou jogo (±1 dia),1.005350759618847
+SP,baseline sazonal causal,corrigida,5,2020-03-24,outro,0.8879487317672567
+SP,baseline sazonal causal,corrigida,6,2024-01-01,calendário ou jogo (±1 dia),0.8207099235774509
+SP,baseline sazonal causal,corrigida,7,2019-11-17,semana da regra de cobertura,0.8157567930910194
+SP,baseline sazonal causal,corrigida,8,2022-01-01,"outra semana com completude < 0,9",0.8154613401047834
+SP,baseline sazonal causal,corrigida,9,2019-12-25,calendário ou jogo (±1 dia),0.7799228199645691
+SP,baseline sazonal causal,corrigida,10,2023-01-01,calendário ou jogo (±1 dia),0.7221094656336806
+SP,baseline sazonal causal,corrigida,11,2022-05-19,outro,0.7037142428205745
+SP,baseline sazonal causal,corrigida,12,2023-12-25,calendário ou jogo (±1 dia),0.6720043005135947
+SP,baseline sazonal causal,corrigida,13,2024-05-01,calendário ou jogo (±1 dia),0.6715108482151324
+SP,baseline sazonal causal,corrigida,14,2024-11-20,outro,0.6661318943343053
+SP,baseline sazonal causal,corrigida,15,2024-03-27,outro,0.6647193625490084
+SP,baseline sazonal causal,corrigida,16,2021-06-03,calendário ou jogo (±1 dia),0.6528910754650918
+SP,baseline sazonal causal,corrigida,17,2023-11-15,calendário ou jogo (±1 dia),0.628929935997089
+SP,baseline sazonal causal,corrigida,18,2024-06-01,"outra semana com completude < 0,9",0.5747724973590609
+SP,baseline sazonal causal,corrigida,19,2023-11-25,outro,0.565736768376218
+SP,baseline sazonal causal,corrigida,20,2021-08-20,outro,0.5594077468765515
+SP,baseline sazonal causal,corrigida,21,2020-10-10,"outra semana com completude < 0,9",0.5542692388739443
+SP,baseline sazonal causal,corrigida,22,2019-10-15,outro,0.5515441872423654
+SP,baseline sazonal causal,corrigida,23,2020-06-28,outro,0.550882708909294
+SP,baseline sazonal causal,corrigida,24,2020-10-30,semana da regra de cobertura,0.5457969579888786
+SP,baseline sazonal causal,corrigida,25,2024-01-08,outro,0.5438696019362741
+SP,baseline sazonal causal,corrigida,26,2024-12-30,calendário ou jogo (±1 dia),0.5437490503453724
+SP,baseline sazonal causal,corrigida,27,2020-11-04,semana da regra de cobertura,0.5359910408480522
+SP,baseline sazonal causal,corrigida,28,2024-07-08,calendário ou jogo (±1 dia),0.5314349054346943
+SP,baseline sazonal causal,corrigida,29,2023-12-01,outro,0.5295819160090822
+SP,baseline sazonal causal,corrigida,30,2019-05-16,outro,0.5241005055286045
+SP,STL,corrigida,1,2020-01-01,calendário ou jogo (±1 dia),20.938431135876165
+SP,STL,corrigida,2,2024-12-25,calendário ou jogo (±1 dia),18.733719643314462
+SP,STL,corrigida,3,2021-01-01,"outra semana com completude < 0,9",17.737389627275704
+SP,STL,corrigida,4,2024-06-01,"outra semana com completude < 0,9",13.765449664625116
+SP,STL,corrigida,5,2024-12-30,calendário ou jogo (±1 dia),13.707945636764537
+SP,STL,corrigida,6,2024-11-20,outro,12.631267375137888
+SP,STL,corrigida,7,2019-11-17,semana da regra de cobertura,12.201780400565944
+SP,STL,corrigida,8,2024-05-01,calendário ou jogo (±1 dia),12.13388744545701
+SP,STL,corrigida,9,2019-12-25,calendário ou jogo (±1 dia),11.46295065569389
+SP,STL,corrigida,10,2024-07-08,calendário ou jogo (±1 dia),11.357746728596412
+SP,STL,corrigida,11,2019-10-15,outro,11.263203936907509
+SP,STL,corrigida,12,2021-10-27,outro,11.207492914319358
+SP,STL,corrigida,13,2020-06-28,outro,11.093884550284889
+SP,STL,corrigida,14,2019-08-04,outro,10.667773100849343
+SP,STL,corrigida,15,2022-01-01,"outra semana com completude < 0,9",10.611252680219474
+SP,STL,corrigida,16,2024-01-08,outro,10.572594767043425
+SP,STL,corrigida,17,2023-12-01,outro,10.45608834832537
+SP,STL,corrigida,18,2019-07-08,calendário ou jogo (±1 dia),10.431872683149853
+SP,STL,corrigida,19,2019-01-01,calendário ou jogo (±1 dia),10.339015667671097
+SP,STL,corrigida,20,2021-07-28,outro,10.333643663893556
+SP,STL,corrigida,21,2024-09-16,outro,10.132563529682429
+SP,STL,corrigida,22,2019-05-16,outro,10.08452742562563
+SP,STL,corrigida,23,2023-11-25,outro,9.939828902348555
+SP,STL,corrigida,24,2021-02-20,outro,9.90322177705788
+SP,STL,corrigida,25,2023-01-08,outro,9.875611700310053
+SP,STL,corrigida,26,2020-05-10,calendário ou jogo (±1 dia),9.863524630875217
+SP,STL,corrigida,27,2024-05-16,outro,9.795086255936393
+SP,STL,corrigida,28,2024-03-27,outro,9.783477205050824
+SP,STL,corrigida,29,2020-11-04,semana da regra de cobertura,9.590217867173505
+SP,STL,corrigida,30,2023-09-07,calendário ou jogo (±1 dia),9.556071197944943
+SP,Matrix Profile sem normalização,corrigida,1,2021-01-01,"outra semana com completude < 0,9",0.6275459170138264
+SP,Matrix Profile sem normalização,corrigida,2,2024-01-04,outro,0.5749257387957536
+SP,Matrix Profile sem normalização,corrigida,3,2020-10-29,semana da regra de cobertura,0.5642967513613215
+SP,Matrix Profile sem normalização,corrigida,4,2021-12-29,"outra semana com completude < 0,9",0.5385262113371072
+SP,Matrix Profile sem normalização,corrigida,5,2022-01-04,"outra semana com completude < 0,9",0.5288006500279665
+SP,Matrix Profile sem normalização,corrigida,6,2023-12-03,outro,0.5038671061320628
+SP,Matrix Profile sem normalização,corrigida,7,2022-12-29,outro,0.5022150569522232
+SP,Matrix Profile sem normalização,corrigida,8,2024-12-25,calendário ou jogo (±1 dia),0.498506270722076
+SP,Matrix Profile sem normalização,corrigida,9,2024-03-29,calendário ou jogo (±1 dia),0.4947066331711754
+SP,Matrix Profile sem normalização,corrigida,10,2020-01-03,outro,0.4881941367051167
+SP,Matrix Profile sem normalização,corrigida,11,2023-01-03,outro,0.4881941367051167
+SP,Matrix Profile sem normalização,corrigida,12,2022-05-16,calendário ou jogo (±1 dia),0.4819855655613502
+SP,Matrix Profile sem normalização,corrigida,13,2023-11-14,calendário ou jogo (±1 dia),0.47801643261614385
+SP,Matrix Profile sem normalização,corrigida,14,2022-12-24,calendário ou jogo (±1 dia),0.4673801265943686
+SP,Matrix Profile sem normalização,corrigida,15,2019-12-30,calendário ou jogo (±1 dia),0.46505288241606274
+SP,Matrix Profile sem normalização,corrigida,16,2019-01-02,calendário ou jogo (±1 dia),0.46065153425212374
+SP,Matrix Profile sem normalização,corrigida,17,2020-08-25,outro,0.44908164323809546
+SP,Matrix Profile sem normalização,corrigida,18,2021-09-09,outro,0.4210008942291786
+SP,Matrix Profile sem normalização,corrigida,19,2021-07-16,outro,0.42055053046001856
+SP,Matrix Profile sem normalização,corrigida,20,2023-11-18,outro,0.4193549576455262
+SP,Matrix Profile sem normalização,corrigida,21,2019-12-24,calendário ou jogo (±1 dia),0.4166609301879499
+SP,Matrix Profile sem normalização,corrigida,22,2022-11-12,"outra semana com completude < 0,9",0.41528421813546806
+SP,Matrix Profile sem normalização,corrigida,23,2021-08-09,outro,0.4099463204679428
+SP,Matrix Profile sem normalização,corrigida,24,2019-02-05,outro,0.4081490814015749
+SP,Matrix Profile sem normalização,corrigida,25,2021-07-12,outro,0.4056656703014208
+SP,Matrix Profile sem normalização,corrigida,26,2024-07-29,outro,0.3984965944654947
+SP,Matrix Profile sem normalização,corrigida,27,2021-07-31,outro,0.39699618143331084
+SP,Matrix Profile sem normalização,corrigida,28,2019-05-13,calendário ou jogo (±1 dia),0.3917000065772829
+SP,Matrix Profile sem normalização,corrigida,29,2024-05-04,outro,0.3906369022258032
+SP,Matrix Profile sem normalização,corrigida,30,2020-10-16,"outra semana com completude < 0,9",0.386703229007328
+SP,Matrix Profile z-normalizado,corrigida,1,2019-08-03,outro,1.5133574230692355
+SP,Matrix Profile z-normalizado,corrigida,2,2022-06-29,outro,1.472306433505614
+SP,Matrix Profile z-normalizado,corrigida,3,2019-11-17,semana da regra de cobertura,1.2767669636128824
+SP,Matrix Profile z-normalizado,corrigida,4,2020-11-29,semana da regra de cobertura,1.2367012055854636
+SP,Matrix Profile z-normalizado,corrigida,5,2021-08-31,outro,1.2284422583075703
+SP,Matrix Profile z-normalizado,corrigida,6,2019-05-03,outro,1.2269839861068121
+SP,Matrix Profile z-normalizado,corrigida,7,2023-10-31,outro,1.2167110415616036
+SP,Matrix Profile z-normalizado,corrigida,8,2023-08-25,outro,1.2108370325674245
+SP,Matrix Profile z-normalizado,corrigida,9,2020-02-22,outro,1.2090027309286315
+SP,Matrix Profile z-normalizado,corrigida,10,2019-07-09,calendário ou jogo (±1 dia),1.182909108926437
+SP,Matrix Profile z-normalizado,corrigida,11,2021-12-25,"outra semana com completude < 0,9",1.1800863574441003
+SP,Matrix Profile z-normalizado,corrigida,12,2024-01-30,outro,1.1755494062248912
+SP,Matrix Profile z-normalizado,corrigida,13,2020-12-24,calendário ou jogo (±1 dia),1.1588975875718377
+SP,Matrix Profile z-normalizado,corrigida,14,2022-08-09,outro,1.1467772658452053
+SP,Matrix Profile z-normalizado,corrigida,15,2019-11-13,semana da regra de cobertura,1.1408048794521088
+SP,Matrix Profile z-normalizado,corrigida,16,2022-11-24,calendário ou jogo (±1 dia),1.1281495106485957
+SP,Matrix Profile z-normalizado,corrigida,17,2022-01-29,"outra semana com completude < 0,9",1.1195367333922106
+SP,Matrix Profile z-normalizado,corrigida,18,2020-11-08,semana da regra de cobertura,1.1073576491753419
+SP,Matrix Profile z-normalizado,corrigida,19,2022-10-10,outro,1.0991857119827606
+SP,Matrix Profile z-normalizado,corrigida,20,2021-05-04,outro,1.096714851603404
+SP,Matrix Profile z-normalizado,corrigida,21,2024-05-04,outro,1.096128736866318
+SP,Matrix Profile z-normalizado,corrigida,22,2021-07-13,outro,1.0937387265802667
+SP,Matrix Profile z-normalizado,corrigida,23,2019-03-05,calendário ou jogo (±1 dia),1.0873562629460112
+SP,Matrix Profile z-normalizado,corrigida,24,2020-08-19,outro,1.0817236947767985
+SP,Matrix Profile z-normalizado,corrigida,25,2024-08-09,outro,1.0798689571511806
+SP,Matrix Profile z-normalizado,corrigida,26,2021-03-06,outro,1.073098051765898
+SP,Matrix Profile z-normalizado,corrigida,27,2020-10-28,semana da regra de cobertura,1.0715766663380413
+SP,Matrix Profile z-normalizado,corrigida,28,2023-10-11,calendário ou jogo (±1 dia),1.069067172177713
+SP,Matrix Profile z-normalizado,corrigida,29,2024-03-22,outro,1.0606597465796503
+SP,Matrix Profile z-normalizado,corrigida,30,2024-11-26,outro,1.0604076414271806
+SP,MLP,corrigida,1,2021-01-01,"outra semana com completude < 0,9",11.130558649698893
+SP,MLP,corrigida,2,2020-01-01,calendário ou jogo (±1 dia),9.891456921895346
+SP,MLP,corrigida,3,2024-01-01,calendário ou jogo (±1 dia),8.49771245320638
+SP,MLP,corrigida,4,2019-01-01,calendário ou jogo (±1 dia),8.350497563680014
+SP,MLP,corrigida,5,2024-12-25,calendário ou jogo (±1 dia),8.271726290384928
+SP,MLP,corrigida,6,2019-11-17,semana da regra de cobertura,7.358006477355957
+SP,MLP,corrigida,7,2022-01-01,"outra semana com completude < 0,9",7.141641775767009
+SP,MLP,corrigida,8,2023-12-25,calendário ou jogo (±1 dia),6.471992651621501
+SP,MLP,corrigida,9,2023-01-01,calendário ou jogo (±1 dia),6.259296735127767
+SP,MLP,corrigida,10,2024-05-01,calendário ou jogo (±1 dia),6.193421045939128
+SP,MLP,corrigida,11,2019-12-25,calendário ou jogo (±1 dia),6.144688606262207
+SP,MLP,corrigida,12,2019-05-16,outro,5.616776307423909
+SP,MLP,corrigida,13,2020-10-30,semana da regra de cobertura,5.560076077779134
+SP,MLP,corrigida,14,2023-11-25,outro,5.220791339874268
+SP,MLP,corrigida,15,2024-11-20,outro,5.18055518468221
+SP,MLP,corrigida,16,2024-08-01,outro,5.161512056986491
+SP,MLP,corrigida,17,2019-12-07,semana da regra de cobertura,5.013404846191406
+SP,MLP,corrigida,18,2021-07-28,outro,4.938278516133626
+SP,MLP,corrigida,19,2022-05-19,outro,4.8629757563273115
+SP,MLP,corrigida,20,2024-06-01,"outra semana com completude < 0,9",4.826523939768474
+SP,MLP,corrigida,21,2020-08-28,outro,4.746183077494304
+SP,MLP,corrigida,22,2021-07-13,outro,4.72697909673055
+SP,MLP,corrigida,23,2023-12-01,outro,4.704784870147705
+SP,MLP,corrigida,24,2024-03-27,outro,4.692775885264079
+SP,MLP,corrigida,25,2021-12-26,"outra semana com completude < 0,9",4.616683165232341
+SP,MLP,corrigida,26,2021-06-03,calendário ou jogo (±1 dia),4.601837635040283
+SP,MLP,corrigida,27,2019-10-15,outro,4.601700941721599
+SP,MLP,corrigida,28,2020-06-14,outro,4.598382155100505
+SP,MLP,corrigida,29,2022-12-25,calendário ou jogo (±1 dia),4.5212860107421875
+SP,MLP,corrigida,30,2019-10-28,"outra semana com completude < 0,9",4.485342979431152
+SP,LSTM,corrigida,1,2021-01-01,"outra semana com completude < 0,9",10.729073842366537
+SP,LSTM,corrigida,2,2020-01-01,calendário ou jogo (±1 dia),10.070041020711264
+SP,LSTM,corrigida,3,2024-01-01,calendário ou jogo (±1 dia),8.338078498840332
+SP,LSTM,corrigida,4,2019-01-01,calendário ou jogo (±1 dia),7.812259674072266
+SP,LSTM,corrigida,5,2024-12-25,calendário ou jogo (±1 dia),7.630595048268636
+SP,LSTM,corrigida,6,2022-01-01,"outra semana com completude < 0,9",6.998255888621013
+SP,LSTM,corrigida,7,2019-11-17,semana da regra de cobertura,6.685413678487142
+SP,LSTM,corrigida,8,2024-05-01,calendário ou jogo (±1 dia),6.3033707936604815
+SP,LSTM,corrigida,9,2023-01-01,calendário ou jogo (±1 dia),6.2805735270182295
+SP,LSTM,corrigida,10,2019-12-25,calendário ou jogo (±1 dia),6.249880154927571
+SP,LSTM,corrigida,11,2023-12-25,calendário ou jogo (±1 dia),5.947492281595866
+SP,LSTM,corrigida,12,2020-10-30,semana da regra de cobertura,5.825187047322591
+SP,LSTM,corrigida,13,2019-05-16,outro,5.151111602783203
+SP,LSTM,corrigida,14,2024-08-01,outro,4.924243927001953
+SP,LSTM,corrigida,15,2024-06-01,"outra semana com completude < 0,9",4.895074526468913
+SP,LSTM,corrigida,16,2023-11-25,outro,4.812163670857747
+SP,LSTM,corrigida,17,2024-11-20,outro,4.798919677734375
+SP,LSTM,corrigida,18,2021-07-28,outro,4.7667239507039385
+SP,LSTM,corrigida,19,2023-12-01,outro,4.672182083129883
+SP,LSTM,corrigida,20,2020-03-23,outro,4.671859423319499
+SP,LSTM,corrigida,21,2020-06-14,outro,4.66940450668335
+SP,LSTM,corrigida,22,2021-07-13,outro,4.627178192138672
+SP,LSTM,corrigida,23,2021-12-26,"outra semana com completude < 0,9",4.545717080434163
+SP,LSTM,corrigida,24,2019-12-07,semana da regra de cobertura,4.467948913574219
+SP,LSTM,corrigida,25,2022-05-19,outro,4.436512311299642
+SP,LSTM,corrigida,26,2021-06-03,calendário ou jogo (±1 dia),4.431352138519287
+SP,LSTM,corrigida,27,2024-03-27,outro,4.413717746734619
+SP,LSTM,corrigida,28,2020-06-28,outro,4.307584921518962
+SP,LSTM,corrigida,29,2020-08-28,outro,4.251377105712891
+SP,LSTM,corrigida,30,2022-12-25,calendário ou jogo (±1 dia),4.2261176109313965
+SP,TCN,corrigida,1,2021-01-01,"outra semana com completude < 0,9",10.520674069722494
+SP,TCN,corrigida,2,2020-01-01,calendário ou jogo (±1 dia),9.7599884668986
+SP,TCN,corrigida,3,2024-12-25,calendário ou jogo (±1 dia),8.268676122029623
+SP,TCN,corrigida,4,2019-01-01,calendário ou jogo (±1 dia),8.005735079447428
+SP,TCN,corrigida,5,2024-01-01,calendário ou jogo (±1 dia),7.574146588643392
+SP,TCN,corrigida,6,2022-01-01,"outra semana com completude < 0,9",7.017307122548421
+SP,TCN,corrigida,7,2019-11-17,semana da regra de cobertura,6.9635976155598955
+SP,TCN,corrigida,8,2023-12-25,calendário ou jogo (±1 dia),6.804296811421712
+SP,TCN,corrigida,9,2023-01-01,calendário ou jogo (±1 dia),6.240116278330485
+SP,TCN,corrigida,10,2019-12-25,calendário ou jogo (±1 dia),6.193980693817139
+SP,TCN,corrigida,11,2024-05-01,calendário ou jogo (±1 dia),6.1570665041605634
+SP,TCN,corrigida,12,2020-10-30,semana da regra de cobertura,6.023465792338054
+SP,TCN,corrigida,13,2019-05-16,outro,5.845045884450276
+SP,TCN,corrigida,14,2023-11-25,outro,5.127793947855632
+SP,TCN,corrigida,15,2024-11-20,outro,5.119161446889241
+SP,TCN,corrigida,16,2022-05-19,outro,5.110626220703125
+SP,TCN,corrigida,17,2024-06-01,"outra semana com completude < 0,9",4.96405553817749
+SP,TCN,corrigida,18,2024-08-01,outro,4.832186222076416
+SP,TCN,corrigida,19,2021-07-28,outro,4.831782817840576
+SP,TCN,corrigida,20,2019-12-07,semana da regra de cobertura,4.807764530181885
+SP,TCN,corrigida,21,2022-12-25,calendário ou jogo (±1 dia),4.801341851552327
+SP,TCN,corrigida,22,2019-12-01,semana da regra de cobertura,4.751463413238525
+SP,TCN,corrigida,23,2021-07-13,outro,4.633798122406006
+SP,TCN,corrigida,24,2020-06-14,outro,4.631247679392497
+SP,TCN,corrigida,25,2020-08-28,outro,4.59537394841512
+SP,TCN,corrigida,26,2020-03-23,outro,4.453820864359538
+SP,TCN,corrigida,27,2020-07-05,outro,4.446907122929891
+SP,TCN,corrigida,28,2023-06-07,calendário ou jogo (±1 dia),4.432133038838704
+SP,TCN,corrigida,29,2020-11-04,semana da regra de cobertura,4.411154111226399
+SP,TCN,corrigida,30,2021-12-26,"outra semana com completude < 0,9",4.395822048187256

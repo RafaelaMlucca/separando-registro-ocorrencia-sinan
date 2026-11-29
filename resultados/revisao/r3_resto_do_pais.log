@@ -1,0 +1,98 @@
+Resto do país: 22 UFs (11, 12, 13, 14, 15, 16, 17, 21, 22, 23, 24, 25, 26, 27, 28, 29, 32, 42, 50, 51, 52, 53); 330838 notificações no recorte em 2011-2024
+por semana em 2018-2024: recorte 621, controle 403
+calibração: phiDia=0.0092, phiMun=0.0509, phiGrupo=0.0012, phiControle=0.0065, cv=0.0960
+
+=== distorção em semanas normais ===
+nivel                            todas
+metodo                                
+sem correção                     0.007
+casos por município notificante  0.069
+regra de cobertura + imputação   0.007
+três camadas                     0.011
+só lacunas                       0.007
+lacunas + municípios             0.010
+lacunas + controle               0.006
+três camadas, sem combinação     0.011
+
+=== viés em semanas normais ===
+nivel                            todas
+metodo                                
+sem correção                    -0.007
+casos por município notificante -0.013
+regra de cobertura + imputação  -0.007
+três camadas                     0.007
+só lacunas                      -0.006
+lacunas + municípios             0.003
+lacunas + controle              -0.001
+três camadas, sem combinação     0.007
+
+=== erro do total da janela ===
+nivel                            geral  espalhada  parcial  geral de 4 semanas  evento  lacuna de datas  concentrada  espalhada de 4 semanas  falhas visíveis
+metodo                                                                                                                                                       
+sem correção                     0.198      0.321    0.163               0.411   0.003            0.744        0.103                   0.396            0.333
+casos por município notificante  0.065      0.325    0.068               0.137   0.066            0.545        0.072                   0.108            0.190
+regra de cobertura + imputação   0.198      0.073    0.163               0.290   0.003            0.198        0.103                   0.125            0.163
+três camadas                     0.113      0.094    0.132               0.078   0.010            0.050        0.023                   0.106            0.085
+só lacunas                       0.198      0.321    0.163               0.411   0.003            0.053        0.103                   0.396            0.234
+lacunas + municípios             0.193      0.257    0.156               0.407   0.010            0.050        0.021                   0.313            0.198
+lacunas + controle               0.116      0.083    0.139               0.078   0.005            0.053        0.103                   0.092            0.095
+três camadas, sem combinação     0.113      0.094    0.132               0.078   0.010            0.111        0.023                   0.106            0.094
+
+=== erro diário ===
+nivel                            geral  espalhada  parcial  geral de 4 semanas  evento  lacuna de datas  concentrada  espalhada de 4 semanas
+metodo                                                                                                                                      
+sem correção                     0.198      0.321    0.163               0.411   0.003            0.744        0.103                   0.396
+casos por município notificante  0.085      0.331    0.079               0.166   0.066            0.627        0.084                   0.155
+regra de cobertura + imputação   0.200      0.142    0.163               0.319   0.003            0.254        0.103                   0.179
+três camadas                     0.122      0.122    0.135               0.118   0.010            0.107        0.043                   0.140
+só lacunas                       0.198      0.321    0.163               0.411   0.003            0.109        0.103                   0.396
+lacunas + municípios             0.193      0.257    0.156               0.407   0.010            0.108        0.041                   0.313
+lacunas + controle               0.126      0.111    0.141               0.116   0.005            0.109        0.103                   0.126
+três camadas, sem combinação     0.122      0.122    0.135               0.118   0.010            0.252        0.043                   0.140
+
+=== viés do total da janela ===
+nivel                            geral  espalhada  parcial  geral de 4 semanas  evento  lacuna de datas  concentrada  espalhada de 4 semanas
+metodo                                                                                                                                      
+sem correção                    -0.198     -0.321   -0.163              -0.411  -0.003           -0.744       -0.103                  -0.396
+casos por município notificante -0.019      0.325   -0.008              -0.128  -0.022           -0.532       -0.027                   0.045
+regra de cobertura + imputação  -0.196     -0.052   -0.163              -0.284  -0.003           -0.186       -0.103                  -0.098
+três camadas                    -0.052     -0.017   -0.098              -0.022   0.008           -0.011        0.000                  -0.025
+só lacunas                      -0.198     -0.321   -0.163              -0.411  -0.003           -0.024       -0.103                  -0.396
+lacunas + municípios            -0.193     -0.257   -0.156              -0.407   0.006           -0.015       -0.005                  -0.313
+lacunas + controle              -0.064     -0.010   -0.108              -0.031   0.002           -0.017       -0.085                  -0.021
+três camadas, sem combinação    -0.052     -0.017   -0.098              -0.022   0.008           -0.005        0.000                  -0.025
+
+=== semana detectada ===
+nivel                           geral  espalhada  parcial  geral de 4 semanas  lacuna de datas  concentrada  espalhada de 4 semanas  normal
+metodo                                                                                                                                     
+três camadas                    0.586      0.944    0.252               0.965            1.000        0.474                   0.957   0.005
+regra de cobertura + imputação  0.007      1.000    0.000               0.377            0.748        0.000                   0.870   0.000
+
+=== perda injetada ===
+nivel         geral  espalhada  parcial  geral de 4 semanas  lacuna de datas  concentrada  espalhada de 4 semanas
+metodo                                                                                                           
+sem correção  0.198      0.321    0.163               0.411            0.744        0.103                   0.396
+
+=== evento: corrigido / verdadeiro ===
+nivel         total  com álcool
+metodo                         
+sem correção  0.997       0.998
+três camadas  1.008       1.009
+
+=== o que P1 a P3 dariam (descritivo; não altera o veredito dos critérios congelados) ===
+unidade                 Resto do país
+ufs                                22
+semCorrecao                  0.333211
+porMunicipio                 0.189811
+coberturaImputacao           0.163022
+tresCamadas                  0.085371
+epSemCorrecao                0.006532
+epCoberturaImputacao         0.003398
+epTresCamadas                0.002389
+janelas                           966
+distorcaoNormal              0.010592
+eventoRazao                  1.007681
+P1                               True
+P2                               True
+P3                               True
+python scripts/revisao_injecao.py . resultados/revisao r3 50  117,52s user 3,02s system 98% cpu 2:02,58 total
