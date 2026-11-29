@@ -471,7 +471,7 @@ SP é a unidade em que a correção foi desenvolvida; nela o resultado é descri
 
 ### Resultado da etapa 8 (25/11/2026)
 
-O plano acima foi commitado às 15h15 de 25/11/2026 (commit `2299d56`), antes de os três scripts existirem. Tabelas e logs em `resultados/revisao/`.
+O plano acima foi commitado às 15h15 de 25/11/2026 (commit `2e4ce18`), antes de os três scripts existirem. Tabelas e logs em `resultados/revisao/`.
 
 **R1. O pressuposto da camada 3** (50 réplicas, de 179 a 289 janelas por tipo e unidade; `r1_pressuposto_controle.csv`).
 

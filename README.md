@@ -4,6 +4,8 @@ Trabalho prático da disciplina SCC5977 — Aprendizado de Máquina para Séries
 
 **Problema.** Uma série diária de notificações de violência doméstica mede a violência que chega aos serviços e também o funcionamento do registro. Uma queda pode ser de comportamento ou de falha do sistema, e o volume sozinho não distingue as duas.
 
+**Ideia.** A falha de registro atua na data de notificação, no município notificante e em todas as fichas do sistema. O comportamento atua na data de ocorrência, nos casos que se estudam.
+
 **Proposta.** Corrigir as falhas de registro com séries-controle tiradas da mesma ficha: algo que a falha atinge do mesmo jeito e o comportamento não. São três camadas de correção e uma de verificação:
 
 | Camada | Falha que enxerga | Controle |
@@ -32,8 +34,22 @@ A saída é uma **série diária corrigida**, por data de ocorrência e classe d
 | O que é corrigido em todas as unidades? | replicação, por tipo | As lacunas de datas: erro de 62%–81% para 4%–11%. |
 | Onde o método é fraco? | replicação, por tipo | Perdas gerais em estados com poucas fichas de controle; falha que atinge metade dos municípios ao mesmo tempo. |
 | A composição de álcool muda nas semanas corrigidas? | descritivo | Quase nada em SP: a variação da log-odds é 7% da variação do log do volume. |
-| Efeito dos jogos da Copa em SP | descritivo | +33% na série observada; +18% (IC 95% +7% a +30%) na corrigida. |
 | Previsão semanal depois de uma falha (SP) | descritivo, 27 origens | Erro de 10,8% com o histórico observado e 6,9% com o corrigido. |
+
+**Revisão (etapa 8).** Plano versionado antes de os scripts existirem (commit `2e4ce18`).
+
+| Pergunta | Estatuto | Resultado |
+|---|---|---|
+| O método apaga uma queda real que é só do recorte? | previsão registrada | **Não**: repõe no máximo 1,5% dela. |
+| E quando o controle cai sozinho, ou cai mais que o recorte? | previsão registrada | **O método erra**: a série corrigida fica de 15% a 83% acima da verdadeira, e corrigir é pior que não corrigir. É o risco principal do método. |
+| P1 a P3 numa unidade que não repete as outras (resto do país, 22 UFs) | descritivo | Valeriam os três (erro de 33,3% → 8,5%). Não altera o veredito dos critérios congelados. |
+| Quanto a série muda nos dados reais? | descritivo | Em SP, 7,6% por semana em média; 63% do volume corrigido está em 34 das 365 semanas. |
+| O que são as quedas de 2019 e de 2020 em SP? | descritivo | Gerais e desiguais: todos os grupos de municípios caem, os pequenos caem mais, e há municípios que somem por inteiro. O controle cai em proporção parecida, não igual. |
+| De onde vem a queda do efeito da Copa (+33% → +18%)? | previsão registrada | Toda da Copa de 2022: sem novembro e dezembro de 2022, as duas séries dão +28%. A previsão de que os efeitos de 2014 e 2018 não mudariam **não valeu** (os termos comuns do modelo espalham a contaminação). Pelo placebo, p = 0,17 na série corrigida. |
+| Os detectores de volume alertam menos nas falhas com a série corrigida? | previsão registrada | **Sim** (6 de 7 detectores, em SP e no conjunto): de 15%–29% para 3%–7% dos dias de falha injetada. |
+| A correção atrapalha a detecção de eventos? | previsão registrada | **Não** (5 e 6 de 7): nos detectores causais o recall sobe. |
+| Nos dados reais, os alertas saem das semanas de falha? | previsão registrada | **Sim** (6 de 7): menos alertas em semanas da regra de cobertura e mais no calendário. |
+| As redes (MLP, LSTM, TCN), treinadas de 2016 em diante, empatam com o baseline sazonal? | previsão registrada, sem critério | **Não valeu**: empatam nos alertas no calendário, mas detectam mais eventos injetados (na série corrigida, 19%–26% contra 12% em SP; 61%–69% contra 50% no conjunto). |
 
 **Série-controle de álcool (etapas 1 a 6).**
 
@@ -68,8 +84,7 @@ A mesma conferência mostrou que a base consolidada é idêntica aos arquivos at
 
 ```
 HIPOTESES.md                    registro das hipóteses, critérios e resultados, por data
-artigo/                         main.tex, referencias.bib, figuras/ e main.pdf
-artigo/versao_anterior/         o artigo antes da série corrigida (só a série-controle de álcool)
+artigo/                         o artigo: main.pdf, main.tex, referencias.bib e figuras/
 notebooks/                      etapa 1: detectores de volume em SP
   01_dados_qualidade.ipynb        recorte, exclusões, preenchimento, atraso, descontinuidades, calendário
   02_calendario.ipynb             dia da semana e datas do calendário (descritivo)
@@ -82,7 +97,9 @@ scripts/
   painel_injecao.py               etapa 7: avaliação com anomalias injetadas
   painel_criterios.py             etapa 7: critérios P1 a P3
   painel_real.py                  etapa 7: série corrigida nos dados reais, Copa, pandemia, previsão
-  figuras_painel.py               figuras da série corrigida
+  revisao_injecao.py              etapa 8: pressuposto do controle (R1) e resto do país (R3)
+  revisao_real.py                 etapa 8: distorção com todas as semanas, Copa por edição e diagnóstico de SP (R2, R4, R5)
+  detectores_corrigida.py         etapa 8: sete detectores sobre a série observada e a corrigida (R6)
   conferencia_datasus.py          conferência dos achados da base nos arquivos originais do DATASUS
   replicacao_alcool.py            etapa 3: H1, H2 e H3 (pré-registrado)
   exploratoria_zscore.py          etapa 4: escore binomial de composição
@@ -91,11 +108,13 @@ scripts/
   injecao.py                      etapa 6: anomalias injetadas (escores de álcool e de volume)
   escore_corrigido.py             etapa 6: escore corrigido e tipagem nos dados reais
   revisao_copa_pandemia.py        conferência de números da Copa e da pandemia
-  figuras_artigo.py               figuras das etapas 3 a 6
+  figuras.py                      as cinco figuras do artigo, a partir das tabelas em resultados/
+figures/                        figuras dos notebooks
 resultados/                     tabelas dos notebooks
 resultados/replicacao/          tabelas das etapas 3 a 5
 resultados/pos_hoc/             tabelas e saídas da etapa 6
 resultados/painel/              tabelas, logs e séries corrigidas da etapa 7
+resultados/revisao/             tabelas e logs da etapa 8
 resultados/conferencia_datasus/ conferência com os arquivos originais (tamanho e SHA-256 de cada arquivo, tabelas, log)
 ```
 
@@ -126,6 +145,13 @@ python scripts/painel_injecao.py . resultados/painel "Brasil sem SP" 120 2025
 python scripts/painel_criterios.py resultados/painel
 python scripts/painel_real.py . resultados/painel todas
 
+# etapa 8: revisão
+python scripts/revisao_injecao.py . resultados/revisao r1 50
+python scripts/revisao_injecao.py . resultados/revisao r3 50
+python scripts/revisao_real.py . resultados/revisao                                 # precisa das tabelas da etapa 7
+python scripts/detectores_corrigida.py . resultados/revisao SP 30                   # treina 108 redes; cerca de 15 minutos
+python scripts/detectores_corrigida.py . resultados/revisao "Brasil sem SP" 30
+
 # conferência com os arquivos originais do DATASUS (cerca de 330 MB de download)
 mkdir -p data/raw/datasus && cd data/raw/datasus
 for a in $(seq 11 24); do curl -R -O "ftp://ftp.datasus.gov.br/dissemin/publicos/SINAN/DADOS/FINAIS/VIOLBR$a.dbc"; done
@@ -133,9 +159,8 @@ curl -R -O "ftp://ftp.datasus.gov.br/dissemin/publicos/SINAN/DADOS/PRELIM/VIOLBR
 cd ../../..
 python -I scripts/conferencia_datasus.py . resultados/conferencia_datasus
 
-python scripts/figuras_artigo.py . artigo/figuras
-python scripts/figuras_painel.py . artigo/figuras
+python scripts/figuras.py . artigo/figuras
 cd artigo && pdflatex main && bibtex main && pdflatex main && pdflatex main
 ```
 
-Os scripts precisam de `pandas`, `numpy`, `scipy`, `pyarrow`, `statsmodels` e `matplotlib`. `stumpy` e `torch` são usados apenas no notebook 03, e `datasus-dbc` apenas na conferência com os arquivos originais. O DATASUS atualiza esses arquivos; os SHA-256 dos que foram usados estão em `resultados/conferencia_datasus/arquivos.csv`.
+Os scripts precisam de `pandas`, `numpy`, `scipy`, `pyarrow`, `statsmodels` e `matplotlib`. `stumpy` é usado apenas no notebook 03; `torch`, no notebook 03 e em `detectores_corrigida.py`; e `datasus-dbc`, apenas na conferência com os arquivos originais. O DATASUS atualiza esses arquivos; os SHA-256 dos que foram usados estão em `resultados/conferencia_datasus/arquivos.csv`.
