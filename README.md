@@ -164,3 +164,7 @@ cd artigo && pdflatex main && bibtex main && pdflatex main && pdflatex main
 ```
 
 Os scripts precisam de `pandas`, `numpy`, `scipy`, `pyarrow`, `statsmodels` e `matplotlib`. `stumpy` é usado apenas no notebook 03; `torch`, no notebook 03 e em `detectores_corrigida.py`; e `datasus-dbc`, apenas na conferência com os arquivos originais. O DATASUS atualiza esses arquivos; os SHA-256 dos que foram usados estão em `resultados/conferencia_datasus/arquivos.csv`.
+
+## Declaração de uso de inteligência artificial
+
+As ferramentas de inteligência artificial **ChatGPT (OpenAI)** e **Claude Code (Anthropic)** foram utilizadas como apoio ao desenvolvimento dos códigos deste trabalho. Os autores assumem a responsabilidade pela versão final do código, por sua validação e pelos resultados e conclusões apresentados.
